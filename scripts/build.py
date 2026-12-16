@@ -11,6 +11,7 @@ Writes : dist/index.html (self-contained page with the last N days embedded)
 from __future__ import annotations
 
 import json
+from html import escape as html_escape
 import re
 import sys
 from pathlib import Path
@@ -125,6 +126,9 @@ def render(template: str, days: list, out: Path) -> bool:
     data = json.dumps(days, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # never close the <script> early
     html = template.replace("/*__DATA__*/[]", data, 1)
+    if len(days) == 1 and days[0].get("title"):
+        name = html_escape(days[0]["title"])
+        html = html.replace("<title>Daily Briefing</title>", f"<title>{name}</title>", 1)
     if "/*__DATA__*/" in html:
         print("テンプレートのデータ差し込み位置が見つかりません")
         return False
