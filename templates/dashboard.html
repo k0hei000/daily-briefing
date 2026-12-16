@@ -339,7 +339,7 @@ const BRIEFINGS = /*__DATA__*/[];
       }).join("");
       return `<section style="--c:${esc(t.color)}" aria-labelledby="h-${esc(t.id)}">
         <div class="topic-head"><span class="bar"></span><h2 id="h-${esc(t.id)}">${esc(t.name)}</h2><span class="count">未読 ${unread} / ${items.length}件</span></div>
-        ${items.length ? `<div class="cards">${cards}</div>` : `<div class="empty">今日は特筆すべきニュースはありませんでした。</div>`}
+        ${items.length ? `<div class="cards">${cards}</div>` : `<div class="empty">${day.title ? "この期間は" : "今日は"}特筆すべきニュースはありませんでした。</div>`}
       </section>`;
     }).join("");
 

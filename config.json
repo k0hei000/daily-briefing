@@ -5,6 +5,11 @@
   },
   "schedule": {
     "cron": "CRON_TZ=Asia/Tokyo 43 5 * * *",
-    "note": "毎朝 5:43（日本時間）に Claude Code の Routine が prompts/daily-run.md を実行"
+    "note": "毎朝 5:43（日本時間）に Claude Code の Routine が prompts/daily-run.md を実行。毎月1日は prompts/monthly-run.md で前月のまとめも作る"
+  },
+  "monthly": {
+    "2026-11": {
+      "url": "https://claude.ai/artifact/Xfesj5zp9eC6zmUg5wLuBY"
+    }
   }
 }

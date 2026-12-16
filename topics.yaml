@@ -35,6 +35,8 @@ topics:
     color: "#10b981"
     enabled: true
     max_items: 6
+    lookback_days: 14            # 更新頻度が低いので2週間まで遡る
+    allow_empty: true
     subcategories:
       - 大会・イベント
       - 法規制・行政
@@ -65,6 +67,65 @@ topics:
       - 「明日の会話で話題に出ても困らない」レベルを目安に厳選する
     avoid: |
       - ゴシップ、芸能、スキャンダル、スポーツの小ネタ
+
+  - id: shinkyu
+    name: 鍼灸業界
+    icon: "🪡"
+    color: "#0ea5e9"
+    enabled: true
+    max_items: 5
+    lookback_days: 14            # 更新頻度が低いので2週間まで遡る
+    allow_empty: true            # 該当がなければ0件（ダッシュボードに「ありませんでした」と出る）
+    subcategories:
+      - 制度・保険・行政
+      - 業界・団体・市場
+      - 研究・エビデンス
+      - サービス・IT
+    focus: |
+      - 「鍼灸コンパス」を運営する立場で知っておくべき鍼灸業界の情報
+      - 療養費・受領委任・保険適用の動き、厚労省や業界団体（日本鍼灸師会、全日本鍼灸マッサージ師会、全日本鍼灸学会など）の発表
+      - 国家試験・養成校、鍼灸院の予約/集客/IT サービスの動向、研究成果
+      - 無資格施術・広告規制（あはき法・医療広告）関連の報道
+      - why_it_matters には「鍼灸コンパスの運営として何を意識すべきか」を書く
+    avoid: |
+      - 個別院の宣伝記事、根拠の薄い健康情報
+
+  - id: money
+    name: お金・資産形成
+    icon: "💴"
+    color: "#8b5cf6"
+    enabled: true
+    max_items: 5
+    lookback_days: 7
+    subcategories:
+      - NISA・iDeCo
+      - 税制・制度
+      - 家計・金利・物価
+    focus: |
+      - NISA・iDeCo の制度変更や利用動向
+      - 税制改正、ふるさと納税、年金、社会保険料、住宅ローン金利・預金金利など家計に直結する制度とお金のニュース
+      - why_it_matters には「個人として何をすべきか・どう考えるべきか」を書く
+    avoid: |
+      - 個別銘柄の推奨、投資勧誘的な記事、根拠の薄い相場予想
+
+  - id: local
+    name: 藤沢・湘南の地元情報
+    icon: "🌊"
+    color: "#ec4899"
+    enabled: true
+    max_items: 6
+    lookback_days: 30            # 新店情報は30日、まちの話題は14日、イベントは今日〜2週間先
+    allow_empty: true
+    subcategories:
+      - イベント
+      - 新店・オープン
+      - まちの話題
+    focus: |
+      - 息抜きに見る気軽な地元ネタ（藤沢・辻堂・湘南台・江の島・鵠沼、茅ヶ崎・鎌倉・平塚・寒川など）
+      - これから開かれるイベント（今日〜2週間先）、最近／近日オープンのお店や施設、暮らしに関わる再開発・交通の話題
+      - summary には「いつ・どこで」を必ず入れる。why_it_matters は「行くならここがおすすめ」程度の一言
+    avoid: |
+      - 事件・事故・ゴシップ、広告色の強いだけの PR
 
 # 例: トピックを追加する場合
 #  - id: startup
