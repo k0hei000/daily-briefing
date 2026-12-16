@@ -1,0 +1,614 @@
+{
+  "date": "2026-11-19",
+  "generated_at": "2026-11-19T05:47:43+09:00",
+  "headline": "神戸で無許可ポーカー大会の主催者4人が逮捕され、大会主催者の摘発は全国初。中東ではイランがクウェートの米軍基地を攻撃し、エヌビディアは好決算も日経平均は小幅高にとどまった。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "OpenAI「ChatGPT for Sales」開始、CRM等30超の連携",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIは11月17日、営業業務向けの「ChatGPT for Sales」を発表した。自社製Salesプラグインと、Salesforce・HubSpotなど30を超えるパートナープラグインで、商談準備から案件レビューまでをChatGPT内で完結させる。",
+          "detail": "**背景**\nOpenAIはChatGPTを業務の「入口」にする取り組みを進めており、今回は営業部門に特化したパッケージを打ち出した。\n\n**何が発表されたか**\n- OpenAI製の**Salesプラグイン**と、**30以上**の新規・拡充パートナープラグインを組み合わせた構成（FourWeekMBAはソリューションページ上で33社、うちCRMが7社と集計）\n- 顧客レコード、通話メモ、営業資料をChatGPTに取り込み、アカウント調査・商談準備・フォローアップ・パイプラインレビューに活用\n- 連携先の例：CRMはSalesforce、HubSpot、Close、monday CRM。通話メモはGong、Otter.ai、Granola、ChatGPTのMeetingsプラグイン。見積・契約はDocusign、Ironclad、PandaDoc、ServiceNow CPQなど\n- Business／Enterpriseの管理者がワークスペースのプラグイン管理から有効化・既定インストールを制御可能\n\n**未確定の点**\n- 個別の料金は示されておらず、利用チーム数も非公表\n- どのプラグインが新規でどれが拡充かは媒体により記述が異なる（未確認）\n\n**今後の見通し**\n営業以外の職種別パッケージが続く可能性があり、CRMベンダー側のAI機能との競合・補完関係が注目点となる。",
+          "why_it_matters": "既に使っているCRMや通話録音ツールがプラグイン対応していれば、新システムを入れずに「商談前の下調べ」「議事録からのフォロー文面作成」をすぐ試せる。管理者による接続範囲の統制方法を先に決めておくのが導入の鍵。",
+          "importance": 3,
+          "published": "2026-11-17",
+          "sources": [
+            {
+              "title": "Unite.AI: OpenAI Launches ChatGPT for Sales Across the Deal Cycle",
+              "url": "https://www.unite.ai/openai-launches-chatgpt-for-sales-across-the-deal-cycle/"
+            },
+            {
+              "title": "MLQ.ai: OpenAI launches ChatGPT for Sales with a sales plugin and more than 30 partner apps including Salesforce and HubSpot",
+              "url": "https://mlq.ai/news/openai-launches-chatgpt-for-sales-with-a-sales-plugin-and-more-than-30-partner-apps-including-salesforce-and-hubspot/"
+            },
+            {
+              "title": "FourWeekMBA: ChatGPT for Sales Lists 33 Partner Plugins, Including 7 CRMs",
+              "url": "https://fourweekmba.com/ai-chatgpt-for-sales-lists-33-partner-plugins-including-7-crms/"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Google、日本政府・重要インフラにサイバー防御AIを早期提供",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Google Cloudは11月17日、日本の行政機関や金融・電力・通信など重要インフラ事業者に、サイバー防御特化AI「Gemini 4 Carbon for Cyber」などを早期提供すると発表した。AIによる無償の脆弱性診断プログラムや人材育成計画もあわせて示した。",
+          "detail": "**背景**\n政府が11月6日に決定した「サイバーセキュリティ緊急対策パッケージ」を受けた発表。Google CloudのThomas Kurian CEOは16日に片山さつき財務大臣と会談したと報じられている。\n\n**発表内容**\n- サイバー防御特化モデル**「Gemini 4 Carbon for Cyber」**と、脆弱性を自動検知・修復するAIエージェント**「CodeMender」**への早期アクセスを、国家サイバー統括室、デジタル庁などの行政機関、金融機関、重要インフラ事業者に提供\n- 無償の脆弱性診断プログラム**「Scan for Good」**：重要な政府機関や地方公共団体などを対象に、AIを活用した「Wiz Red Agent」で外部から診断し、修正方法の案内とあわせて提供\n- 脅威インテリジェンスの共有や国内クラウド運用の強化\n- **2030年までにAI・クラウド・サイバー人材100万人**の育成を目指す\n\n**未確定の点**\n- 早期アクセスの具体的な条件、診断の申込方法や対象範囲の詳細は未確認\n- 海外企業のAIに国内防御を委ねることへの懸念も出ている\n\n**今後の見通し**\n「攻撃者より先にAIで脆弱性を見つける」防御側のAI活用が、政府調達を起点に民間へ広がるかが焦点。",
+          "why_it_matters": "AIによる脆弱性の自動検知・修復は、セキュリティ人材が足りない中堅企業ほど効果が大きい領域。自社が重要インフラのサプライチェーンに関わるなら、取引先経由で同種ツールの導入を求められる可能性も視野に入れたい。",
+          "importance": 3,
+          "published": "2026-11-17",
+          "sources": [
+            {
+              "title": "Impress Watch: グーグル、最新サイバー防御AIモデルを日本政府に提供",
+              "url": "https://www.watch.impress.co.jp/docs/news/2157194.html"
+            },
+            {
+              "title": "Google Cloud 公式ブログ: Google Cloud、日本のサイバーセキュリティ強化と、 AI の導入や人材育成を加速する新たな取り組みを発表",
+              "url": "https://cloud.google.com/blog/ja/products/gcp/announces-initiatives-to-strengthen-cybersecurity-and-accelerate-ai?hl=ja"
+            },
+            {
+              "title": "NOVAIST: Google Cloud、日本の行政・金融機関に防御AIを早期提供へ 無償の脆弱性診断も発表",
+              "url": "https://novaist.jp/articles/google-cloud-japan-cyber-ai/"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "三菱UFJ銀行、松尾研系と提携し相続分野で「遍在型AGI」実証",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "MUFGと三菱UFJ銀行は11月17日、松尾研究所およびThird Intelligenceとの包括的パートナーシップ契約を発表した。Transformerとは異なる方式の「遍在型AGI」で金融特化モデルを共同開発し、相続領域での実証を始める。",
+          "detail": "**背景**\nThird Intelligenceは東京大学・松尾豊教授が関わる松尾研究所から生まれたAI企業で、使うほど成長する「遍在型AGI」の開発を掲げる。三菱UFJ銀行は2025年11月に同社への出資と協業覚書を発表しており、今回それを包括提携に格上げした形。\n\n**何が起きたか**\n- 三菱UFJ銀行・松尾研究所・Third Intelligenceの3者で包括的パートナーシップ契約を締結\n- 「遍在型AGI」を用いた**金融特化モデルの共同開発**\n- 家庭ごとに事情が異なる**相続領域で概念実証（PoC）**を開始\n- 報道によれば、相続サービス「エムット」のAIコンシェルジュが最初の導入対象になる見込み（未確認）\n\n**未確定の点**\n- 一般向けの提供開始時期は示されていない\n- 第三者による性能比較の条件・結果やPoCの成果は未公表\n\n**今後の見通し**\nメガバンクが汎用LLMの利用にとどまらず、国産の別方式モデルを業務特化で育てる動きとして、他の金融機関の追随があるかが注目される。",
+          "why_it_matters": "相続のように「個別事情が多く、説明に時間がかかる」相談業務は、AIコンシェルジュの典型的な適用先。自社の相談窓口でも、まず定型部分の一次対応からAI化を検討する参考になる。",
+          "importance": 2,
+          "published": "2026-11-17",
+          "sources": [
+            {
+              "title": "ITmedia AI＋: MUFG、松尾豊教授ら設立のAIスタートアップと提携 「遍在型AGI」活用へ",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2611/17/2000003260/"
+            },
+            {
+              "title": "NOVAIST: 三菱UFJ銀行、松尾研究所などと包括提携 次世代AI「遍在型AGI」を相続分野で実証",
+              "url": "https://novaist.jp/articles/mufg-agi-finance-partnership/"
+            },
+            {
+              "title": "ニッキン: MUFG、松尾豊氏参画2社と提携 相続でAI活用の実証開始",
+              "url": "https://www.nikkinonline.com/article/440713"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "アリババ「Qwen4-Max」公開、100万トークン文脈と画像・動画理解",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "アリババは11月16日、Qwen4世代の最初のモデル「Qwen4-Max」を公開した。総パラメータ2.4兆のMoE構成で100万トークンの文脈長とネイティブな視覚理解を備え、タスク当たりコストを約60%削減したとしている。",
+          "detail": "**背景**\nQwenシリーズは中国発の主要モデル群で、前世代のQwen3.8-Maxは8月に重みが公開されていた。\n\n**主な仕様（アリババ発表・報道ベース）**\n- **2.4兆パラメータのMoE**、トークン当たりのアクティブは**710億**（Qwen3.8-Maxより25%少ない）\n- **100万トークン**のコンテキスト、テキスト・画像・動画を入力可能\n- 自社ベンチマーク「Work360」で前世代を上回り、**トークン使用量35%減、タスク当たり平均コスト約60%減**\n- API価格は入力100万トークンあたり1.50ドル、出力4.50ドルと報じられている\n- QwenCloudのAPIのほか、QwenWork、Qoder、Qwen Studioで利用可能\n- サイバー悪用に対するガードレールを強化したと報道\n\n**注意点**\n- 今回は**API提供のみで重みは非公開**。小型のQwen4モデルは後日オープンウェイト化予定だが時期は未定\n- 性能値はアリババ自身の主張で、独立評価は限定的（未確認）\n\n**今後の見通し**\n低価格・長文脈を武器に、米国勢との価格競争がさらに進む可能性がある。",
+          "why_it_matters": "長い契約書や大量の画像・動画をまとめて処理する用途で、コストを抑えた選択肢が増えた。ただし中国系APIの利用はデータ所在や社内規程の確認が前提になる。",
+          "importance": 2,
+          "published": "2026-11-16",
+          "sources": [
+            {
+              "title": "MarkTechPost: Alibaba Releases Qwen4-Max: 2.4T MoE, 71B Active, 1M Context",
+              "url": "https://www.marktechpost.com/2026/11/16/alibaba-qwen4-max-release/"
+            },
+            {
+              "title": "Alibaba Cloud: Alibaba Unveils Qwen4-Max: New AI Teammate for Work, Creativity, and Discovery",
+              "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
+            },
+            {
+              "title": "AIwire: Alibaba Releases Qwen4-Max with 2.4 Trillion Parameters",
+              "url": "https://www.hpcwire.com/aiwire/2026/11/16/alibaba-releases-qwen4-max-with-2-4-trillion-parameters/"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "Mistral、AIエージェント「Vibe」のデスクトップ版を公開",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "仏Mistral AIは、チャット兼コーディングエージェント「Mistral Vibe」（旧Le Chat）のmacOS／Windows向けデスクトップアプリを公開した。エージェントをローカルでもリモートでも実行でき、欧州の開発者にはProプランを3カ月無料で提供する。",
+          "detail": "**背景**\nMistralはLe Chatを「Mistral Vibe」に刷新し、チャットとコーディングエージェントを統合してきた。10月には「Large 4」を投入しており、今回はクライアント側の強化となる。\n\n**何が発表されたか**\n- **macOS／Windows向けデスクトップアプリ**を公開（Linux版は予定ありだが時期未定）\n- エージェントを**ローカル・リモートの両方で実行**し、デスクトップから直接開発成果を出荷できる\n- 内部は「Vibe CLI」エンジンを利用し、**Git worktree**で複数のコーディング作業を並行して扱える\n- 音声入力は同社の音声モデル「Voxtral」を利用\n- 欧州で開発する利用者向けに、プロモコードで**Vibe Proを3カ月無料**\n\n**限界・論点**\n- The Decoderは、Anthropicのデスクトップアプリと異なりコンピューター操作（computer use）機能への言及がないと指摘し、「追い上げ段階」と評価\n\n**今後の見通し**\n欧州企業の「データ主権」ニーズを背景に、米国勢の代替としての採用が広がるかが焦点。",
+          "why_it_matters": "欧州系ベンダーのエージェントを手元PCで試せるようになり、米国クラウドへの依存を下げたい企業にとって比較候補が増えた。コーディングの並行作業を小さなチームで試す入口として使える。",
+          "importance": 2,
+          "published": "2026-11-17",
+          "sources": [
+            {
+              "title": "TestingCatalog: Mistral launches Vibe desktop app for macOS and Windows",
+              "url": "https://www.testingcatalog.com/icymi-mistral-launches-vibe-desktop-for-macos-and-windows/"
+            },
+            {
+              "title": "The Decoder: Mistral plays catch-up with Vibe Desktop as rivals already command full operating systems",
+              "url": "https://the-decoder.com/mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operating-systems/"
+            },
+            {
+              "title": "Mistral AI on X: Mistral Vibe is now available on Desktop!",
+              "url": "https://x.com/MistralAI/status/2123073168659141119"
+            }
+          ]
+        },
+        {
+          "id": "ai-6",
+          "title": "NVIDIA、科学研究エージェント基盤「Nemotron for Science」",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "NVIDIAはスパコン学会SC26で11月16日、研究者が分野特化の科学エージェントを構築するための「Nemotron for Science」を発表した。視覚言語モデル「Nemotron 3.5 Super VL」や化学データセットを含み、米アルゴンヌ国立研究所や理研などが採用する。",
+          "detail": "**背景**\n生成AIを研究開発そのものに組み込む「AI for Science」の流れの中で、NVIDIAはモデル・データ・評価をまとめた基盤を打ち出した。\n\n**何が発表されたか**\n- 視覚言語モデル**「Nemotron 3.5 Super VL」**、科学向け評価、新しい**オープンな化学データセット**、学習レシピをセットで提供\n- 研究者が自前の専門データで追加学習し、科学計算ツールを操作する**分野特化エージェント**を構築できる\n- 早期採用：米**アルゴンヌ国立研究所**、独**ユーリッヒ・スーパーコンピューティング・センター**が創薬・科学発見エージェントに統合。**理研**はスパコン基盤「RIKYU」でNemotron 3.5 Super VLを提供\n- NVIDIA発表値として、化学反応図の読み取りベンチマーク「RxnScribe」で注釈付き反応の約76%を復元\n\n**注意点**\n- 独立系の分析は「完成した“AI科学者”ではなく、研究者が自分で仕立てるツールキット」と評価\n- ベンチマーク値はベンダー発表（第三者検証は未確認）\n\n**今後の見通し**\n国内でも理研経由で利用環境が整い、大学・企業研究所での試行が進む可能性がある。",
+          "why_it_matters": "化学・素材・製薬などR&D部門では、論文や図表からのデータ抽出、実験計画の補助に使える土台がオープンに近い形で揃いつつある。自社の専門データを持つ企業ほど差別化しやすい。",
+          "importance": 2,
+          "published": "2026-11-16",
+          "sources": [
+            {
+              "title": "NVIDIA Newsroom: NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents"
+            },
+            {
+              "title": "XenoSpectrum: NVIDIA Nemotron for Science agents evidence review",
+              "url": "https://xenospectrum.com/nvidia-nemotron-for-science-agents-evidence-review/"
+            }
+          ]
+        },
+        {
+          "id": "ai-7",
+          "title": "xAI、自律型エージェント開発基盤「Grok Agents」を開発者向けに投入",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "xAIは11月17日ごろ、Grokが複数ステップのタスクを自律的に計画・実行する開発者向けプラットフォーム「Grok Agents」を投入したと報じられた。Web検索、コード実行、ファイル処理、カスタムツールを組み合わせて使える。",
+          "detail": "**背景**\nxAIはこれまでにコーディングエージェント「Grok Build」（6月にGrok Build 0.1のAPIを公開ベータ化）や、長時間の作業を継続できる「Grok 4.6」を投入してきた。今回は汎用エージェント開発基盤への拡張となる。\n\n**報じられた内容**\n- Grokが**複数ステップのタスクを自律的に計画・実行**するための開発者向けプラットフォーム\n- 利用可能なツール：**Web検索、コード実行、ファイル処理、カスタムツール**\n- 訴求点は速度、Xプラットフォーム由来のリアルタイム情報、マスク氏関連事業との統合\n- ドキュメントと価格はxAIの開発者サイトに掲載とされる\n\n**注意点**\n- 詳細な報道は1媒体（All Things Elon）とそれを引用するニュースダイジェストに限られ、xAI公式の一次情報は確認できていない（**未確認**）\n- 価格や提供範囲は未確認\n\n**今後の見通し**\nOpenAI、Anthropic、Microsoftなどが相次いでエージェント基盤を出す中、リアルタイム情報の強みが差別化になるかが焦点。",
+          "why_it_matters": "SNS上の最新動向を拾う調査・モニタリング業務を自動化したい場合の候補になりうる。ただし情報が限定的なため、本格採用は公式ドキュメントと価格の確認後に。",
+          "importance": 1,
+          "published": "2026-11-17",
+          "sources": [
+            {
+              "title": "All Things Elon: xAI Launches Grok Agents for Developers",
+              "url": "https://www.allthings-elon.com/articles/xai-grok-agents-developer-launch-2026-11-17"
+            },
+            {
+              "title": "RUDI: AI News for November 17, 2026: California–OpenAI Agent Lawsuit, xAI Grok Agents, U.S. Chip Export Licenses, AI Workplace Pressure",
+              "url": "https://learnrudi.com/insights/rudi-daily-ai-news-2026-11-17.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": [
+        {
+          "id": "poker-1",
+          "title": "神戸の無許可ポーカー大会で主催者4人逮捕、全国初の風営法違反",
+          "subcategory": "法規制・行政",
+          "summary": "兵庫県警は、7月に神戸市内で無許可のポーカー大会を開いたとして「兵庫ポーカー連盟」を名乗る男4人を風営法違反（無許可営業）容疑で逮捕しました。ポーカー大会の主催者が逮捕されるのは全国で初めてで、県警は賭博や賞品提供の違反も視野に捜査しています。",
+          "detail": "**何が起きたか**\n\n兵庫県警は11月18日、神戸市中央区の会社役員・荒木友樹容疑者（51）ら41〜52歳の男4人を風営法違反（無許可営業）容疑で逮捕したと発表しました。県警によると、ポーカー大会の主催者が逮捕されるのは全国で初めてです。逮捕日は報道により「9日に3人、17日に1人」などの記載があり、細部は未確認です。\n\n**大会の概要（報道ベース）**\n\n- 2026年7月24〜26日、神戸・北野の貸会場でトランプ台14台を置いて開催\n- 延べ541人が参加し、参加費（1人3千〜10万円）などで約1000万円を売り上げ、数百万円の利益とみられる\n- 順位に応じたポイント付与や、優勝者への神戸牛などの賞品提供があった\n\n**警察の判断と主催者の主張**\n\n- 大会9日前に通報があり、県警は「2日以上の開催で継続性がある」「参加費で利益が出る」ことから、ゲームセンター等と同様に公安委員会の許可が必要だと計3回警告。それでも開催され、最終日に強制捜査に入った\n- 4人は開催は認める一方「許可がいるとは思っていなかった」と容疑を一部否認。「ポーカーは遊技ではなく競技、3日間なので継続的ではないと弁護士に言われた」との趣旨の主張も報じられている\n- 県警は賭博や風営法の賞品提供禁止に当たる可能性も捜査中\n\n**今後の見通し**\n\n業界ではJPBA・PPCJが10月末に店舗運用指針を公表し、賞品提供の禁止などを明記したばかりです。今回の立件で、店舗外の単発・短期イベントでも「営利性＋継続性」があれば許可が必要という警察の見解が明確になり、各地の大会主催者が開催形態や許可取得を見直す可能性があります。起訴の有無や賭博罪での立件は未確認です。",
+          "why_it_matters": "アカデミーとして大会・交流イベントを開く場合、参加費収入と2日以上の開催は許可要否の判断材料になり、賞品提供は違反リスクがある点を押さえ、イベント設計を風営法・店舗運用指針に照らして再点検すべきです。受講生への法令教育のよい教材にもなります。",
+          "importance": 3,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "神戸新聞NEXT: 神戸で違法ポーカー大会、3日間で数百万円利益か　順位に応じて賞品付与　逮捕の4人、容疑を一部否認",
+              "url": "https://www.kobe-np.co.jp/news/jiken/202611/0021048894.shtml"
+            },
+            {
+              "title": "サンテレビニュース: 神戸で無許可のポーカー大会 主催者の男4人を逮捕 風営法違反の疑いで全国初",
+              "url": "https://www.sun-tv.co.jp/suntvnews/news/2026/11/18/97945/"
+            },
+            {
+              "title": "朝日新聞（Yahoo!ニュース）: 「兵庫ポーカー連盟」4人逮捕 大会無許可開催容疑、神戸牛など賞品",
+              "url": "https://news.yahoo.co.jp/articles/fcc756cf147bc831bb1ade338c2f5e8fbf27bb25"
+            },
+            {
+              "title": "The Japan Times: Four men arrested over unauthorized poker tournament, a first in Japan",
+              "url": "https://www.japantimes.co.jp/news/2026/11/18/japan/crime-legal/unauthorized-poker-tournament/"
+            }
+          ]
+        },
+        {
+          "id": "poker-2",
+          "title": "ポーカーチェイス、アニメ「陰の実力者になりたくて！」と初コラボ",
+          "subcategory": "業界・店舗・アプリ",
+          "summary": "Skyfallは、オンラインポーカーゲーム『ポーカーチェイス』と人気TVアニメ「陰の実力者になりたくて！」の初コラボイベントを11月25日〜12月16日に開催すると発表しました。アニメIPとの連携で、ポーカー未経験層への接点拡大を狙う動きです。",
+          "detail": "**概要**\n\n株式会社Skyfallは11月18日、同社が運営するオンラインポーカーゲーム『ポーカーチェイス』で、TVアニメ「陰の実力者になりたくて！」との初コラボイベントを開催すると発表しました。\n\n- 期間：2026年11月25日〜12月16日（期間限定）\n- 形式：ゲーム内コラボイベント（具体的な報酬・企画内容は未確認）\n\n**背景**\n\n『ポーカーチェイス』は、JOPTの公式オンライン予選やMain Event Online Day 1の開催、17LIVEとの冠トーナメントなど、ライブ大会との連携を進めてきた国内の代表的なポーカーアプリです。今回はアニメファン層という、従来のポーカー愛好家とは異なる層への訴求となります。\n\n**今後の見通し**\n\n- アニメ・配信者などのIPコラボによる新規ユーザー流入が続けば、ルールや戦略を基礎から学びたい初心者層が増える可能性\n- 年末のJOPT 2027 Tokyo #01（12/24〜）に向けたオンライン予選との相乗効果も想定されます（連動の有無は未確認）",
+          "why_it_matters": "アプリ経由でポーカーを知った初心者は、次に体系的な学習先を探す層になり得ます。コラボ期間に合わせた入門講座やアプリ利用者向けの導線づくりを検討する価値があります。",
+          "importance": 1,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "PR TIMES: 『ポーカーチェイス』が人気TVアニメ「陰の実力者になりたくて！」と初コラボ！11/25～12/16 期間限定イベント開催決定！",
+              "url": "https://prtimes.jp/main/html/rd/p/000000194.000045762.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】イラン、クウェートの米空軍基地を攻撃　米のケシュム島攻撃に報復",
+          "subcategory": "国際",
+          "summary": "イランは11月18日、米軍によるケシュム島のミサイル発射拠点攻撃への報復として、クウェートの米軍基地とバーレーンを攻撃した。クウェートへの攻撃は9月以来で、湾岸での応酬が再び広がっている。",
+          "detail": "**背景**\n\n米国とイスラエルは2月28日にイランを攻撃しました。イランはその後、イスラエルや、米軍基地を受け入れている湾岸諸国に反撃を続けてきました。約2カ月間は目立った攻撃がありませんでしたが、ここ数日はバーレーンの米軍施設への攻撃が繰り返されていました。\n\n**何が起きたか**\n\n- 17日、米軍機がイラン南部ケシュム島のミサイル発射拠点を攻撃しました（既報）。米側は、バーレーンの米軍レーダー施設などへの攻撃に対する報復だとしています。\n- 18日未明、イランはクウェートのアリ・アル・サレム空軍基地を攻撃しました。国営放送によると、標的は防空システムと発射台です。イランがクウェートを攻撃したのは9月以来です。\n- バーレーン軍は複数の攻撃を迎撃したと発表しました。両国とも被害は報告していません。\n- 米軍は、今週のイランによる攻撃で米兵の負傷者はいないとしています。\n\n**反応**\n\n- サウジアラビアは攻撃を非難し、クウェート外務省は「犯罪的」だと批判しました。\n- ホワイトハウスは、米本土への信頼できる脅威を示す証拠は現時点でないとしています。\n\n**今後**\n\n19日に深圳で予定されている米中ロ首脳会談では、イラン情勢が主な議題になる見通しです。原油価格やホルムズ海峡周辺の海運への影響に注意が必要です。",
+          "why_it_matters": "湾岸の米軍拠点を巡る攻撃の応酬が再び強まれば、原油価格や中東に依存する日本のエネルギー調達に直接影響する。",
+          "importance": 3,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Boston Globe: Iran widens Gulf attacks by targeting a US air base in Kuwait and sites in Bahrain",
+              "url": "https://www.bostonglobe.com/2026/11/18/business/us-iran-gulf-attacks-kuwait/"
+            },
+            {
+              "title": "Cyprus Mail: Iran fires at Kuwait after US strike on Qeshm island",
+              "url": "https://cyprus-mail.com/2026/11/18/iran-fires-at-kuwait-after-us-strike-on-qeshm-island"
+            },
+            {
+              "title": "NewsNation: US-Iran war updates: Iran fires on US bases after Qeshm Island strike",
+              "url": "https://www.newsnationnow.com/world/us-iran-war-kuwait-bahrain-strikes/"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "高市首相がプーチン氏と対話　ウクライナ侵略後初の日ロ首脳対面",
+          "subcategory": "国際",
+          "summary": "高市首相は11月18日、APEC首脳会議が開かれている中国・深圳でロシアのプーチン大統領と対話した。拘束された北海道新聞記者の即時解放などを求めた。",
+          "detail": "**何が起きたか**\n\n- APEC首脳会議の夕食会の後、高市首相とプーチン大統領が対話しました。日経新聞によると約30分間で、毎日新聞は「短時間懇談」と報じています。\n- 日本政府は正式な首脳会談ではなく、立ち話や懇談といった柔軟な形式でロシア側と調整してきました。\n- 日ロ首脳の対面は2019年9月以来約7年ぶりです。2022年のウクライナ侵略以降では初めてです。\n\n**日本側の主な要求**\n\n- ロシア当局に拘束された北海道新聞記者の即時解放\n- 日本たばこ産業（JT）の現地法人がロシア企業の一時管理下に置かれた問題への対応\n- プーチン氏が8月に択捉島を初めて訪問したことへの抗議も行う見通しだと報じられていました（実際に抗議したかは未確認）。\n\n**今後**\n\n対ロ制裁でG7と足並みをそろえながら、日本固有の懸案をどう解決するかが課題です。ロシア側の発表内容や、記者解放に向けた具体的な動きがあるかが焦点です。",
+          "why_it_matters": "ウクライナ侵略後に途絶えていた日ロ首脳の直接対話が再開した。邦人保護や北方領土を巡る今後の外交の起点になりうる。",
+          "importance": 3,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "日本経済新聞: 日ロ首脳が対話、ウクライナ侵略以降初 首相は邦人記者解放など要求",
+              "url": "https://www.nikkei.com/article/DGXZQOUA10AXR0Q6A111C2000000/"
+            },
+            {
+              "title": "産経新聞（Yahoo!ニュース）: 高市早苗首相、ロシアのプーチン大統領と対話 中国・深圳で、道新記者の即時解放求める",
+              "url": "https://news.yahoo.co.jp/articles/5912fc68f043bf8d14296a3856cd23d410725e07"
+            },
+            {
+              "title": "毎日新聞（Yahoo!ニュース）: 高市首相、夕食会でプーチン氏と接触へ 北方領土訪問に抗議か",
+              "url": "https://news.yahoo.co.jp/articles/c8e2028a7942e8950b8811cec90eb3d6116325c9"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "エヌビディア決算、売上高1158億ドルで予想超え　日経平均は乱高下",
+          "subcategory": "経済・マーケット",
+          "summary": "米エヌビディアの8〜10月期決算は、売上高が前年同期比103%増の1158億ドルとなり、市場予想を上回った。ファン氏の辞任後初の決算で、18日の日経平均は一時700円超上昇したが、164円高の5万9024円で取引を終えた。",
+          "detail": "**決算のポイント（2027年度第3四半期）**\n\n- 売上高は1158億ドルで、前期比20%増、前年同期比103%増でした。LSEG集計の市場予想1091億ドルを上回りました。\n- データセンター部門の売上高は1076億ドルです。\n- 1株利益はGAAPベースで2.70ドルでした。\n- 11月〜1月期の売上高見通しは1300億ドル（上下3%）で、アナリスト予想平均の1251億ドルを上回りました。ただし、この期は1週間多く、その分が90億〜100億ドル程度押し上げているとの指摘があります。\n- 見通しには中国向けのデータセンター売上高を含めていません。\n- 共同創業者ジェンスン・ファン氏のCEO辞任後、初の決算です。現在はコレット・クレス氏が暫定CEOを務めています。\n\n**市場の反応**\n\n- 18日の日経平均は3日ぶりに反発し、163円85銭高の5万9024円28銭で終えました。取引時間中は上下500円超の乱高下となりました。\n- 上昇はアドバンテスト1銘柄の寄与が大きく、TOPIXは16.02ポイント安の3824.00で終えました。\n- CNBCは、好決算でも後継CEOを巡る不透明感が残ると指摘しています。\n\n**今後**\n\n後継CEOの人選と、AI投資が今後も続くかどうかが、半導体株全体の方向を左右します。",
+          "why_it_matters": "AI相場をけん引する企業の業績は堅調だが、経営体制の不透明感が上値を抑えている。日本の半導体関連株や指数にも直結する。",
+          "importance": 3,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "CNBC: Nvidia (NVDA) Q3 2027 earnings report",
+              "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
+            },
+            {
+              "title": "CNBC: 'Who and what comes next': Analysts expect Nvidia investor uncertainty despite earnings beat",
+              "url": "https://www.cnbc.com/2026/11/18/nvidia-earnings-market-analysis.html"
+            },
+            {
+              "title": "時事通信（Yahoo!ファイナンス）: 日経平均、163円85銭高の5万9024円28銭で終了",
+              "url": "https://finance.yahoo.co.jp/news/detail/40d912f3eebf241877820375b3d74d0669ca4b0c"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "楽天証券に不正アクセス　最大1125万口座の情報漏洩の可能性",
+          "subcategory": "国内",
+          "summary": "楽天証券は11月17日、不正アクセスにより最大約1125万口座分の顧客情報が漏洩した可能性があると発表した。このうち最大約447万口座では、年収や金融資産を含む詳しい情報が流出したおそれがある。",
+          "detail": "**何が起きたか**\n\n- 楽天証券は11月16日、一部システムへの不正アクセスの可能性を検知しました。調査の結果、流出の疑いがあるのはテスト環境のシステムで管理していた情報だとしています。\n- 最大約1125万口座分の部店・顧客コードとログインIDが対象です。退会した顧客も含まれます。ログインIDは楽天IDとは別のものです。\n- このうち最大約447万口座分は、氏名、生年月日、住所、勤務先、電話番号、メールアドレス、出金先の銀行口座番号に加え、年収や金融資産の情報も含まれるとされます。\n- パスワードや暗証番号の漏洩は確認されていないと説明しています。原因は調査中です。\n\n**影響**\n\n- 18日の東京市場では楽天銀行がプライム市場の値下がり率1位となり、楽天グループ株も年初来安値をつけました。\n- 告知がトップページの目立たない場所にとどまったことにも批判が出ています。\n\n**利用者への注意点**\n\n- 不審なメール、SMS、電話、郵便物に注意してください。\n- 同社はパスキー認証の設定を勧めています。\n- 補償の内容はSNS上で出回っていますが、公式な詳細は未確認です。",
+          "why_it_matters": "ネット証券最大手級の大規模漏洩で、資産額や年収まで含まれる可能性がある。NISA利用者を中心に、フィッシングなどの二次被害に警戒が必要だ。",
+          "importance": 2,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Impress Watch: 楽天証券に不正アクセス 最大1125万口座の情報漏えい可能性",
+              "url": "https://www.watch.impress.co.jp/docs/news/2157207.html"
+            },
+            {
+              "title": "日本経済新聞: 楽天証券、年収など顧客情報漏洩 不正アクセスで最大447万口座分",
+              "url": "https://www.nikkei.com/article/DGXZQOUB179TR0X11C26A1000000/"
+            },
+            {
+              "title": "THE GOLD ONLINE（Yahoo!ニュース）: 楽天証券・最大1125万口座「情報漏洩」リスクが波及…【11月18日の国内株式市場概況】",
+              "url": "https://news.yahoo.co.jp/articles/958993ca34b05f5a2f2487a97e9d91a5044db60b"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "高市首相がAPEC出席で初訪中　習氏と握手も正式会談は見送りへ",
+          "subcategory": "国際",
+          "summary": "高市首相は11月18日、中国・深圳で開かれたAPEC首脳会議に出席し、議長の習近平国家主席と握手した。接触は約15秒で、日中関係の冷え込みを背景に正式な首脳会談は見送られる公算が大きい。",
+          "detail": "**背景**\n\n台湾有事を巡る高市首相の国会答弁をきっかけに日中関係が悪化してから、まもなく1年になります。今回は高市首相にとって初めての訪中です。\n\n**何が起きたか**\n\n- 首相は18日午後、ASEAN関連の日程を終えたマニラから深圳に入りました。会議は18〜19日の日程です。\n- 習主席とは会議場で握手しましたが、接触は約15秒でした。正式な会談は見送られる公算が大きいと報じられています。\n- トランプ米大統領は、習主席自らが空港で出迎える異例の厚遇を受けました。高市首相の到着時に花や音楽の歓迎がなかったことと対比し、「歓迎格差」と報じられています。政府関係者はこの差を「織り込み済み」としています。\n- 首相はトランプ氏とも短時間懇談し、インド太平洋情勢での緊密な連携を確認しました。\n\n**今後**\n\n- 19日には米中ロの3首脳会談が予定されています。ペスコフ大統領報道官によると、時間は1時間以内です。\n- 日本が米中ロ主導の議論の外に置かれないか、成果文書の内容とあわせて注目されます。",
+          "why_it_matters": "日中関係の冷え込みが首脳外交の場で目に見える形となった。米中が接近するなかで、日本の立ち位置が問われている。",
+          "importance": 2,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "日本経済新聞: 高市早苗首相と習近平国家主席が握手、中国・深圳のAPEC首脳会議に合わせ",
+              "url": "https://www.nikkei.com/article/DGXZQOUA182RH0Y6A111C2000000/"
+            },
+            {
+              "title": "テレビ朝日系（ANN）（Yahoo!ニュース）: 【速報】高市総理が初訪中…花も音楽もなく APEC首脳会議開幕も…“歓迎格差”",
+              "url": "https://news.yahoo.co.jp/articles/4f5146b4ec7fa70a1df849e412ca43ca0f6e5db5"
+            },
+            {
+              "title": "FNNプライムオンライン（Yahoo!ニュース）: 高市総理とトランプ大統領の出迎えの差は“織り込み済み”",
+              "url": "https://news.yahoo.co.jp/articles/d50178eaa1c67f915ff9d9d66a30a63657e24eca"
+            },
+            {
+              "title": "CNBC: Trump arrives in China for historic meeting with Xi, Putin",
+              "url": "https://www.cnbc.com/2026/11/18/trump-xi-putin-china-apec.html"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "「日本版DBS」犯歴確認システムに深刻な脆弱性　12月稼働を延期",
+          "subcategory": "国内",
+          "summary": "子どもと接する仕事に就く人の性犯罪歴を確認する「日本版DBS」で、国の専用システムに深刻な脆弱性が多数見つかり、12月の稼働が延期される。制度自体は予定どおり12月25日に施行し、当面は代替策で対応する。",
+          "detail": "**制度の概要**\n\n日本版DBSは、学校や保育所などが、子どもと接する仕事に就く人に性犯罪歴がないかを国を通じて確認する仕組みです。制度は12月25日に施行されます。\n\n**何が起きたか**\n\n- 中司宏こども政策担当相は11月18日、専用システムの稼働を延期すると明らかにしました。「深刻な脆弱性が多数発見された。システムの運用は当面行わない」と述べています。\n- 経緯は次のとおりです。\n  - 10月下旬：高市首相が脆弱性の点検を指示\n  - 11月4日：AIを使った点検を開始\n  - 11月12日：不正アクセスで情報が流出するおそれのある脆弱性が多数見つかる\n- こども家庭庁は脆弱性の詳細を公表していません。\n\n**今後**\n\n- システムが動き出すまでは、書類のやり取りを含む代替策で対応します。具体策は12月初めにも公表される見通しです。\n- 稼働の再開時期は「一定の期間を要する」とされ、示されていません。\n- 事業者の確認作業が増えることや、制度開始直後の運用の混乱が懸念されます。",
+          "why_it_matters": "極めて機微な犯歴情報を扱う国のシステムの安全性が問われた。教育・保育の現場の実務にも直結する。",
+          "importance": 2,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "日本経済新聞: 「日本版DBS」システム稼働延期へ　AIで脆弱性発覚、こども家庭庁",
+              "url": "https://www.nikkei.com/article/DGXZQOUA181O70Y6A111C2000000/"
+            },
+            {
+              "title": "NHK: 「日本版DBS」にぜい弱性見つかり来月の稼働遅れる見通し",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261118de77712"
+            },
+            {
+              "title": "教育新聞: 日本版DBS、システムに脆弱性 12月稼働は大幅延期、代替案検討",
+              "url": "https://www.kyobun.co.jp/article/2026111802"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "トランプ氏、フィリピンとの「大型」貿易合意を発表　防衛協力も拡大",
+          "subcategory": "国際",
+          "summary": "トランプ米大統領は11月18日、国賓として訪れたマニラで、フィリピンとの大型の二国間貿易合意と防衛協力の拡大を発表した。合意内容は公表されておらず、今回の訪問中の署名もない。",
+          "detail": "**何が起きたか**\n\n- トランプ大統領は、マラカニアン宮殿での国賓昼食会で「非常に大きな貿易合意」に達したと表明しました。\n- 合意の条件は両国とも明らかにしていません。マルコス大統領は、今回の訪問中には署名しないと述べています。\n- フィリピンのロムアルデス駐米大使によると、米国は食料供給やエネルギー調達の多様化を支援すると申し出ました。\n- 防衛面では、トランプ氏が就任以来50億ドルを超えるフィリピン向け武器売却を承認したと説明し、協力の拡大を表明しました。南シナ海での対中紛争に特化した新たな防衛上の約束はありませんでした。\n\n**背景**\n\n- フィリピンは米国の関税の引き下げを求めてきました。関税率の現状については報道によって数字が異なり、未確認です。\n- フィリピン国内では、EDCA（防衛協力強化協定）に基づく米軍駐留に反対する声も出ています。\n\n**今後**\n\nトランプ氏はこの後、深圳でのAPECと米中ロ首脳会談に向かいました。合意の詳細の公表時期が焦点です。",
+          "why_it_matters": "米国が中国を訪れる直前に、南シナ海の当事国であるフィリピンとの経済・安全保障の関係を固めた。地域の通商と安全保障の構図に影響する。",
+          "importance": 1,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Anadolu Agency: Trump announces US-Philippines trade deal, expanded defense cooperation",
+              "url": "https://www.aa.com.tr/en/asia-pacific/trump-announces-us-philippines-trade-deal-expanded-defense-cooperation/4128499"
+            },
+            {
+              "title": "The Manila Times: Trump: US, PH forge 'very big trade deal'",
+              "url": "https://www.manilatimes.net/2026/11/19/news/trump-us-ph-forge-very-big-trade-deal/2473330"
+            },
+            {
+              "title": "GMA News: Trump: US expanding defense cooperation with the Philippines",
+              "url": "https://www.gmanetwork.com/news/topstories/nation/1009932/trump-us-expanding-defense-cooperation-with-the-philippines/story/"
+            }
+          ]
+        },
+        {
+          "id": "world-8",
+          "title": "米国が「はしか排除国」の認定を失う　メキシコ・ボリビアも",
+          "subcategory": "国際",
+          "summary": "汎米保健機構（PAHO）は11月17日、米国、メキシコ、ボリビアの3カ国が、はしか（麻疹）の「排除」認定を失ったと発表した。同じ系統のウイルスが12カ月以上途切れずに流行していたことが理由。",
+          "detail": "**何が起きたか**\n\n- PAHOの独立委員会は、3カ国それぞれで、同じ遺伝子型・系統のはしかウイルスが12カ月以上続けて広がっていたと認定しました。\n- バルボサ事務局長がこの勧告を受け入れ、排除認定を取り消しました。\n- 米国は2000年から排除国の認定を受けており、約四半世紀ぶりにその地位を失いました。\n\n**背景**\n\n- 米州は2024年に地域として排除の地位を回復しましたが、2025年にはカナダで土着の流行が再び定着し、その地位を失っていました。\n- ワクチン接種率の低下が背景にあると指摘されています。\n\n**今後**\n\n- 3カ国は是正計画を提出する必要があります。そのうえで、12カ月間ウイルスの流行がないことを示す必要があります。\n- ケネディ厚生長官はX（旧ツイッター）で、認定の回復に取り組むと表明しました。\n- 米国との往来が多い日本でも、輸入症例に注意が必要です。",
+          "why_it_matters": "公衆衛生の先進国とされてきた米国で、ワクチンで防げる感染症の制御が後退したことを示す象徴的な出来事だ。渡航時の感染対策にも関係する。",
+          "importance": 1,
+          "published": "2026-11-17",
+          "sources": [
+            {
+              "title": "U.S. News: US Loses Measles Elimination Status After Nearly Three Decades; Mexico, Bolivia Also Lose Designation",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-11-17/us-loses-measles-elimination-status-after-nearly-three-decades"
+            },
+            {
+              "title": "NBC News: U.S. loses measles-elimination status, erasing decades of progress",
+              "url": "https://www.nbcnews.com/health/health-news/measles-no-longer-eliminated-us-rcna607920"
+            },
+            {
+              "title": "Health Policy Watch: United States, Mexico And Bolivia Lose Measles-Free Status",
+              "url": "https://healthpolicy-watch.news/three-countries-lose-measles-free-status/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月19日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月19日、木曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日はどんな内容ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、日本のポーカー業界で全国初となる大会主催者の逮捕、中東での攻撃の応酬、エヌビディアの決算、そしてAIの新サービスの話題です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカーで逮捕ですか。まずそこから聞きたいです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。兵庫県警が、7月に神戸市内で許可を取らずにポーカー大会を開いたとして、「兵庫ポーカー連盟」を名乗る男4人を風営法違反の疑いで逮捕しました。ポーカー大会の主催者の逮捕は全国で初めてです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "お店ではなく、大会の主催者が対象になったんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。県警は賭博や賞品の提供についても調べています。逮捕の日付は報道によって食い違いがあり、細かい点はまだ確認中です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "アカデミーとしては、どこに気をつければいいですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "大会や交流イベントを開くときは、参加費を取るか、賞品を出すか、何日開催するか、が許可の判断に関わります。業界団体の店舗運用指針と照らして、イベントの設計を見直しておくと安心です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "受講生に法律の知識を伝える教材にもなりそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "もう一つ、明るい話題も。ポーカーアプリの「ポーカーチェイス」が、人気アニメ「陰の実力者になりたくて！」と初のコラボを、11月25日から開催します。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "アニメ好きの人がポーカーを知るきっかけになりますね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。アプリで興味を持った初心者は、次に学ぶ場所を探します。コラボ期間に合わせた入門講座の案内などを考える価値があります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では国内外のニュースです。中東はまた緊張が高まっていますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。アメリカがイランのケシュム島を攻撃したことへの報復として、イランが18日、クウェートの米軍基地とバーレーンを攻撃しました。クウェートへの攻撃は9月以来です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "原油への影響が心配ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。日本のエネルギー調達や物価に直結するので、引き続き注意が必要です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "エヌビディアの決算はどうでしたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "8月から10月期の売上高は前の年の2倍以上、1158億ドルで、予想を上回りました。ただ、ファン氏の辞任後初めての決算で、経営への不安も残ります。18日の日経平均は一時700円以上上がりましたが、終わってみれば164円高の5万9024円でした。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "業績は強いけれど、すっきりしない、ということですね。外交の動きはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "高市首相が中国の深圳で開かれているエーペックに出席し、ロシアのプーチン大統領と対話しました。ウクライナ侵略の後、日ロ首脳が直接顔を合わせるのは初めてで、拘束された北海道新聞の記者の解放などを求めました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "中国の習近平主席とはどうだったんでしょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "握手はしましたが、わずか15秒ほどで、正式な首脳会談は見送られる見通しです。そして今日19日には、米中ロの3首脳による初めての会談が予定されています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内では、ほかにどんなニュースが？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "楽天証券が不正アクセスを受け、最大で約1125万口座の顧客情報が漏れた可能性があると発表しました。年収や金融資産の情報が含まれるおそれもあります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "利用している人は多いですよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。証券会社を名乗る偽のメールなど、二次被害に注意してください。また、性犯罪歴を確認する「日本版ディービーエス」の国のシステムに深刻な弱点が見つかり、12月の稼働が延期されます。制度そのものは12月25日に始まります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "子どもに関わる仕事の人には大事な話ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "海外では、トランプ大統領がフィリピンとの大型の貿易合意を発表しました。また、アメリカがはしかの「排除国」の認定を失ったことも伝えられています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、AIの話題をお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "オープンエーアイが、営業向けの「チャットジーピーティー・フォー・セールス」を始めました。セールスフォースやハブスポットなど、30を超えるツールと連携して、商談の準備から振り返りまでをチャットの中でこなせます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "新しいシステムを入れなくても、今の道具とつなげられるんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。体験レッスンに来た人への個別のフォロー文面づくりなど、アカデミーの集客にも応用できそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "グーグルは、日本の行政機関や電力・金融などの重要インフラに、サイバー防御に特化したAIを早めに提供すると発表しました。無料の脆弱性診断も用意しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "セキュリティ担当がいない会社ほど助かりそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "国内では、三菱ユーエフジェイ銀行が、松尾研究所などと組んで、相続の相談にAIを使う実証を始めます。個別の事情が多い相談業務をAIが手伝う例です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ほかにも新しいモデルが出ましたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アリババの「クウェン4マックス」、ミストラルのエージェント「バイブ」のデスクトップ版、エヌビディアの科学研究向け基盤などが続きました。選択肢がどんどん増えています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、今日のまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。1つ目、神戸で全国初のポーカー大会主催者の逮捕。イベントの設計を法律に照らして見直しましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、イランとアメリカの攻撃の応酬が続き、原油と物価に注意。今日は米中ロ首脳会談もあります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "3つ目、楽天証券で大規模な情報漏洩のおそれ。怪しいメールには注意です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ありがとうございました。それでは、今日も良い一日を。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "デイリーブリーフィング、アオイと"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ケンでした。"
+      }
+    ]
+  }
+}

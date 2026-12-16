@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:50:29+09:00",
+  "headline": "今週17〜18日の日銀会合で1.5%への利上げが有力。きょう発表の短観と、161円台後半まで進んだ円安への介入警戒に注目。AIはGoogleの「Gemini agent」がWorkspaceに標準搭載され始めた。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "「Gemini agent」世界展開 日本はWorkspace標準搭載",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Googleは12月9日、業務を自律的にこなす「Gemini agent」の企業向け段階的世界展開を開始し、日本ではGoogle Workspaceに標準機能として順次搭載する。専用アカウントを持つAI同僚「minis」もプレビュー公開され、Claudeも選択できる。",
+          "detail": "**背景**\n- 10月の「Gemini at Work」で初披露され、当初は一部大企業のみが利用していた。\n\n**何が起きたか**\n- 規模を問わず企業へ順次開放。Workspace Business Standard／Business Plusの新規セルフサービス顧客はWorkspaceアプリ内とスタンドアロン（Web・モバイル）で利用可能、Business Starterはスタンドアロン版のみ。\n- GmailやドキュメントなどWorkspaceと他社アプリを横断し、複数工程の業務を自律実行。\n- **minis**：専用アカウントを持つ特化型AI同僚としてプレビュー。管理者が有効にすればAnthropicのClaudeを選択可能。OpenAIモデルのプレビュー時期は媒体により差あり。\n- 従業員50人以下の日本の顧客向けに2027年3月31日まで15%割引との報道あり（一次情報は未確認）。\n- ネイティブのデスクトップアプリは後日提供予定。\n\n**今後**\n- 価格詳細は発表時点で流動的との指摘。一般向けGeminiアプリへの展開も予告されている。",
+          "why_it_matters": "既にGoogle Workspaceを使っている小規模事業者なら、新ツールを導入せずに生徒対応・資料作成・スケジュール管理の自動化を試せ、日本の小規模企業向け割引が事実なら導入コストも抑えられる。",
+          "importance": 3,
+          "published": "2026-12-09",
+          "sources": [
+            {
+              "title": "Google Blog: Bringing the Gemini agent to businesses everywhere",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion"
+            },
+            {
+              "title": "Google Cloud Blog（日本語）: Google Cloud、Gemini エージェントを提供開始",
+              "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent?hl=ja"
+            },
+            {
+              "title": "SiliconANGLE: Google just unleashed Gemini agent to transform the way people get work done",
+              "url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "学習塾向け「塾AI」提供開始 答えを渡さずヒントで導く",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "TOMOLUNが学習塾向けAIサービス「塾AI」の提供を12月10日に開始した。生徒に答えを直接返さずヒントで考えさせる設計で、生徒用88種・先生用32種のアプリを用意する。",
+          "detail": "**背景**\n- 生成AIの教育利用では「答えをそのまま渡してしまう」ことが課題とされてきた。\n\n**何が起きたか**\n- TOMOLUNが学習塾向けの「塾AI」を2026年12月10日から提供開始すると発表（プレスリリースの配信日自体は未確認）。\n\n**仕組み・数字**\n- 生徒の質問にはヒントから順に問いかけ、自力で考えさせる。\n- 生徒用アプリ88種、先生用アプリ32種。\n- 導入時の使い方説明と、導入後3か月を目安とした伴走支援付き。\n- 料金は塾の規模や使い方に応じた見積もり制。\n\n**周辺動向**\n- 学校向けではトリガーのAIエージェント「AI-Bou」が12月10日から冬休み向け「AI自習室」の無償キャンペーンを実施するなど、冬期講習シーズンに合わせた教育AIの動きが相次いでいる。",
+          "why_it_matters": "「答えを教えずヒントで導く」設計や講師用アプリのラインナップは、GLORY ACADEMYが自前でGPTs/Claudeのプロジェクトを作る際の設計テンプレートとしてそのまま参考になる。",
+          "importance": 2,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "PR TIMES: 学習塾向け「塾AI」提供開始 答えを渡さず、ヒントで考えさせるAIを生徒用88種・先生用32種のアプリで",
+              "url": "https://prtimes.jp/main/html/rd/p/000000004.000193779.html"
+            },
+            {
+              "title": "PR TIMES: 学校教育特化型AIエージェント「AI-Bou」、「AI-Bou 自習室」冬休み学習支援キャンペーンを開始",
+              "url": "https://prtimes.jp/main/html/rd/p/000000012.000187173.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "Midjourney V9が標準に Thinkingモードと4Kアップスケール",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "画像生成のMidjourneyが最新モデルV9をデフォルトに切り替えた。生成前にプロンプト解釈へ計算を割く「Thinkingモード」や、2K版に代わる4Kアップスケーラーを搭載する。",
+          "detail": "**何が起きたか**\n- V9がMidjourneyのデフォルトモデルに。切替日は12月9日・10日・11日と媒体により差があり、公式発表は検索結果では未確認。V8.2も引き続き選択可能。\n\n**主な新機能**\n- **Thinkingモード**：生成前にプロンプト解釈へ追加計算を投入。複数オブジェクトの配置や明示的なレイアウト、画像内テキストを含む場面で効果があるとされ、その分レイテンシは増える。`--thinking` フラグまたはWebメニューで有効化。\n- **4Kアップスケーラー**：従来の2K版を置き換え。標準解像度は4倍、HDは2倍、出力4,096pxとの報道。\n- 入力中のライブプレビュー、新しい編集モデル、V8.2比で最大4倍長いプロンプトに対応。\n\n**今後**\n- 画像内テキスト精度の向上は、広告・SNS用バナー用途での実用度に直結するため、実際の日本語文字の描画品質は要検証（未確認）。",
+          "why_it_matters": "講座告知バナーやSNS用ビジュアルなど、文字入り・レイアウト指定のある画像を外注せずに作れる余地が広がる。",
+          "importance": 1,
+          "published": "2026-12-11",
+          "sources": [
+            {
+              "title": "AlphaSignal: Midjourney V9 Ships 4K Upscaling, Live Previews, and Thinking Mode",
+              "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+            },
+            {
+              "title": "Convly: Midjourney V9 default 4K upscaling",
+              "url": "https://convly.ai/midjourney-v9-default-4k-upscaling/"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "MetaのAIエージェント「Muse」が韓国上陸 予約・購買を代行",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Metaは12月10日、個人向けAIエージェント「Muse」を韓国で提供開始した。Instagramと連携し、Webフォーム入力や予約・購買などのタスクを実行し、Musinsaや Olive Youngなど現地企業がローンチパートナーに名を連ねる。",
+          "detail": "**背景**\n- Museは9月に発表されたMetaの個人向けAIエージェント。韓国ではこれまでVPN経由でしか使えなかった。\n\n**何が起きたか**\n- 2026年12月10日に韓国で正式提供。iPhone・Androidアプリ、Webで利用可能。基本機能は無料、利用量を増やす有料サブスクもあり。\n- タスクの計画、Webフォーム入力、アプリを閉じた後の継続作業が可能。Instagramで見つけた場所や商品から行動につなげられる。\n- 韓国のローンチパートナー：Musinsa、29CM、MyRealTrip、Socar、Yogiyo、CJ Olive Young。\n\n**実力と限界**\n- Korea Timesの検証では、KTX（高速鉄道）の予約やCoupangでの買い物を決済直前まで進められたが、KTXでは決済完了に失敗。\n\n**競争環境**\n- 韓国ではOpenAIのDots、急成長中のPickle（12月10日時点でDAU98万）などが競合。Naverも独立アプリのエージェント「Bird」を年内に投入予定としているが、具体的な時期は未定。",
+          "why_it_matters": "SNS経由で「見つける→予約する」までAIが代行する流れが進むと、体験授業や説明会の予約導線をエージェントから扱いやすい形（明確なフォーム・空き枠表示）に整えておく価値が高まる。",
+          "importance": 1,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "The Korea Times: Meta's Muse enters Korea as AI agent race heats up",
+              "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up"
+            },
+            {
+              "title": "Korea JoongAng Daily: Meta brings Muse AI agent to Korea",
+              "url": "https://www.koreajoongangdaily.com/business/meta-brings-muse-ai-agent-to-korea/13017637"
+            },
+            {
+              "title": "Digital Today: Naver to launch AI agent Bird by year-end, competing with Pickle and Muse",
+              "url": "https://www.digitaltoday.co.kr/en/view/138354/naver-to-launch-ai-agent-bird-by-year-end-competing-with-pickle-and-muse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】日銀17〜18日会合、1.5%へ利上げ公算　14日に短観",
+          "subcategory": "経済・マーケット",
+          "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.25%程度から1.5%程度へ引き上げる方向で議論する見通しと報じられた。実現すれば1995年以来約31年ぶりの水準で、週明け14日には12月短観も公表される。",
+          "detail": "**背景**\n- 日銀は6月会合で1%程度、9月会合で1.25%程度へと約3カ月ペースで利上げしてきた。前回会合では基調的な物価上昇率が2%に達したと判断（NHK）。\n- 共同通信は、日銀が1.5%程度への引き上げ方針を政府に伝えたと報道。原油高や円安で物価が想定以上に上がるリスクを抑える狙いとされる。実現すれば「37年ぶりの年3回利上げ」。\n\n**今週の注目日程**\n- 14日(月)：日銀短観(12月調査)。大企業製造業DIは大和総研が+25、三菱総研が26と小幅改善を予想。\n- 17〜18日：日銀会合。ECB・英中銀も同じ週に会合予定で、海外の週間展望では利上げ予想が並ぶ。\n\n**論点**\n- 市場の織り込みは高い一方、日銀内には個人消費の弱さから慎重論もあるとされ、最終判断は市場動向を見極めて行うと報じられている（未確定）。\n- 焦点は利上げの有無に加え、植田総裁が追加利上げの道筋をどこまで示すか。1ドル=161円台の円安への影響も注目される。",
+          "why_it_matters": "住宅ローンや預金金利、企業の資金調達コストに直結する。円安や物価の行方を左右する年内最大の国内イベント。",
+          "importance": 3,
+          "published": "2026-12-11",
+          "sources": [
+            {
+              "title": "NHK: 日銀 17日から金融政策決定会合",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90032"
+            },
+            {
+              "title": "神奈川新聞(共同): 【独自】日銀、1・5%に今月利上げへ",
+              "url": "https://www.kanaloco.jp/news/social/article-1326519.html"
+            },
+            {
+              "title": "大和総研: 12月日銀短観予測",
+              "url": "https://www.dir.co.jp/report/research/economics/japan/20261209_026242.html"
+            },
+            {
+              "title": "FXStreet: Week ahead – BoE, ECB and BoJ take the spotlight after Fed hike",
+              "url": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "G20マイアミ首脳会議開幕へ　米中首脳会談で「休戦」延長焦点",
+          "subcategory": "国際",
+          "summary": "米国が議長国のG20首脳会議がフロリダ州マイアミ近郊のトランプ・ナショナル・ドラルで開かれ、中国の習近平国家主席も出席する。会期中のトランプ大統領との会談で、1月10日に期限を迎える米中貿易「休戦」の延長が焦点となる。",
+          "detail": "**概要**\n- 会場はトランプ大統領所有のトランプ・ナショナル・ドラル。フロリダ州で初のG20首脳会議。\n- 日程は中国側発表で13〜16日、ドラル市は首脳会議を14〜15日としており、資料により差がある。\n- 約30〜35カ国・地域の首脳級が来訪予定と地元報道。\n\n**米中関係**\n- トランプ大統領は、来年1月10日に期限を迎える中国との貿易摩擦の「休戦」を延長する意向を示した（NHK）。\n- 米中首脳の対面会談は今年4回目になる見通し。半導体密輸疑惑など懸案も残る。\n\n**見どころ**\n- 休戦延長の期間や関税・輸出規制の扱いが明示されるか。\n- 日本の首相の出席・日米首脳会談の有無は今回の検索では未確認。",
+          "why_it_matters": "米中の関税休戦が延長されるかは、世界の貿易・サプライチェーンや日本企業の業績見通しに直結する。",
+          "importance": 3,
+          "published": "2026-12-11",
+          "sources": [
+            {
+              "title": "WUSF(NPR): Trump set to meet Xi for the fourth time this year at G20 summit",
+              "url": "https://www.wusf.org/2026-12-11/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit"
+            },
+            {
+              "title": "NHK: トランプ大統領 中国との貿易摩擦「休戦」延長の意向",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89918"
+            },
+            {
+              "title": "NewKerala: Xi Jinping to attend G20 summit in Miami",
+              "url": "https://www.newkerala.com/news/a/xi-jinping-attend-g20-summit-miami-from-dec-543.htm"
+            },
+            {
+              "title": "City of Doral: Doral at the Center of G20",
+              "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "【続報】円、161円台後半と4カ月半ぶり安値　日米金利差",
+          "subcategory": "経済・マーケット",
+          "summary": "FRBが9日に0.25%の利上げを決め、円相場は一時1ドル=161円台後半と7月以来の円安水準に。片山財務相は「ちゅうちょなく果断な措置」と市場をけん制した。",
+          "detail": "**FRBの決定**\n- FRBは9日、政策金利を0.25%引き上げ4.00〜4.25%に（全会一致）。見通しでは2027年に追加2回の利上げを示唆。\n- 1月会合での追加利上げの可能性を指摘する声もある。\n\n**為替・株価**\n- NY市場で一時161円68銭、11日の東京市場でも161円台後半と約4カ月半ぶりの円安水準。\n- 11日のNYダウ終値は48,993.88ドル（前日比154.71ドル安）。早期の追加利上げ警戒で5万ドルを割り込んでいる。\n\n**当局の姿勢**\n- 片山財務相は「必要があればいつでもちゅうちょなく果断な措置をとる」と発言。7月末には日米当局の協調円買い介入があったとされ、介入警戒が強まる（介入水準は未確認）。\n\n**今後**\n- 来週の日銀利上げで金利差がどこまで縮むかが焦点。ただ海外では利上げ単独での円高効果に懐疑的な見方もある。",
+          "why_it_matters": "円安は輸入物価やガソリン・食料品価格を通じて家計を圧迫する。為替介入の有無は今週以降の大きな注目点。",
+          "importance": 2,
+          "published": "2026-12-12",
+          "sources": [
+            {
+              "title": "熊本日日新聞(共同): 円下落、一時161円68銭 4カ月半ぶり円安水準",
+              "url": "https://kumanichi.com/articles/2067028"
+            },
+            {
+              "title": "NHK: 片山財務相 円安けん制",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90282"
+            },
+            {
+              "title": "OANDA(共同): NY株式 11日終値",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121202000018/"
+            },
+            {
+              "title": "Greenleaf Trust: FOMC Update – Unanimous Raise, Two Hikes Signaled for 2027",
+              "url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "米イラン戦争続く　イランでエネルギー不足深刻、ホルムズで機雷情報",
+          "subcategory": "国際",
+          "summary": "米国・イスラエルとイランの戦争が続く中、イランでは冬のガス不足で計画停電や休校が広がり、米国との非難合戦となっている。13日にはイラン革命防衛隊がホルムズ海峡でタンカー5隻が機雷に触れたと主張したが、真偽は確認されていない。",
+          "detail": "**エネルギー危機**\n- テヘランなど各都市で2時間単位の停電が発生し、イラン政府は省エネのため一部の学校を閉鎖。ペゼシュキアン大統領は停電の原因を米国にあると非難し、米側はイランを揶揄（アルジャジーラ）。\n\n**ホルムズ海峡**\n- 13日、革命防衛隊は5隻のタンカーが機雷に触れたと主張。アルジャジーラのファクトチェックはこの主張を「誤り」と判定しており、未確認情報として扱う必要がある。\n- 12月1日にも同様の主張があり、原油先物(ブレント)が急伸した経緯がある。\n\n**周辺**\n- イエメン・アデンでは沿岸警備隊本部へのドローン攻撃で4人死亡（12日）。\n- 米下院は11日、戦争権限決議を再可決（4回目）したが、撤退期限や資金削減は含まれていない。\n\n**見通し**\n- 原油・海上輸送への影響は日本のエネルギー価格にも波及しうる。",
+          "why_it_matters": "ホルムズ海峡は日本の原油輸入の大動脈。情勢次第で原油価格・ガソリン代・円相場が動く。",
+          "importance": 2,
+          "published": "2026-12-13",
+          "sources": [
+            {
+              "title": "Al Jazeera: Iran war live: Five tankers hit mines; Two children killed in Yemen’s Taiz",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+            },
+            {
+              "title": "Al Jazeera: Tehran hits back after US taunts Iran over energy shortages and blackouts",
+              "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
+            },
+            {
+              "title": "Al Jazeera: Iran war updates: 4 killed in drone attack on coastguard HQ in Yemen’s Aden",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+            },
+            {
+              "title": "Al Jazeera: US House votes again to end war on Iran, with support of four Republicans",
+              "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "12月14日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。12月14日、月曜日のブリーフィングです。進行はアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。週明けですね。今日はどんな話題ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "週末をはさんだので、新しいニュースは少なめです。そのぶん今週の大きな予定を押さえましょう。中心は、今週後半の日銀の会合です。AIではグーグルの業務エージェントと、学習塾向けのAIを紹介します。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ではさっそく、日銀の話からお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "日銀は17日と18日に金融政策決定会合を開きます。政策金利を今の1.25%程度から1.5%程度に上げる方向で議論する見通しだと報じられています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "また上がるんですか。6月と9月にも上げていましたよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。ほぼ3か月ごとの利上げです。実現すれば、年に3回の利上げは37年ぶりになると報じられています。原油高や円安で、物価が想定以上に上がるのを抑える狙いとされています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "今日は何か発表があるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日14日の朝、日銀短観が発表されます。企業の景気の実感を聞く調査で、大企業・製造業の指数は小幅に良くなるという予想が出ています。この結果も会合の判断材料になります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、生活にはどう関わってきますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "住宅ローンの変動金利や預金の金利に、じわじわ効いてきます。会社でお金を借りている場合も、返済の負担が少しずつ増える方向です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "円安も続いていると聞きました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカの中央銀行が9日に0.25%の利上げを決め、日米の金利差が意識されて、円は一時1ドル161円台後半まで下がりました。約4か月半ぶりの円安水準です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "政府は何か言っていますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "片山財務大臣は、必要があればためらわず思い切った対応を取ると述べ、為替介入もあり得るとけん制しています。日銀の利上げでどこまで円安が止まるかが注目点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "海外の大きな動きはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカのフロリダ州マイアミで、G20の首脳会議が開かれます。トランプ大統領が持つゴルフリゾートが会場で、中国の習近平国家主席も出席する予定です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "注目は米中の会談ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。米中は貿易摩擦の休戦をしていて、その期限が来年1月10日です。トランプ大統領は延長する意向を示しているので、関税や輸出規制がどう扱われるかが焦点です。日本企業の業績見通しにも関わります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "中東の状況はどうでしょう？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカ・イスラエルとイランの戦争が続いています。イランでは冬のガス不足で計画停電が広がり、一部の学校が閉鎖されています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "13日には、イランの革命防衛隊が、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しました。ただ、アルジャジーラの検証ではこの主張は誤りと判定されていて、事実とは確認されていません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ホルムズ海峡というと、日本の原油の通り道ですよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。日本が輸入する原油の大動脈です。こうした情報が出るたびに原油価格が動き、ガソリン代や円相場にも響く可能性があります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、AIの話題に移りましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "Google（グーグル）が9日、業務を自動でこなすAI「Gemini agent（ジェミニ・エージェント）」を、規模を問わず企業向けに順次広げ始めました。日本ではWorkspace（ワークスペース）に標準機能として入っていきます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "具体的には何をしてくれるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "Gmail（ジーメール）やドキュメントなどをまたいで、いくつもの手順がある仕事を自分で進めます。さらに、専用のアカウントを持つAIの同僚「minis（ミニーズ）」もプレビュー公開され、そこではAnthropic（アンソロピック）のClaude（クロード）も選べます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "うちのような小さな事業者でも使えますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "すでにワークスペースを使っていれば、新しいツールを入れずに試せるのが利点です。従業員50人以下の日本企業に割引があるという報道もありますが、これは未確認です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "教育関係のAIはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "TOMOLUN（トモルン）という会社が、学習塾向けの「塾AI」を12月10日から提供しています。生徒が質問しても答えをそのまま渡さず、ヒントから順に問いかけて、自分で考えさせる作りです。生徒用のアプリが88種類、先生用が32種類あります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "答えを教えないAIというのは、ポーカーの学び場にも合いそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まさにそうです。GLORY ACADEMY（グローリー・アカデミー）で、ハンドの検討をAIに手伝わせるときも、正解を言うのではなく「なぜそう考えたか」を聞き返す設計にすると、受講生の力がつきます。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ほかに、画像生成のMidjourney（ミッドジャーニー）が新バージョンV9を標準にしました。画像の中の文字やレイアウトの指示に強くなったとされ、講座の告知バナーづくりに使えそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "また、Meta（メタ）のAIエージェント「Muse（ミューズ）」が韓国で正式に始まり、インスタグラムで見つけたお店の予約や買い物を代わりに進められるようになりました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "AIが予約まで代わりにやる時代が来ているんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。体験授業や説明会の申し込みページを、AIにも分かりやすい形に整えておく価値が高まっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカー業界のニュースはどうでしたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "この週末、新しく報じられた国内のニュースはありませんでした。お知らせとして、年末の大型大会、JOPT（ジェイオプト）東京の第1戦が12月24日から始まります。メインイベントの初日は、公式アプリから今週末の19日と20日にも参加できます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "受講生に声をかけるなら今週がチャンスですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。大会前の直前対策講座の案内は、今週中に出しておくと良さそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、今日のまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。一つ目、今週17日と18日の日銀会合で1.5%への利上げが有力。今日の短観の結果も要チェックです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "二つ目、円は161円台後半まで下落。財務大臣は介入をにおわせています。中東情勢とあわせて、原油やガソリン代の動きにも注意です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "三つ目、グーグルの業務エージェントがワークスペースに標準で入り始めました。今使っている道具のままAIに仕事を任せる実験を始めるのに良い時期です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "よく分かりました。今週もがんばりましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ありがとうございました。それでは、良い一週間を。"
+      }
+    ]
+  }
+}

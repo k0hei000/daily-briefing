@@ -1,0 +1,525 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-27T05:50:21+09:00",
+  "headline": "Anthropicの先回り型AIエージェント「Claude Duet」が日本でも順次提供開始され、Claudeで作ったツールをデスクトップアプリとして配れるようにもなった。市場はAI株売りと米インフレで乱高下し、円は160円に迫る。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Anthropicの先回り型エージェント「Claude Duet」が日本でも提供開始",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Anthropicは、自分から動くAIエージェント「Claude Duet」の研究プレビューを米国外に広げ、11月26日（日本時間）から日本でも順次使えるようにした。Pro・Max・Ultraのウェイトリスト登録者に招待が届き始めている。",
+          "detail": "**背景**\n- Claude Duetは2026年10月21日（米国時間）に、米国のPro・Max加入者向けのウェイトリスト制研究プレビューとして始まった。指示を待たずに動く「プロアクティブ型」のエージェントで、MetaのMuseやOpenAIのDotsと競合する。\n\n**何が起きたか**\n- 報道によると、研究プレビューの対象がインド、ブラジル、インドネシア、日本に広がった。発表は同社のカラン・アフジャ氏によるXへの投稿。\n- ウェイトリストに登録していたPro・Max・Ultraユーザーに招待が届き始めた。Teamプランも、管理者がDuetを有効にできるよう順次対応するとされる。\n\n**仕組み**\n- 接続したアプリやデータソースを数時間ごとに確認し、対応が必要なものだけを知らせる。メール送信や支払いの前には承認を求める。\n- 米国版の報道では、Claude Opus 5.5をベースに6,000超のコネクタとつながり、専用の仮想マシン上でバックグラウンド作業を進めるとされる。\n- 追加料金はないが、使用量の上限は通常のClaudeと共有する。\n\n**注意点**\n- 11月26日時点で、公式ヘルプセンターの記載は「米国のみ」のままだとする報道がある。日本の全ユーザーが今すぐ使えるかは**未確認**。",
+          "why_it_matters": "受講者からの問い合わせ、決済、カレンダーをAIが巡回し、要対応のものだけを知らせる「AI秘書」の形がそのまま参考になる。少人数で回すGLORY ACADEMYの運営でも、まず招待を受けて試す価値がある。",
+          "importance": 3,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "ITmedia AI＋: 「Claude Duet」日本でも開始　AnthropicのAIエージェント、研究プレビューを米国外に拡大",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/"
+            },
+            {
+              "title": "corriente.jp: AnthropicのAIエージェント「Claude Duet」、日本でも研究プレビュー開始。Pro／Max／Ultra向けに招待制で提供",
+              "url": "https://corriente.jp/anthropic-claude-duet-japan-research-preview/"
+            },
+            {
+              "title": "CNBC: Anthropic announces preview of Claude Duet, a personal AI agent to take on Muse, Dots",
+              "url": "https://www.cnbc.com/2026/10/21/anthropic-preview-of-claude-duet-personal-ai-agent-take-on-muse-dots.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Claudeのアーティファクトがデスクトップアプリ化、無料プランも対象",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "AnthropicはClaudeで作ったアーティファクトを、MacとWindowsに独立したアプリとして入れられる「Install as app」のベータを始めた。FreeからEnterpriseまで全プランが対象。",
+          "detail": "**何が起きたか**\n- 11月24〜25日の報道によると、Claudeのチャットで作ったツール（アーティファクト）を、デスクトップアプリとしてインストールできるようになった。ベータはFree、Pro、Max、Ultra、Team、Enterpriseに順次配信されている。\n\n**使い方と条件**\n- Claude for Mac/Windowsのバージョン6.28899.0以降が必要。\n- アーティファクトのメニューで「Install as app」を選ぶ。macOSでは「Claude Apps」フォルダに入り、Windowsではスタートメニューに登録される。\n- オンライン接続とClaudeへのサインインが必要。アプリを作るときも、アプリがClaudeを呼び出すたびにも、プランの使用量を消費する。\n- 個人プランでフルアクセスを与えられるのは自作アプリだけ。Team/Enterpriseでは組織内のアプリにも広げられる。\n- Claude Docs、Slides、Sheets、旧形式のアーティファクト、HIPAA対応構成の組織は対象外。\n\n**今後**\n- アプリのデータの保存場所やLinux対応の時期は**未確認**。",
+          "why_it_matters": "プリフロップのレンジ暗記クイズやハンド記録ツールなどを、コードを書かずに作り、講師やスタッフのPCにアプリとして配れる。無料プランでも試せるので、社内ツール作りの手軽な第一歩になる。",
+          "importance": 3,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "TestingCatalog: Anthropic now allows installing artifacts as desktop apps",
+              "url": "https://www.testingcatalog.com/anthropic-now-allows-installing-artifacts-as-desktop-apps/"
+            },
+            {
+              "title": "Unite.AI: Anthropic Lets Claude Users Install AI-Built Tools as Desktop Apps",
+              "url": "https://www.unite.ai/anthropic-lets-claude-users-install-ai-built-tools-as-desktop-apps/"
+            },
+            {
+              "title": "Notebookcheck: Claude artifacts become desktop apps: What full access lets them do",
+              "url": "https://www.notebookcheck.net/Claude-artifacts-become-desktop-apps-What-full-access-lets-them-do.1459673.0.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "ChatGPTが「Chat」と「Work」を統合、Codexと使用量を共有へ",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIはChatGPTの「Work」タブを通常の「Chat」に統合する体験を、一部のProユーザーから配り始めた。12月からはPlus・Pro・BusinessでChatGPTとCodexの使用量が1つにまとまる。",
+          "detail": "**背景**\n- これまでChatGPTの「Chat」「Work」とCodexは、使用量の上限が別々に数えられていた。OpenAIは11月初めに、統合の予定をメールで利用者に知らせていた。\n\n**何が起きたか（11月25日報道）**\n- TechCrunchによると、統合版のChat体験は一部のProユーザーへの配信から始まった。\n- ヘルプセンターによると、12月からPlus・Pro・Businessで、ChatGPTとCodexが1つのトークン制の使用枠を共有する。\n- Instantのチャットはこの共有枠を消費しない。合計の使用量は「設定 > 使用量」で確認できる。\n- OpenAIは「ほとんどの人はリセット待ちの頻度は変わらない」としつつ、使い方やモデルによってはリセットに当たる回数が増えると認めている。Codexを多く使う人ほど影響が大きいと指摘されている。\n\n**未確定の点**\n- 統合版を全ユーザーに配る時期、使用量の正確な数え方、各プランの上限値は**未確認**。",
+          "why_it_matters": "ChatGPTで教材作成とCodexでの開発を並行している場合、12月以降は同じ枠を取り合うことになる。どの作業にどれだけ使うかの配分や、他社ツールとの使い分けを見直すきっかけになる。",
+          "importance": 2,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "TechCrunch: OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+              "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+            },
+            {
+              "title": "The New Stack: OpenAI ChatGPT Codex shared limits",
+              "url": "https://thenewstack.io/openai-chatgpt-codex-shared-limits/"
+            },
+            {
+              "title": "OpenAI Help Center: Understanding ChatGPT and Codex usage limits",
+              "url": "https://help.openai.com/sr-rs/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "モノタロウ、商品名を知らなくても探せる「モノタロウAI」を開始",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "工業用品通販のモノタロウは、用途や条件を文章で入力すると約2,800万点の中から商品を案内する、自社開発のAIショッピングアシスタント「モノタロウAI」を始めた。",
+          "detail": "**背景**\n- モノタロウの取扱商品は約2,800万点ある。現場では「ねこ」（手押しの一輪車）のような業界の通称で探す人も多く、普通のキーワード検索ではたどり着けないことが課題だった。\n- 同社は2024年に、意味の近さで探すベクトル検索を導入した。用途を入力したときなどに検索結果が0件になる例が70%減ったと報じられている。\n- 汎用AIチャットに頼り切るのではなく、自社データと独自の検索エンジンにLLMを組み合わせる方針で、購買エージェントを開発してきた（ITmedia、2026年8月）。\n\n**何が起きたか**\n- LNEWSによると11月24日、ECサイトで「モノタロウAI」の提供を始めた。プレスリリースは11月25日付。\n- 商品名がわからなくても、用途や条件を文章で入力すると、目的の商品まで案内する。\n\n**今後**\n- 対象の利用者（法人会員かどうか）、対応端末、使っているLLMは**未確認**。",
+          "why_it_matters": "「何を学べばいいかわからない」受講者に、悩みを文章で書いてもらい、合う講座やレンジ表を案内する仕組みにそのまま応用できる。自社データをAIと組み合わせるという設計方針も参考になる。",
+          "importance": 2,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "LNEWS: モノタロウ／商品名が分からなくてもAIで絞り込めるサービス開始",
+              "url": "https://www.lnews.jp/2026/11/s1125605.html"
+            },
+            {
+              "title": "Digital PR Platform: 商品名を知らなくてもAIが教えてくれる「モノタロウAI」サービス提供開始",
+              "url": "https://digitalpr.jp/r/149280"
+            },
+            {
+              "title": "ITmedia エンタープライズ: 「2800万点から目当ての1品へ」 モノタロウが4カ月で実装した、AI任せにしない独自検索機能",
+              "url": "https://www.itmedia.co.jp/enterprise/articles/2608/06/news011.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "米ブラックフライデーでAIエージェントが買い物を代行、Walmartも対応",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "米国では今年のブラックフライデー（11月27日）を前に、AIエージェントによる購入代行が本格的に広がっている。WalmartはMetaのAIエージェント「Muse」から自社のセール品を買えるようにした。",
+          "detail": "**何が起きたか**\n- TechCrunch（11月24日）によると、WalmartはMetaと組み、ブラックフライデーのセール品をAIエージェント「Muse」から購入できるようにした。\n- この連携は、Walmartが10月に発表した「Agent Gateway」の上で動く。外部のAIエージェントがMCP（AIと外部サービスをつなぐ共通規格）でWalmartのストアに接続し、在庫を検索して注文できる仕組みで、利用者は購入の上限額や事前承認を設定できる。\n- OpenAIも11月、ChatGPTのエージェント「Dots」が買い物できる「ChatGPT Wallet」を、まず米国のProユーザー向けに始めたと報じられている。\n\n**数字**\n- 全米小売業協会（NRF）によると、59%の消費者がこの週末の買い物にAIを使う予定。\n- 一方、AIに購入の完了まで任せてもよいと答えた米国の買い物客は16%にとどまる。\n- 小売側のボット対策が、悪意のある自動アクセスと、利用者に頼まれたAIを区別できていないという課題も指摘されている。\n\n**注意点**\n- AIエージェント経由の売上額を推計した数字も出回っているが、出典を確認できないため**未確認**。",
+          "why_it_matters": "これからは、顧客本人ではなく顧客のAIエージェントが講座を探し、比べ、申し込む時代になる。講座の内容や料金を、AIが読み取りやすい形でサイトに載せておくことが集客の前提になっていく。",
+          "importance": 2,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "TechCrunch: Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+              "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
+            },
+            {
+              "title": "KPBS (NPR): What to know before using AI agents for Black Friday shopping",
+              "url": "https://www.kpbs.org/news/economy/2026/11/25/what-to-know-before-using-ai-agents-for-black-friday-shopping"
+            },
+            {
+              "title": "IBM Think: This Black Friday, AI agents head to checkout",
+              "url": "https://www.ibm.com/think/news/black-friday-ai-agents-online-shopping"
+            }
+          ]
+        },
+        {
+          "id": "ai-6",
+          "title": "Google Home、スピーカー向けGemini Liveを強化し読み聞かせ機能も",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Googleは11月25日のGoogle Homeアップデートで、スマートスピーカーとディスプレイ向けのGemini Liveの強化を発表した。今後数週間で順次配信し、表現豊かな「読み聞かせ」の声も加える。",
+          "detail": "**何が起きたか（11月25日のリリースノート）**\n- スマートスピーカーとディスプレイ向けに、強化したGemini Liveを今後数週間かけて配信する。\n- 「Hey Google, let's chat」で会話を始められる。会話の途中でも、タイマーの設定や照明のオン・オフといった日常の操作ができる。\n- 声の表情や間の取り方を変えて物語を読み上げる、表現豊かな「ストーリーテラー」音声を追加する。利用者は会話で話の展開を誘導できる。\n- そのほか、サーモスタットのスケジュールを曜日間でコピーするなど、合わせて19以上の変更が含まれると報じられている。\n\n**注意点**\n- スピーカーでGemini Liveを使うには、有料のGoogle Home Premium（StandardまたはAdvanced）が必要とされる。古いスピーカーやディスプレイはGemini Liveに対応しない。\n- 日本で提供されるかどうかは**未確認**。",
+          "why_it_matters": "話し言葉で対話しながら、物語の展開を一緒に作るという形は、ハンドを振り返る音声教材や会話形式の練習コンテンツを考えるうえで参考になる。ただし国内では使えない可能性が高く、すぐに業務で使うものではない。",
+          "importance": 1,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "Droid Life: Google and Gemini for Home Get 19+ Changes in Fresh Update",
+              "url": "https://www.droid-life.com/2026/11/25/google-and-gemini-for-home-get-19-changes-in-fresh-update/"
+            },
+            {
+              "title": "Jetstream: What's New in Google Home: November 25, 2026 Release",
+              "url": "https://jetstream.blog/en/whats-new-in-google-home-20261125/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】日経平均487円高と反発、米市場はAI株売りで乱高下",
+          "subcategory": "経済・マーケット",
+          "summary": "25日の米市場は、物価指標の上振れと新関税案を受けてAI株が売られ、ナスダックは日中に約4％下げた後、下げ幅を縮めて取引を終えた。日経平均は25日に1633円安と急落し、26日は487円高の5万7499円と反発した。",
+          "detail": "**米国市場（25日）**\n- 10月のPCE物価指数は前年比3.8％、コアは3.3％で、予想の3.2％を上回った。\n- 一部報道では、12月FOMCでの利上げ確率が97.8％まで上がった（金利先物ベース。数値は媒体によって異なる）。\n- S&P500は日中に最大3.2％下げたが、終値は0.25％安の7,182.78。ナスダック総合は0.62％安。ダウは一時1,100ドル超下げた後、0.3％高で引けた。\n- ナスダック100は一時、弱気相場の入り口とされる水準に迫った。日中の下落率は報道により約3.8〜4.6％と幅がある。\n- AI投資のための借り入れ膨張を懸念し、エヌビディアやオラクルなどのCDSが過去最高水準になったとの報道もある。\n\n**日本市場**\n- 25日の日経平均は1633円安の5万7011円。フジクラなどAI関連株が売られた。\n- 26日は487円54銭高の5万7499円16銭。一時は1240円高の5万8251円まで上げたが、上げ幅を縮めた。\n- ドル円は1ドル=160円に迫っており、日米が12月にそろって利上げするかが焦点になっている。\n\n**今後**\n- 米市場は26日が感謝祭で休場、27日は短縮取引のため、薄商いで値が大きく振れやすい。",
+          "why_it_matters": "AI相場の行方、米国のインフレ再加速、12月の日米利上げは、株式・為替・住宅ローン金利まで広く影響する。",
+          "importance": 3,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "Yahoo Finance: Stock market today: Dow erases losses to end positive, S&P 500 and Nasdaq recover ground amid AI sell-off",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
+            },
+            {
+              "title": "CNBC: Dow closes higher Wednesday, wiping out 1,100-point loss in stunning rebound",
+              "url": "https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html"
+            },
+            {
+              "title": "TradingKey: S&P 500, Nasdaq Fall for Second Day, Nvidia Drops Nearly 4% More; US Core PCE Rises to 3.3%",
+              "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey"
+            },
+            {
+              "title": "日本経済新聞: 日経平均株価、終値1633円安 フジクラ売り誘ったAI懸念",
+              "url": "https://www.nikkei.com/article/DGXZQOFL250PVTV21C26A1000000/"
+            },
+            {
+              "title": "日本経済新聞: 日経平均株価が反発 終値は487円高の5万7499円",
+              "url": "https://www.nikkei.com/article/DGXZQOFL260M60W6A121C2000000/"
+            },
+            {
+              "title": "マイナビニュース: 1ドル160円目前、日米が12月に「同時利上げ」なら円安は止まる？",
+              "url": "https://news.mynavi.jp/premium/article/20261126-5406167/"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "【続報】エヌビディア、フアン氏CEO復帰もS&Pが格下げ方向で監視",
+          "subcategory": "経済・マーケット",
+          "summary": "辞任していたジェンスン・フアン氏が11月23日にエヌビディアCEOに復帰したが、S&Pは25日、ガバナンスへの懸念から同社のAA格付けを「クレジットウォッチ・ネガティブ」に指定した。株価は2日続けて大きく下げた。",
+          "detail": "**経緯**\n- フアン氏は11月12日に辞任し、クレスCFOが暫定CEOに就いた。\n- 取締役会は17日ごろに「復帰はない」としていたが、22日に全会一致で復帰を決めた。トランプ大統領の働きかけがあったと複数のメディアが報じている。\n- 会社側は、フアン氏が「外国情報機関の工作対象」になっていたとの報道を受け、独立取締役による調査委員会を設けた。米政府上層部の意見も踏まえ、「国家安全保障上のリスクはない」と説明している。\n\n**25日の動き**\n- S&Pは、取締役会の独立性や経営体制、フアン氏への依存を問題視し、AA格付けを格下げ方向の監視対象にした。格下げが決まったわけではなく、ムーディーズはAa1・安定的を維持している。\n- 株価は日中に一時8〜9％下げ、終値は3.9％安の149.30ドル。前日も約6％下げていた。\n\n**政治の動き**\n- トランプ氏は恩赦も「常に選択肢だが必要ないだろう」と語ったと報じられた。\n- 下院民主党は政権の関与について説明を求める書簡を出し、フアン氏は議会で証言を予定している（日程は報道により異なり未確認）。",
+          "why_it_matters": "時価総額世界最大級のAI企業の統治問題は、AI相場全体のリスク要因になっている。政権が民間企業の人事に介入した形でもあり、政治問題に広がっている。",
+          "importance": 2,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "NVIDIA: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+            },
+            {
+              "title": "FinanceFeeds: Nvidia Shares Fall 3.9% on S&P CreditWatch Warning",
+              "url": "https://financefeeds.com/nvidia-shares-sp-creditwatch-negative/"
+            },
+            {
+              "title": "CNN: Trump says pardon for Jensen Huang is 'always an option' but likely won't be needed",
+              "url": "https://www.cnn.com/2026/11/24/politics/jensen-huang-trump-pardon-option-nvidia"
+            },
+            {
+              "title": "CNBC: Trump open to pardoning Jensen Huang if needed: NY Post",
+              "url": "https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html"
+            },
+            {
+              "title": "日本経済新聞: NVIDIAファン氏復帰、圧力に屈した取締役会 くすぶる再追及の火種",
+              "url": "https://www.nikkei.com/article/DGXZQOGN232RD0T21C26A1000000/"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "【続報】関文科相の問責決議案を野党8党派が提出、27日採決",
+          "subcategory": "国内",
+          "summary": "野党8党派は26日、政治資金パーティーに官僚を招いた問題などを理由に、関芳弘文部科学相への問責決議案を参院に共同提出した。与党は参院で過半数に届いておらず、27日の採決は可決か否決か微妙な情勢と報じられている。",
+          "detail": "**何が問題か**\n- 関氏は自身の政治資金パーティーに官僚を招き、参加企業の関係者に政策を説明させたとされる。\n- 野党は、国会答弁と事実が食い違う点も含めて問題視し、辞任を求めている。\n\n**採決の構図**\n- 26日に提出され、27日の参院本会議で採決される。\n- 参院では与党が会派ベースで過半数に届いていない。日本保守党と無所属議員の票が焦点で、賛否は拮抗している。\n- 賛否が同数なら、関口昌一参院議長が可否を決める。\n- 問責決議に法的拘束力はないが、過去には可決後に閣僚が辞任・交代した例がある。\n\n**波及**\n- 会期末は12月12日。食料品の消費税減税法案など、参院で審議中の重要法案の日程にも響く可能性がある。",
+          "why_it_matters": "可決されれば少数与党の参院運営が揺らぐ。食料品の消費税減税法案の成立など、年末の国会日程にも直結する。",
+          "importance": 2,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "NHK: 参院 野党側 関文科相の問責決議案を提出 あす採決へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261126de81559"
+            },
+            {
+              "title": "NHK: 関文科相問責決議案 きょう採決 可否はギリギリの情勢か",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261127de82148"
+            },
+            {
+              "title": "日本経済新聞: 関文科相の問責、26日提出・27日採決 与野党が多数派工作",
+              "url": "https://www.nikkei.com/article/DGXZQOUA2331C0T21C26A1000000/"
+            },
+            {
+              "title": "立憲民主党: 野党8党派、関文科大臣の問責決議案を参院に共同提出",
+              "url": "https://cdp-japan.jp/news/20261126_0789"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "韓国中銀が利上げ、政策金利3.25％ AI半導体好況で",
+          "subcategory": "経済・マーケット",
+          "summary": "韓国銀行は26日、政策金利を0.25ポイント引き上げて3.25％とした。今年3回目の利上げで、AI向け半導体の好況を受けて2027年の成長率見通しも4.1％に上方修正した。",
+          "detail": "**決定の内容**\n- 政策金利を3.00％から3.25％に引き上げた。2024年11月以来の高い水準。\n- 7月と8月に続く今年3回目の利上げ。金融通貨委員7人のうち2人は据え置きを主張した。\n- 10月の消費者物価上昇率は2.8％で、目標の2％を上回っている。\n\n**成長見通し**\n- 2027年の成長率見通しを4.1％に引き上げた。2021年以来の高さで、AI向け半導体の輸出好調が背景にある。\n\n**今後**\n- 申鉉松（シン・ヒョンソン）総裁は、追加利上げの可能性を否定しなかった。\n- 市場では、2027年1〜3月期にもう1回利上げして3.50％で打ち止め、との見方がある。",
+          "why_it_matters": "FRB・日銀に続いて、アジアでも引き締めの流れが広がっていることを示す。AI半導体の好況がマクロ政策まで動かしている例でもある。",
+          "importance": 2,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "Al Jazeera: South Korea's central bank hikes interest rates amid AI chip boom",
+              "url": "https://www.aljazeera.com/economy/2026/11/26/south-koreas-central-bank-hikes-interest-rates-raises-gdp-growth-forecast"
+            },
+            {
+              "title": "Korea JoongAng Daily: Bank of Korea raises interest rate to 3.25% and boosts growth forecasts",
+              "url": "https://www.koreajoongangdaily.com/business/bok-lifts-rate-to-325-as-it-sharply-upgrades-growth-forecasts-through-next-year/12991322"
+            },
+            {
+              "title": "The Star: South Korea's central bank raises rates, upgrades 2027 growth outlook",
+              "url": "https://www.thestar.com.my/business/business-news/2026/11/26/south-korea039s-central-bank-raises-rates-upgrades-2027-growth-outlook"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "金正恩氏が核物質生産施設を視察、核保有「誰の承認も求めず」",
+          "subcategory": "国際",
+          "summary": "朝鮮中央通信は26日、金正恩総書記が兵器級核物質の生産基地や核兵器研究所を視察したと報じた。金氏は核保有国の地位は揺るがず、外部の承認は求めないと強調し、非核化に応じない姿勢を改めて示した。",
+          "detail": "**報道の内容**\n- 視察は25日とされ、兵器級核物質の生産基地、核動力関連設備の生産基地、核兵器研究所を回った。\n- 新設した重要物質生産工場や、拡張中の工場の建設状況も確認した（聯合ニュース）。\n- 金氏は核保有について「絶対に誰の承認も追求しない」と述べ、韓国を念頭に戦術核の活用にも触れた。\n\n**注意点**\n- 韓国メディアの一部は、公開写真は6月に新工場を稼働させた際のものだと指摘している。25日に実際に視察したかどうかは未確認。\n\n**背景・見通し**\n- 北朝鮮は同じ時期に戦略兵器関連の訓練も公表しており、核物質の生産能力と運用能力をあわせて誇示している。\n- 米国との対話の可能性も取り沙汰されるなか、「核保有国」として認めさせたい狙いがあるとみられる。",
+          "why_it_matters": "核物質の生産拡大は、日本の安全保障に直結する。米朝・日朝外交の前提である非核化を、北朝鮮が改めて拒否した形になる。",
+          "importance": 2,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "NHK: 北朝鮮 キム総書記 核保有「絶対に誰の承認も追求しない」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261126de81651"
+            },
+            {
+              "title": "Yahoo!ニュース（聯合ニュース）: 金正恩氏が核施設視察 「戦術核の活用」強調",
+              "url": "https://news.yahoo.co.jp/articles/667617bab1d4029810a92e423e1a80d8e82061cb"
+            },
+            {
+              "title": "財経日報: 金正恩氏、新核物質生産工場を視察…戦術核運用を強調",
+              "url": "https://news.jkn.co.kr/editions/japanese/post/1123589"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "高市首相、来年度税制改正で「投資促進・成長」を指示",
+          "subcategory": "国内",
+          "summary": "高市首相は26日、片山財務相と自民党の小野寺税制調査会長と会い、2027年度税制改正の主要論点について報告を受けた。投資促進や成長につながる内容にするよう指示し、12月の税制改正大綱のとりまとめに向けて議論が本格化する。",
+          "detail": "**会談の内容**\n- 小野寺税調会長は、事業承継税制、租税特別措置、自動車関係諸税、中小企業向けの賃上げ促進税制の扱いなどを報告した。\n- 首相は、戦略17分野への官民370兆円超の投資計画と税制を整合させるよう求めたと報じられている（BigGo報道。未確認）。\n- 非上場株式の相続税評価の見直しは、27年度改正では見送る方針とされる（同上。未確認）。\n\n**関連する動き**\n- 首相は24日、片山財務相に2026年度第2次補正予算案の編成を指示した。災害復旧費や公務員の給与改定費が柱とみられる。\n- 食料品の消費税を2年間1％に下げる法案は参院で審議中で、会期末は12月12日。\n\n**今後**\n- 12月中旬に与党が税制改正大綱をとりまとめる見通し。",
+          "why_it_matters": "賃上げ税制や自動車関係の税は、企業の投資判断や家計の負担に直結する。年末の大綱に向けた議論の方向を示す会談だった。",
+          "importance": 2,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "NHK: 高市首相 来年度税制改正“投資促進や成長つながる内容に”",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261126de81902"
+            },
+            {
+              "title": "テレビ朝日系(ANN)/KSB: 高市総理 小野寺税調会長・片山財務大臣と会談 税制改正大綱めぐり",
+              "url": "https://news.ksb.co.jp/ann/article/16872852"
+            },
+            {
+              "title": "BigGo ファイナンス: 高市首相、27年度税制改正で投資促進を指示 片山財務相・小野寺税調会長と協議",
+              "url": "https://finance.biggo.jp/news/ffbc953a-8df7-426a-8f2e-ac33c9f06c5e"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "エジプト・カイロ近郊で燃料車横転・炎上、31人死亡",
+          "subcategory": "国際",
+          "summary": "エジプトの首都カイロ近郊ギザの幹線道路で25日、燃料を積んだトラックが横転して爆発・炎上し、少なくとも31人が死亡した。エジプトの検察当局が事故の捜査を始めた。",
+          "detail": "**何が起きたか**\n- 25日（水）、カイロ近郊ギザの幹線道路で燃料トラックが横転して炎上し、周囲の車両を巻き込んで爆発した。\n- 死者は少なくとも31人（Al Jazeera、NHK）。負傷者の数や事故の詳しい原因は未確認。\n- エジプトの検察当局が捜査を始めたと発表した。\n\n**背景**\n- エジプトでは道路や鉄道の重大事故が多く、交通インフラの安全対策が長く課題になっている。\n\n**今後**\n- 事故原因の調査と、危険物輸送の規制強化が焦点になる。",
+          "why_it_matters": "死者30人を超える大規模事故で、新興国の交通インフラの安全面の課題を示している。",
+          "importance": 1,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "Al Jazeera: Highway explosion in Giza: How deadly are Egypt's roads and railways?",
+              "url": "https://www.aljazeera.com/news/2026/11/26/highway-explosion-in-giza-how-deadly-are-egypts-roads-and-railways"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月27日のブリーフィング",
+    "duration_min": 7,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月27日、金曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日はどんな内容ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、日本でも始まったAIエージェントと、AIで作ったツールをアプリにする新機能、荒れ模様のマーケット、そして今日採決される問責決議案などをお届けします。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずはAIからお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アンソロピックの、自分から動くAIエージェント「クロード・デュエット」が、日本でも研究プレビューとして順次使えるようになりました。プロやマックスなどのウェイトリスト登録者に、招待が届き始めています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "自分から動く、というのはどういうことですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "つないだメールやカレンダーなどを数時間おきに見回って、対応が必要なものだけを知らせてくれます。メールの送信や支払いの前には、必ず承認を求めてくる仕組みです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、AI秘書ですね。少人数で回している運営には助かりそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。グローリーアカデミーでも、受講生からの問い合わせや予約の見落としを防ぐ使い方が考えられます。ただ、日本の全員がすぐ使えるかは、まだ確認できていません。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "もう一つ、クロードで作ったアーティファクト、つまり小さなツールを、パソコンのアプリとして入れられるようになりました。無料プランも対象のベータ版です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "レンジ表の暗記クイズを作って、スタッフのパソコンに配る、なんてこともできそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まさにそうです。コードを書かずに社内ツールを配れるので、手軽な第一歩になります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "オープンエーアイのほうはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "チャットジーピーティーの「チャット」と「ワーク」を一つにまとめる動きが始まりました。12月からは、チャットジーピーティーとコーデックスが同じ使用量の枠を分け合います。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "両方を使っている人は、上限に早く当たるかもしれない、と。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。教材作りと開発を並行しているなら、使い分けを見直すタイミングです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "国内では、工業用品通販のモノタロウが、商品名を知らなくても、用途を文章で書けば約2800万点から探してくれる「モノタロウAI」を始めました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "何を学べばいいかわからない受講生に、合う講座を案内する、みたいな使い方にも応用できそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "いい視点です。そしてアメリカでは、今日のブラックフライデーに向けて、AIエージェントが買い物を代行する動きが広がっています。ウォルマートは、メタのAIエージェントからセール品を買えるようにしました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "お客さん本人じゃなくて、お客さんのAIが店を比べる時代ですか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。講座の内容や料金を、AIが読みやすい形でサイトに載せておくことが、集客の前提になっていきそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、マーケットです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "25日のアメリカ市場では、物価の指標が予想を上回り、新しい関税案もあって、AI関連株が大きく売られました。ナスダックは日中に4パーセント近く下げましたが、終わってみれば下げ幅を縮めています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本株はどうでしたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "日経平均は25日に1633円下げた後、26日は487円高の5万7499円と反発しました。円は1ドル160円に迫っていて、12月に日本とアメリカがそろって利上げするかが焦点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "エヌビディアも、また話題になっていましたね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ジェンスン・フアン氏がCEOに復帰しましたが、格付け会社のS&Pが、経営体制への懸念から格下げ方向の監視に入りました。株価は2日続けて大きく下げています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "お隣の韓国でも動きがあったとか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "韓国の中央銀行が、AI半導体の好況を背景に、政策金利を3.25パーセントに引き上げました。今年3回目の利上げです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内の政治はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "野党8党派が、関文部科学大臣への問責決議案を参議院に提出し、今日27日に採決されます。可決か否決か、ぎりぎりの情勢と報じられています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "可決されたら、何が変わるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "法的な拘束力はありませんが、会期末に向けて、食料品の消費税減税法案などの日程に響く可能性があります。また高市首相は、来年度の税制改正で、投資の促進や成長につながる内容にするよう指示しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "海外では、ほかに何がありましたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "北朝鮮のキム・ジョンウン総書記が、核物質の生産施設を視察したと報じられ、核保有は誰の承認も求めない、と非核化に応じない姿勢を改めて示しました。また、エジプトのカイロ近郊では、燃料を積んだトラックが炎上し、31人が亡くなりました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカーの話題はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、新しく取り上げるべき国内のポーカーニュースはありませんでした。先週の神戸の大会主催者の逮捕を受けて、アカデミーのイベントでも、参加費や賞品、開催日数の組み合わせは引き続き点検しておきましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、今日のまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。1つ目、クロード・デュエットが日本でも順次スタート。AI秘書を試すチャンスです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、AIで作ったツールをアプリとして配れるようになり、社内ツール作りのハードルが下がりました。3つ目、AI株の売りと円安で市場は不安定。12月の日米の利上げに注目です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ありがとうございました。良い金曜日を！"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "以上、デイリーブリーフィングでした。また明日。"
+      }
+    ]
+  }
+}

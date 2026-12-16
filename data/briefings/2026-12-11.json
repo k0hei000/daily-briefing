@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T05:48:45+09:00",
+  "headline": "イスラエルでネタニヤフ政権が終わりアイゼンコット新政権が発足。消費減税法案は会期延長で審議継続へ、円は161円前後。AIはAnthropicが能動型エージェント「Claude Duet」を正式提供し、ChatGPTのカスタムGPTは本日終了。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Anthropic、能動型エージェント「Claude Duet」を正式提供",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Anthropicは能動型ワークエージェント「Claude Duet」のリサーチプレビューを終え、ウェイトリストなしで150超の国・地域に提供を広げた。Pro/Max/Ultra/Teamプランが対象で、iOS・Android・Mac・Webで使える。",
+          "detail": "**背景**\nClaude Duetは、ユーザーの指示を待つだけでなく自分から仕事を進める「能動型」のエージェントとして、これまで米国限定・ウェイトリスト制のリサーチプレビューで提供されていた。\n\n**何が起きたか（12月10日報道）**\n- リサーチプレビューを終了し、ウェイトリストを撤廃\n- 対象はPro / Max / Ultra / Teamプラン。Enterpriseは営業経由のプライベートベータ\n- 対応はiOS、Android、Mac、Web\n- 提供地域は「150超」（153カ国とする報道もある）。EEA・英国・スイスは対象外で、Anthropicは次の対象地域としているが時期は示していない\n\n**仕組み・制約**\n- 利用枠はClaude本体・Claude Codeと共有で、バックグラウンド作業も同じ枠を消費する\n- 支払いや削除などリスクの高い操作の前には承認を求める\n\n**未確認点**\nTeamプランの開始時期は、すでに対象とする報道と「12月17日に有効化」とする報道があり、一致していない（未確認）。日本が対象国に含まれるかも記事では明示されておらず未確認。",
+          "why_it_matters": "受講生フォロー、SNS投稿の下書き、問い合わせ一次対応など、少人数運営で後回しになりがちな定型業務を「頼む前に進めてくれる」型のAIに任せられるかを試す好機。利用枠がClaude本体と共有なので、既存の契約内で検証できる。",
+          "importance": 3,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "The Decoder: Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+              "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+            },
+            {
+              "title": "XDA: You no longer have to wait for Claude Duet as Anthropic expands access",
+              "url": "https://www.xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access/"
+            },
+            {
+              "title": "i10x: Claude Duet Leaves Preview in 153 Countries, Switches On for Teams Dec. 17",
+              "url": "https://i10x.ai/news/claude-duet-general-availability-153-countries-team-plans-december-17"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "ChatGPTのカスタムGPTが12月11日終了、プラグインへ移行",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIはChatGPTの全プランでカスタムGPTを12月11日に終了し、作成者にはプラグインへの移行を求めている。過去の会話は残るが、カスタムアクションは引き継がれない。",
+          "detail": "**何が起きるか**\nOpenAIは、ChatGPTのカスタムGPTを全プランで終了する。標準の終了日は2026年12月11日で、FedRAMPワークスペースや延期が承認されたEnterpriseワークスペースは2027年2月28日。\n\n**影響**\n- 終了日以降、既存のGPTとそのページにはアクセスできなくなる\n- GPTとの過去の会話は終了後も閲覧できる\n\n**移行先：プラグイン**\n- プラグインは、再利用できる指示・参照ファイル・連携アプリをまとめたもの\n- 「My GPTs」からプラグインへ変換できる\n- **カスタムアクションは引き継がれず**、アプリかカスタムMCPサーバーで作り直す必要がある\n- 選択したモデルや共有設定も引き継がれないとの報道がある\n- 他人が作ったGPTを使っていただけのユーザーは移行できず、OpenAIはChatGPTの「プロジェクト」の利用を勧めている\n\n**未確認点**\n同日に音声モード（Advanced/Standard Voice）も終了するとの報道は1媒体のみで未確認。",
+          "why_it_matters": "受講生向けのQ&A GPTや社内用の教材作成GPTを運用しているなら、終了日の前に指示文と参照ファイルを書き出し、プラグインかプロジェクトへ移しておく必要がある。外部APIを呼ぶアクションは作り直しになる。",
+          "importance": 3,
+          "published": "2026-12-11",
+          "sources": [
+            {
+              "title": "EdTech Innovation Hub: OpenAI to retire custom GPTs and move creators to plugins",
+              "url": "https://www.edtechinnovationhub.com/news/openai-to-retire-custom-gpts-in-december-as-creators-move-to-plugins"
+            },
+            {
+              "title": "FourWeekMBA: OpenAI Retires Custom GPTs Dec. 11; Creators Move to Plugins",
+              "url": "https://fourweekmba.com/ai-openai-retires-custom-gpts-dec-11-creators-move-to-plugins/"
+            },
+            {
+              "title": "i10x: Custom GPTs Shut Down December 11: What Moves to Plugins and What Breaks",
+              "url": "https://i10x.ai/news/chatgpt-custom-gpts-retire-december-11-migrate-to-plugins-what-transfers"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "OpenAI、ChatGPTの「Dots」が代わりに電話をかける機能を試験",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIはChatGPT内の個人エージェント「Dots」がユーザーに代わって外部へ電話をかける機能を、少人数のユーザーで試し始めた。通話ではAIアシスタントであることを毎回名乗るという。",
+          "detail": "**何が起きたか（12月9日）**\nDotsの開発責任者Samir Ahmed氏がXで、ユーザーのDotが代わりに電話をかけられるかを試していると明らかにした。\n\n**位置づけ**\n- これまでDotsにはChatGPT、Slack、ChatGPT内での電話、Apple CarPlayから話しかけられたが、いずれもユーザーからの入力。**外へ発信する**のが今回の新しい点\n- 各Dotは通話のたびにAIアシスタントであることを名乗る\n- アカウントに影響したり情報を共有したりする操作の前には自動レビューが入るとの報道がある\n\n**制約・未公表の点**\n- 試験は少人数に限られ、一般提供の約束や時期は示されていない\n- どんな通話を行うのか、発信前の承認方法、通話音声を保存するか、どの番号から発信するかは未公表\n- Bloombergは、MetaのMuse、GoogleのGemini、SpaceXのGrok Botも同様の通話機能を加えたと報じている\n\nなお、電話の自動応答メニューを突破できたという利用者の声を伝える記事もあるが、OpenAIやBloombergでは確認できず未確認。",
+          "why_it_matters": "AIエージェントが店舗や事業者に電話で予約・問い合わせをしてくる時代が近づいている。受講相談や体験レッスン予約をAIからの電話・メールでも受けられる窓口と案内文を用意しておくと取りこぼしを防げる。",
+          "importance": 2,
+          "published": "2026-12-09",
+          "sources": [
+            {
+              "title": "Quartz: OpenAI is testing outbound phone calls for its ChatGPT AI agent, Dots",
+              "url": "https://qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026"
+            },
+            {
+              "title": "Unite.AI: OpenAI Tests Outbound Phone Calls by Dots Agents in Small-Group Trial",
+              "url": "https://www.unite.ai/openai-tests-outbound-phone-calls-by-dots-agents-in-small-group-trial/"
+            },
+            {
+              "title": "Investing.com: OpenAI tests outbound phone calling for its ChatGPT Dots AI agent",
+              "url": "https://uk.investing.com/news/stock-market-news/openai-tests-outbound-phone-calling-for-its-chatgpt-dots-ai-agent-5028554"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "マツダとOpenAI、エージェント「Astra」で車の設計を検証",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "OpenAIとマツダは、Codex上で動くエージェント「Astra」を車の設計に使った共同研究の結果を公表した。CX-5の空気抵抗を推定で9.3%下げる案などが得られたが、まだシミュレーション段階の研究だ。",
+          "detail": "**何が起きたか（12月9日公表）**\nOpenAIとマツダが、OpenAIのエージェント「Astra」を自動車の設計に使った共同研究の結果を公表した。量産品への採用ではなく、初期段階のシミュレーション研究である。\n\n**仕組み**\n- AstraはOpenAIのCodex上で動き、Siemens NX、HyperMesh、OpenFOAM / STAR-CCM+ など、マツダが使っている既存の設計・解析ソフトを操作した\n- マツダの設計・シミュレーションの社内ガイドラインを「Codexスキル」として取り込んだ\n\n**結果**\n- **衝突部品**：クラッシュカンを繰り返し改良し、吸収エネルギーがほぼ2倍になったとの報道\n- **空力**：複数のエージェントがCX-5の形状変更を探索。1,200回超の設計試行で約8%の抵抗低減を予測し、より長いOpenFOAMシミュレーションでは推定9.3%減\n\n**注意点**\n- すべての出力はエンジニアが確認し、何を採用するかは人が決める\n- マツダは量産の時期や性能向上の数値を発表していない\n- 数字はOpenAI自身の投稿によるもので、第三者による検証はない\n- 共同研究の発表日を11月3日とする報道もある",
+          "why_it_matters": "「社内のノウハウやガイドラインをスキルとしてAIに渡し、既存ツールを操作させる」という構図は業種を問わず使える。GLORY ACADEMYでも、レンジ表や解説の基準をスキル化すれば、教材作成をAIに大量に試させて人が選ぶ運用に応用できる。",
+          "importance": 2,
+          "published": "2026-12-09",
+          "sources": [
+            {
+              "title": "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
+              "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+            },
+            {
+              "title": "AlphaSignal: OpenAI's Astra Cuts Mazda CX-5 Drag by 9.3% Using AI Agents",
+              "url": "https://alphasignal.ai/news/openai-s-astra-cuts-mazda-cx-5-drag-by-9-3-using-ai-agents"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "Rivian、車載アシスタントにClaudeとGPT-Liveを搭載へ",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "米EVメーカーのRivianは、車載アシスタントにAnthropicのClaudeとOpenAIのリアルタイム音声モデルGPT-Liveを組み込む計画を発表した。Claudeは仕事や日常のタスク、GPT-Liveは自然な音声会話を担う。",
+          "detail": "**何が起きたか（12月9日）**\nRivianは「Autonomy & AI Day」で、車載アシスタントの更新計画を発表した。\n\n**役割分担**\n- **Claude**：同僚への近況連絡や、ネットスーパーのカートへの食料品追加など、仕事や日常のタスクを担う\n- **GPT-Live**：OpenAIのリアルタイム音声モデルで、会話の層として音声のやり取りを自然にする\n- スターバックスの注文に対応するとの報道もある\n- アシスタントは特定のモデルに依存しない設計で、ClaudeとGPT-Liveは最初の連携先という位置づけ\n\n**時期**\n- アシスタントの更新は2027年予定で、一部は年明け早々に届くとしている\n- ClaudeとGPT-Liveの具体的な提供日は示されていない\n- 両モデルへのリクエストの振り分け方は公表されておらず、媒体によって役割の説明が異なる（未確認）",
+          "why_it_matters": "「作業はClaude、会話はリアルタイム音声モデル」のように、用途ごとにモデルを使い分けて一つの体験にまとめる設計は、音声で質問できるAIコーチなど学習サービスの構想にもそのまま使える。",
+          "importance": 1,
+          "published": "2026-12-09",
+          "sources": [
+            {
+              "title": "TeslaNorth: Rivian Assistant Is Adding Claude, OpenAI Voice and Starbucks",
+              "url": "https://teslanorth.com/2026/12/09/rivian-assistant-claude-openai-starbucks/"
+            },
+            {
+              "title": "iClarified: Rivian Plans to Bring Claude and OpenAI Voice Models to Its In-Car Assistant",
+              "url": "https://www.iclarified.com/104277/rivian-plans-to-bring-claude-and-openai-voice-models-to-its-in-car-assistant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】消費減税法案、会期内成立が困難に　1週間程度の延長へ",
+          "subcategory": "国内",
+          "summary": "食料品の消費税率を引き下げる消費減税法案は、野党が多数を占める参院で与野党の攻防が続き、12日の会期末までの成立が難しい情勢となった。与党は11日に1週間程度の会期延長を図る方針。",
+          "detail": "**法案の中身**\n- 飲食料品の消費税率（軽減税率8%）を**2027年4月1日から2年間に限り1%に引き下げる**ことなどが柱。10月に閣議決定され、衆院は11月6日に可決した。\n\n**参院での攻防**\n- 自民党は11日に参院特別委で採決し本会議に緊急上程するよう提案したが、立憲民主党は高市首相への追加質疑などを求めて拒否。\n- 10日の国対委員長会談で、11日の参院特別委に首相が出席し1時間の質疑を行うことで合意（首相の特別委出席は3回目）。\n- 参院特別委は野党が過半数で、委員会で否決される可能性も指摘されている。与党は本会議での可決をにらむ。\n\n**今後の焦点**\n- 与党は11日に会期延長の手続きを行う方針で、延長幅は1週間程度と報じられている。\n- 参院で否決された場合、衆院の再可決などの手段もありうるが、延長後の日程や議員定数削減法案など他法案への影響は未確認。\n- 11日の参院本会議では首相と全閣僚が出席して昨年度決算の質疑も行われる。",
+          "why_it_matters": "食料品の税負担が来春から大きく変わるかどうかが決まる局面で、家計・小売りの準備や少数与党政権の国会運営力を占う試金石になるため。",
+          "importance": 3,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "時事ドットコム: 消費減税、１１日の採決提案 立民拒否、強まる延長論―自民",
+              "url": "https://www.jiji.com/jc/article?k=2026120901152&g=pol&m=rss"
+            },
+            {
+              "title": "テレビ朝日系（ANN）: 消費減税法案 会期内成立は困難な情勢 1週間程度の会期延長へ",
+              "url": "https://news.yahoo.co.jp/articles/ebbc7ec01fab349d2280555a4bef32fcca5e185d"
+            },
+            {
+              "title": "nippon.com（時事）: 消費減税採決、与野党の攻防大詰め＝高市首相、１１日の参院委出席",
+              "url": "https://www.nippon.com/ja/articles/-/58734"
+            },
+            {
+              "title": "NHK: あす参院本会議で昨年度決算質疑で合意 高市首相と全閣僚出席",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89588"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "イスラエルで政権交代、アイゼンコット新首相　ネタニヤフ氏退陣",
+          "subcategory": "国際",
+          "summary": "イスラエル国会は10日、元軍参謀総長ガディ・アイゼンコット氏率いる新政権を賛成58、反対50で信任した。歴代最長在任のネタニヤフ首相は退陣し、少数与党による新政権が発足した。",
+          "detail": "**経緯**\n- 10月の総選挙で与野党とも過半数（120議席中61）に届かず、中道政党「ヤシャル」党首のアイゼンコット元参謀総長が連立協議を主導してきた。\n- 超正統派政党「統一トーラー・ユダヤ教」とも合意したが過半数には届かず、**少数与党政権**として信任投票に臨んだ。\n\n**投票結果**\n- 賛成58、反対50、棄権11で信任（NBC報道）。閣僚は25人でうち10人が女性と報じられている。\n- 日本時間では11日にかけての政権発足となった。\n\n**新政権の方針**\n- イランの核保有阻止、ガザ復興とハマス武装解除の連動を掲げる。\n- 2023年10月のハマス襲撃を防げなかった責任を追及する国家調査委員会の設置を進める方針。\n\n**今後**\n- 少数与党のため政権基盤は脆弱で、連立拡大交渉が続く。\n- ネタニヤフ氏は野党を率いる考えを示しており、同氏の汚職裁判の行方も焦点。\n- 米国・イランとの対立が続くなかでの対イラン政策の変化が注目される。",
+          "why_it_matters": "中東情勢の鍵を握るイスラエルで長期政権が終わり、対イラン・ガザ政策が変わる可能性があるため。原油価格を通じて日本経済にも影響しうる。",
+          "importance": 3,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "NBC News: Gadi Eisenkot is Israel's new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+              "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+            },
+            {
+              "title": "Times of Israel: Gadi Eisenkot becomes Israel's prime minister, as Knesset approves his coalition; Netanyahu ousted",
+              "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+            },
+            {
+              "title": "テレビ朝日系（ANN）: 【速報】イスラエル国会でアイゼンコット新首相の政権を信任 ネタニヤフ氏が退任",
+              "url": "https://news.yahoo.co.jp/articles/854ea77651363caca30ac085a524133c375c7f84"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "プーチン氏年末会見、ドネツク州制圧「不可避」　和平は後回し",
+          "subcategory": "国際",
+          "summary": "ロシアのプーチン大統領は10日、恒例の年末記者会見と国民対話を約4時間行い、ウクライナ東部ドネツク州の完全制圧は「不可避」と強調した。和平交渉は制圧後との認識を示し、米国主導の仲介の行方に影を落とした。",
+          "detail": "**会見の主な内容**\n- 年末会見と国民との直接対話の同時開催は4年連続。今年は例年より早い12月10日に実施され、約4時間に及んだ。\n- ロシア軍がドネツク州の**92%を支配**していると主張し、全域制圧は「不可避、問題はいつかだ」と述べた（ロイター報道）。\n- 産経新聞によれば、和平交渉は同州「解放」後になるとの認識を示し、2026年中に支配地域を8000平方キロ以上広げたと主張。\n- 核戦力の誇示やNATOへの威嚇的な発言も報じられている。\n\n**反応**\n- ウクライナ側は主張を「誇張」と否定（読売新聞見出し）。数字は露側の主張で独立検証は未確認。\n- ワシントン・ポストは、トランプ政権のクシュナー、ウィトコフ両特使による和平仲介の実効性に疑問を投げかける内容だと指摘。\n\n**今後**\n- 米国では政府閉鎖回避を巡りトランプ氏がウクライナ支援停止に言及するなど、支援の先行きも不透明。戦闘の長期化が続く見通し。",
+          "why_it_matters": "侵攻開始から5年近くたつ戦争の終結がなお見通せないことが改めて示され、エネルギー価格や国際秩序、日ロ関係にも影響が続くため。",
+          "importance": 2,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "NHK: プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89811"
+            },
+            {
+              "title": "ニューズウィーク日本版（ロイター）: プーチン氏、ドネツク州完全制圧「不可避」 その後合意模索へ",
+              "url": "https://www.newsweekjapan.jp/articles/-/342904"
+            },
+            {
+              "title": "The Washington Post: Russian President Putin boasts about war gains, nuclear weapons in news conference",
+              "url": "https://www.washingtonpost.com/world/2026/12/10/russian-president-putin-boasts-about-war-gains-nuclear-weapons-news-conference/"
+            },
+            {
+              "title": "CNBC: Five takeaways from Putin's four-hour press conference",
+              "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "【続報】安保関連費、31年度にGDP比3%へ　高市首相が近く表明",
+          "subcategory": "国内",
+          "summary": "政府は年末に改定する安保関連3文書で、防衛費と関連経費を合わせた安保関連費を2031年度に国内総生産（GDP）比3%程度へ引き上げる方針を固めたと報じられた。高市首相が近く表明する見通し。",
+          "detail": "**報道の内容（10日、共同・時事など）**\n- 2031年度の安保関連費を**GDP比3%程度**とする方針。現行目標（27年度に2%）から一段の引き上げとなる。\n- 時事通信は「実質倍増」と表現し、今年度GDP約690兆円の3%は約21兆円にあたると試算。AI・テロ対策なども関連費に含めて積み増す形と報じた。\n- 共同通信は27年度からの5年間で安保関連費が**80兆円超**、防衛費本体は60兆円台後半と報道。読売系の報道では防衛費5年総額は60兆円台とされ、**数字は媒体により差がある**（対象範囲の違いとみられる）。現行計画は5年で約43兆円。\n\n**与党側の動き**\n- 自民党安全保障調査会と日本維新の会は、防衛費5年間70兆円程度、安保関連費GDP比3%程度を首相に提言済み。\n- 自民安保調査会長は非核三原則の見直しについて「ハードルが高い」と首相に伝えた。\n\n**今後**\n- 財源について増税は当面見送る方針と報じられている。正式決定は安保3文書の閣議決定（年末）待ち。",
+          "why_it_matters": "国の予算構造を大きく変える防衛力強化の規模が決まりつつあり、今後の財源論（増税・国債）や日米・日中関係に直結するため。",
+          "importance": 2,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "時事通信: 安保関連費、ＧＤＰ比３％に＝３１年度、実質倍増を高市首相が表明へ",
+              "url": "https://sp.m.jiji.com/article/show/3929560"
+            },
+            {
+              "title": "共同通信（Yahoo!ニュース）: 【独自】安保関連費、5年間で80兆円超 31年度、GDP比3％程度に",
+              "url": "https://news.yahoo.co.jp/articles/9b14468f67ade94a306a35c3c86bc24a1bbbdefd"
+            },
+            {
+              "title": "時事ドットコム: 非核三原則見直し「ハードル高い」 自民安保会長、高市首相に伝達",
+              "url": "https://www.jiji.com/jc/article?k=2026121001278&g=pol"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "【続報】日経平均、6万円挟み乱高下　円は1ドル161円前後",
+          "subcategory": "経済・マーケット",
+          "summary": "日経平均は9日に657円安で6万円を割り込み、FOMC通過後の10日は459円高の5万9814円と反発したが6万円台は維持できなかった。円相場は1ドル=161円前後と円安水準が続き、来週の日銀会合が焦点。",
+          "detail": "**株式**\n- 9日：米半導体株安を受けて前日比**657.34円安の5万9354.99円**。半導体主力2銘柄で約632円押し下げ。\n- 10日：FOMC通過で買いが先行し朝方に6万446円まで上昇したが、米株先物安で伸び悩み、**459.05円高の5万9814.04円**で終了。AI・半導体関連やソフトバンクグループが相場をけん引。\n\n**為替**\n- 10日の東京市場でドル円は160.9〜161円台で推移。12月2日には一時161円台半ばと、7月末の日米協調介入以来の円安水準をつけた。\n- 片山財務相は「断固たる措置」を辞さない姿勢を示し、ベセント米財務長官とも会談済み。12月の介入実施は確認されていない（財務省は月末に公表）。\n\n**日銀**\n- 植田総裁は11月30日の講演で「次回会合を含め」判断すると発言。17〜18日の決定会合で政策金利を**1.25%→1.5%**へ引き上げるとの観測が強まっている（市場の織り込みは高いとの報道、決定は未確定）。\n\n**見通し**\n- 米利上げ継続で日米金利差は縮みにくく、日銀会合と介入警戒が年末の相場の焦点。",
+          "why_it_matters": "円安は輸入物価を通じて生活費を押し上げ、日銀の利上げは住宅ローンや預金金利に直結するため、年末にかけての相場の方向を左右する。",
+          "importance": 2,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "日本経済新聞: 東証大引け 日経平均が反発 海外短期筋の先物買いで",
+              "url": "https://www.nikkei.com/article/DGXZQOFL105RZ0Q6A211C2000000/"
+            },
+            {
+              "title": "株探: 【↓】日経平均 大引け｜ 反落、米半導体株安で終始マイナス圏 (12月9日)",
+              "url": "https://kabutan.jp/news/marketnews/?b=n202612091115"
+            },
+            {
+              "title": "財経新聞: 日経平均は反発、FOMC通過で買い先行も米株先物安が重し",
+              "url": "https://www.zaikei.co.jp/article/20261210/881622.html"
+            },
+            {
+              "title": "OANDA: 日経平均サマリー（10日）",
+              "url": "https://www.oanda.jp/lab-education/market_news/mn_1048314_202612101758/"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "【続報】米政府閉鎖の期限迫る　下院つなぎ予算可決、上院は11日採決へ",
+          "subcategory": "国際",
+          "summary": "米国の政府資金は11日（米東部時間）深夜に期限を迎える。下院は来年3月19日までのつなぎ予算を可決したが、上院は独自の包括予算案を否決しており、11日に下院案を採決する見通し。",
+          "detail": "**状況**\n- 下院は**344対74**で、2027年3月19日までの暫定予算（つなぎ予算）を可決。ホワイトハウスが求めた国防の緊急補正予算は含まない簡素な内容。\n- 上院は9日夜、国防権限法（NDAA）や農業法なども束ねた独自の年末予算パッケージの手続き動議を**45対50**で否決（可決に必要な60票に届かず）。\n- 上院のスーン院内総務は10日、下院案を11日に採決する準備を進め、民主党のシューマー院内総務も下院案を支持すると表明。\n\n**トランプ大統領の姿勢**\n- 民主党が閉鎖を招けばアジアや欧州から米軍を撤収させる、ウクライナ支援を打ち切るなどとSNSで威嚇したと報じられている。\n\n**今後**\n- 上院可決と大統領署名が11日深夜までに間に合わなければ、12日午前0時1分から政府機関の一部閉鎖となる。日本時間では12日昼過ぎが期限にあたる。最終的な採決結果は未確認。",
+          "why_it_matters": "政府閉鎖になれば米経済指標の発表停止や市場の混乱につながるほか、在外米軍やウクライナ支援に関するトランプ氏の発言は日本の安全保障にも関わるため。",
+          "importance": 2,
+          "published": "2026-12-10",
+          "sources": [
+            {
+              "title": "The Washington Post: What to know if lawmakers can't avert a government shutdown",
+              "url": "https://www.washingtonpost.com/politics/2026/12/10/what-know-if-lawmakers-cant-avert-government-shutdown/"
+            },
+            {
+              "title": "The Hill: Thune prepares to vote on House-passed stopgap to avoid shutdown",
+              "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+            },
+            {
+              "title": "NBC News: Trump threatens to pull troops, Ukraine aid if Congress doesn't avoid government shutdown",
+              "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "12月11日のブリーフィング",
+    "duration_min": 7,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。12月11日、金曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日のラインナップは？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、イスラエルの政権交代、消費減税法案の国会延長、そしてAIでは「先回りして動くエージェント」と、きょうで終わるChatGPTの機能の話です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずは世の中の大きな動きからお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "イスラエル国会が10日、元軍参謀総長のアイゼンコット氏が率いる新政権を、賛成58、反対50で信任しました。歴代最長の在任だったネタニヤフ首相が退陣です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "あのネタニヤフさんが、ついに交代ですか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。新政権は少数与党でのスタートです。イランやガザへの政策が変わる可能性があり、原油価格を通じて日本のガソリン代や電気代にも関わってきます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ロシアのプーチン大統領も会見をしたとか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "年末恒例の会見と国民対話を約4時間行い、ウクライナ東部ドネツク州の制圧は「不可避」と述べました。和平交渉はその後だという考えで、終戦はまだ見通せません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "アメリカでは政府閉鎖の話がありましたよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "つなぎ予算の期限が現地時間の11日深夜です。下院は来年3月19日までのつなぎ予算を可決し、上院が11日に採決する見通しです。閉鎖になれば経済統計の発表が止まるなど、市場の混乱要因になります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内はどうでしょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "食料品の消費税を下げる法案が、野党が多い参議院で止まっていて、12日の会期末までに成立するのは難しい情勢です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "じゃあ廃案になるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "与党は今日、国会の会期を1週間ほど延ばす方針です。来年の食料品の値段に関わるので、週明けまで目が離せません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "防衛費の話も続報があるそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "政府は防衛費と関連経費を合わせた安保関連費を、2031年度にGDP比3%程度まで引き上げる方針を固めたと報じられています。高市首相が近く表明する見通しで、財源の議論が本格化します。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "マーケットはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "日経平均は9日に6万円を割り込み、10日は459円高の5万9814円と反発しましたが、6万円台には届きませんでした。円は1ドル161円前後の円安が続いていて、来週の日銀の会合が焦点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "円安が続くと、輸入品の値段が気になりますね。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、AIの話題にいきましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アンソロピックが、先回りして仕事を進めてくれるエージェント「クロード デュエット」を正式に公開しました。順番待ちなしで、150以上の国と地域で使えます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "頼む前に動いてくれる、というのが新しいところですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。受講生へのフォロー連絡やSNSの下書きなど、少人数の運営で後回しになりがちな仕事を任せられるか、今の契約のまま試せます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ChatGPTのほうで、急ぎの話があると聞きました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。チャットGPTの「カスタムGPT」が、今日12月11日で終了し、プラグインへの移行が求められています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "え、今日ですか。使っている人は困りますね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "過去の会話は残りますが、外部と連携するアクションは引き継がれません。受講生向けのQ＆Aなどで使っていたら、指示文と参照ファイルを今日中に書き出しておきましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "オープンAIは電話の機能も試しているとか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "チャットGPTの個人エージェント「ドッツ」が、ユーザーの代わりにお店などへ電話をかける機能を、少人数で試し始めました。通話では毎回、AIだと名乗るそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "AIから予約の電話がかかってくる時代ですか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうなんです。体験レッスンの予約などを、AIからの電話やメールでも受けられるよう、案内を整えておくと取りこぼしを防げます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ほかに面白い事例はありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "オープンAIとマツダが、エージェント「アストラ」で車の設計案を試した共同研究を公表しました。SUVのCX-5で、空気抵抗を推定で9.3%下げる案が出たそうです。まだシミュレーション段階です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、AIにたくさん案を出させて、人が選ぶ使い方ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。レンジ表や解説の基準をAIに渡せば、教材作りにも応用できます。それから、電気自動車のリヴィアンは、車のアシスタントにクロードと、オープンAIの音声モデルを組み込む計画を発表しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "仕事はクロード、会話は音声モデル、と使い分けるんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。音声で質問できるAIコーチのような学習サービスを考えるときにも、参考になる設計です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "最後にポーカーの話題をお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、この2週間で新しく出た国内のポーカーニュースはありませんでした。すでにお伝えした通り、12月24日からは年末年始の大型大会「JOPT 東京 第1戦」が始まります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "アカデミーとしては、年末の勉強会で案内するチャンスですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。では、今日これだけ覚えておけばOKの3点です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "1つ目、イスラエルでネタニヤフ政権が終わり、中東情勢と原油の動きに注目。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、消費減税法案は会期を延長して審議へ。円は161円前後で、来週の日銀会合が焦点。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "3つ目、AIは「頼む前に動くエージェント」の時代へ。カスタムGPTは今日で終了なので、使っている人はすぐ移行を。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "よく分かりました。ありがとうございました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "それでは、良い一日を。デイリーブリーフィングでした。"
+      }
+    ]
+  }
+}

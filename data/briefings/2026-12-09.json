@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T05:48:36+09:00",
+  "headline": "トランプ氏が政府閉鎖なら海外米軍の撤収・ウクライナ支援停止と警告し、11日の米予算期限が焦点に。国内では7〜9月期GDPが年率0.8%減に下方修正され、食料品の消費税減税法案は参院で大詰め。AIはCanvaの統合エージェント「Cora」など「一つのエージェントで何でも作る」流れが鮮明に。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Canvaが単一AIエージェント「Cora」を公開、コスト9割減",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Canvaは12月8日、従来の十数個の専門エージェントを一本化したAIデザインエージェント「Cora」を無料・有料ユーザー向けに公開した。AI提供コストを90%超削減したとしている。",
+          "detail": "**背景**\n- Canvaは2026年4月に「Canva AI 2.0」を発表していたが、報道によれば利用増とコスト上昇を受けて展開を一時停止していた。TechCrunchはレイオフと成長鈍化の後の発表だと報じている。\n\n**何が起きたか**\n- 12月8日、単一のAIエージェント「Cora」を発表。これまでの**十数個の専門エージェント**を置き換え、プレゼン・ドキュメント・Webサイト・動画などCanvaのアプリ全体で一つのエージェントが作業する（9to5Mac）。\n- Canva独自のデザインデータ構造の上で動作するため、生成物は**編集可能な状態**で残るとされる。\n\n**数字・仕組み**\n- Canvaは**AI提供コストが90%超低下**したと説明。社内テストでは主要フロンティアモデルの**16分の1**のコストでデザインを作れたとしている（Fast Company等、いずれも自社発表ベース）。\n- 提供地域は報道で食い違いあり（米・加・英・豪・NZとする報道と、豪・米・英のみとする報道）。日本での提供時期は**未確認**。\n\n**今後**\n- 自社モデル活用で低コスト化を図る動きは、AI機能の無料提供範囲を広げる方向に働く可能性がある。",
+          "why_it_matters": "SNS投稿画像・カルーセル・講座スライドを一つの指示で編集可能な形で作れるため、GLORY ACADEMYの集客クリエイティブ制作の工数削減に直結する。日本提供開始後に既存のCanva運用へそのまま組み込める。",
+          "importance": 3,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "TechCrunch: Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+              "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+            },
+            {
+              "title": "9to5Mac: Canva introduces Cora, its next-generation AI design agent",
+              "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+            },
+            {
+              "title": "Fast Company: Canva is relaunching its AI ambitions with a new agent named Cora",
+              "url": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "【続報】MetaのAIエージェント「Muse」がEUで提供開始",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Reutersによると、Metaは12月7日、個人向けAIエージェント「Muse」をEUの18歳以上向けに提供開始した。旅行予約やメール送信などのタスクを代行し、無料枠と有料プランを用意する。",
+          "detail": "**背景**\n- Museは2026年9月に米国で先行公開され、その後英国でも提供されていた。EUではデジタル市場法（DMA）やGDPRとの関係が焦点となり、11月末に欧州委員会がMetaから提供予定の通知を受けたことを確認していた。\n\n**何が起きたか**\n- Reuters（12月7日）によれば、MuseはEU内の**18歳以上**を対象に、**iOS・Android・muse.ai**で利用可能に。\n- 無料利用に加え、ヘビーユース向けの**有料プラン**がある。\n- 旅行の予約やメール送信といったタスクを代行できるとされる。\n\n**仕組み・配慮**\n- Metaは、Museとの会話や仮想マシン内のデータを**広告システムと共有しない**と説明。\n- スマートグラス連携はEUでは後日対応。欧州委員会は引き続きコンプライアンス面をMetaと協議中。\n- 一部二次サイトが報じる「27カ国一斉」「ソブリンクラウド」などの詳細は**未確認**。\n\n**今後**\n- 規制の厳しいEUでの展開は、エージェント型AIの消費者向け普及の試金石となる。",
+          "why_it_matters": "受講生や見込み客がAIエージェント経由で予約・問い合わせをする時代が近づいており、講座申込やLINE導線をエージェントが扱いやすい形（明確な料金・予約ページ）に整えておく価値がある。",
+          "importance": 2,
+          "published": "2026-12-07",
+          "sources": [
+            {
+              "title": "The Star (Reuters): Meta launches Muse AI agent in EU",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/meta-launches-muse-ai-agent-in-eu"
+            },
+            {
+              "title": "KFGO (Reuters): Meta launches Muse AI agent in EU",
+              "url": "https://kfgo.com/2026/12/07/meta-launches-muse-ai-agent-in-eu/"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "OpenAI・MS・NVIDIA・Notionがエージェント間の文脈共有で連携",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAI、Microsoft、NVIDIA、Notionの4社は12月7日、AIエージェント間でスキルや指示、ドキュメントを持ち運べるようにする作業部会「Interoperable Context」を発表した。特定ツールへの囲い込みを防ぐ狙い。",
+          "detail": "**背景**\n- AIエージェントの標準化はMCP、AGENTS.md、Agent Skills、Agent Plugins（2026年8月に1.0公開）などが並立しており、ツール間でスキルや設定を移すのが難しいという課題があった。\n\n**何が起きたか**\n- 12月7日、4社が作業部会「**Interoperable Context**」を発表。エージェントのスキル・プラグイン・ドキュメントを異なるAIツール間で移植可能にすることを目指す。\n- Notionが取り組みを主導したとしている。NVIDIAはMicrosoftとのオープンなモデルリスク枠組みでの協業を背景に参加したと報じられている。\n\n**対象範囲**\n- 既存のMCP・AGENTS.md・Agent Skills・Agent Pluginsを出発点とする。\n- **チャット履歴やメモリは対象外**。ナレッジベースやエージェントが作成した文書の共通形式もまだない。\n- 他社は join@interoperable-context.org から参加を申請できる。\n\n**今後**\n- 実効性は今後の具体的な仕様策定と、競合プラットフォームが同じ標準に乗るかどうか次第との指摘がある。Anthropicの参加有無は**未確認**。",
+          "why_it_matters": "教材作成やSNS運用用に作り込んだプロンプト・スキルを、将来ChatGPT・Copilot・Notion間で使い回せる可能性がある。今のうちに社内ノウハウを「スキル」「指示書」として文書化しておくと移行コストを抑えられる。",
+          "importance": 2,
+          "published": "2026-12-07",
+          "sources": [
+            {
+              "title": "Technology.org: Interoperable Context Pledge Targets AI Lock-In",
+              "url": "https://www.technology.org/2026/12/08/interoperable-context-pledge-openai-microsoft-nvidia-notion-ai-agents/"
+            },
+            {
+              "title": "ITdaily: OpenAI, Microsoft, Nvidia and Notion want to make AI context interchangeable",
+              "url": "https://itdaily.com/news/software/openai-microsoft-nvidia-ai-agent-context/"
+            },
+            {
+              "title": "AI Magazine: Microsoft, NVIDIA & OpenAI: Interoperable AI Agents",
+              "url": "https://aimagazine.com/artificial-intelligence-ai/articles/microsoft-nvidia-openai-interoperable-ai-agents"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "Microsoft「Copilot Code」、自然言語でPC用ツールを自作",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "MicrosoftはWindows Insider向けに「Copilot Code」のプレビューを公開した。作りたいアプリやダッシュボード、スクリプトを言葉で説明するとCopilotがPC上で構築する。",
+          "detail": "**背景**\n- 非エンジニアが自然言語で業務ツールを作る「バイブコーディング」がOS標準機能に入り込み始めている。\n\n**何が起きたか**\n- Windows Insiderブログ（12月4日）で「Copilot Code（Preview）」を発表。Copilot for Windowsアプリ内で、アプリ・ダッシュボード・スクリプトを自然言語で依頼すると、必要に応じて質問しながらライブプレビュー付きで構築する。\n- Microsoftの例：**講義ノートを、間違えた問題を記録するクイズに変換**、**Excelの料金表を見積もり計算機に変換**。\n\n**条件・仕組み**\n- 対象は米国・カナダで**Microsoft 365 Premium/Pro**の個人アカウントを持つWindows Insider。職場・学校アカウントは対象外。\n- 初回起動時に約**300MB**のファイルをダウンロード。\n- ローカルプロジェクトでは**サンドボックスが既定で有効**で、アクセスできるファイルやネットワークを制限。\n- 利用量上限や一般提供時期は**未確認**。\n\n**今後**\n- 日本での提供時期は未発表。",
+          "why_it_matters": "「講義ノートから復習クイズを作る」はポーカー講座の復習教材（ハンド問題集）にそのまま応用できる発想で、日本提供前でもClaude等で同様のミニツールを作る参考になる。",
+          "importance": 2,
+          "published": "2026-12-04",
+          "sources": [
+            {
+              "title": "Windows Insider Blog: Copilot Code (Preview) now available to Windows Insiders",
+              "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+            },
+            {
+              "title": "Thurrott: Copilot Code in Windows Copilot App is Now Available in Preview for Insiders",
+              "url": "https://www.thurrott.com/a-i/344501/copilot-code-in-windows-copilot-app-is-now-available-in-preview-for-insiders"
+            },
+            {
+              "title": "Neowin: Microsoft wants everyone to build apps directly in Windows 11 using Copilot Code",
+              "url": "https://www.neowin.net/news/microsoft-wants-everyone-to-build-apps-directly-in-windows-11-using-copilot-code/"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "Spark Research、AIインタビュー分析エージェントを提供開始",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "スパークリサーチは12月8日、インタビュー回答データをチャットで指示するだけでAIが分析・集計・グラフ化する「分析AIエージェント」の提供を開始した。調査設計から分析までをAI主導で完結させるとしている。",
+          "detail": "**背景**\n- Spark ResearchはAIがインタビューを実施するリサーチサービスで、調査設計支援AIエージェントや、最低10名から利用できる小規模プラン（謝礼込み10万円台から）などを展開してきた。\n\n**何が起きたか**\n- PR TIMES（12月8日）で「分析AIエージェント」の提供開始を発表。インタビューの回答データを、**チャットでの指示だけで分析・集計・グラフ化**できる。\n- 同社は「調査設計・実査・分析の全工程をAI主導で完了できる、AIネイティブなインタビュープラットフォーム」を掲げる。\n\n**仕組み**\n- 既存サービスでは全回答の録画・文字起こし、クロスレポート、分析AIエージェントによるサマリーレポートを納品する流れとされる。\n- 新エージェントの料金体系は**未確認**。\n\n**今後**\n- 定性調査の分析工程がAI化されることで、中小事業者でも顧客インタビューを回しやすくなる。",
+          "why_it_matters": "受講生・見込み客へのインタビュー（なぜ入会したか／やめたか）をAIで実施・分析すれば、少人数運営でも講座改善や訴求の検証が可能になる。小規模プランから試せる点も中小事業向き。",
+          "importance": 2,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "PR TIMES: Spark Research、「分析AIエージェント」を提供開始。調査設計・実査・分析の全工程をAI主導で完了できる、AIネイティブなインタビュープラットフォームへ",
+              "url": "https://prtimes.jp/main/html/rd/p/000000036.000062458.html"
+            },
+            {
+              "title": "VOIX: スパークリサーチ、10名から利用可能な新AIインタビュー料金プランを発表",
+              "url": "https://voix.jp/?p=134117"
+            }
+          ]
+        },
+        {
+          "id": "ai-6",
+          "title": "ワンバンク、AIエージェント専用プリペイド「AIカード」",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "スマートバンクは家計管理アプリ「ワンバンク」で、AIエージェントに買い物の支払いを任せるための専用プリペイドカード「AIカード」を12月8日から提供する。事前入金の範囲内で使え、利用上限も設定できる。",
+          "detail": "**背景**\n- AIエージェントが代わりに購入まで行う「エージェンティック・コマース」が広がる中、エージェントに本人のメインカードを渡すリスクが課題になっている。\n- スマートバンクは11月27日に「AIカード」（β版）の準備を発表していた（Impress Watch）。\n\n**何が起きたか**\n- PR TIMES（12月8日）で、AIエージェントの支払い専用プリペイドカード「ワンバンク AIカード」の提供開始を発表。同社は「日本初」（自社調べとみられる注記付き）とうたう。\n\n**仕組み**\n- **事前入金した範囲内**でのみ利用でき、**利用上限**も設定可能。\n- ワンバンクのVisaプリペイドカードと連携する位置づけ。\n- 対応するAIエージェントや決済先、手数料などの詳細は**未確認**。\n\n**今後**\n- AIによる購買代行が一般化すれば、決済側の「AI専用の財布」も標準化していく可能性がある。",
+          "why_it_matters": "顧客がAIエージェント経由で講座やコンテンツを購入する将来に備え、決済導線（プリペイド・Visa対応など）を確認しておく価値がある。自社でAIツールの課金を任せる際の予算管理手段としても使える。",
+          "importance": 1,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "PR TIMES: ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始",
+              "url": "https://prtimes.jp/main/html/rd/p/000000137.000080496.html"
+            },
+            {
+              "title": "Impress Watch: 「AIで買い物」専用のAIプリペイドカード ワンバンクがAIエージェント用に開発",
+              "url": "https://www.watch.impress.co.jp/docs/news/2160252.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": [
+        {
+          "id": "poker-1",
+          "title": "APT選手権台北が閉幕、中井竜太がSHR準優勝",
+          "subcategory": "プレイヤー・コミュニティ",
+          "summary": "台北で11月13〜29日に開かれたAPT Championship 2026は、2万8218エントリー、賞金総額約3,251万ドルを記録し、ツアー史上2番目の規模となりました。最高額のSuper High Roller Championshipでは、日本の中井竜太選手がヘッズアップで敗れ、準優勝でした。",
+          "detail": "**概要**\n- Asian Poker Tour（APT）のシーズン最終戦「APT Championship 2026」が、台北のRed Spaceで17日間にわたり開かれました。\n- SoMuchPokerのまとめ記事によると、全体の数字は次のとおりです。\n  - 総エントリー：28,218\n  - 賞金総額：TWD 1,059,949,743（約3,251万ドル）\n  - ツアー史上2番目の規模\n  - Championship Eventsは23あった\n\n**日本人選手の結果**\n- Super High Roller Championship（バイイン TWD 825,000）：81エントリー、賞金プールは約TWD 6,319万。\n  - 優勝：Vincent Huang（TWD 12,327,603、約37.8万ドル）\n  - 準優勝：中井竜太（TWD 8,966,900、約27.5万ドル）\n  - 最終ハンドは、中井選手のT5のオールインに対し、HuangがKJでコールして決着しました。\n- 報道ではHuangの国籍がニュージーランドとオーストラリアに分かれています（**未確認**）。\n- そのほかの日本人の優勝については、記事からは確定できませんでした（**未確認**）。\n\n**見通し**\n- アジアのライブ大会では、2026年も日本人の入賞が続いています。国内の大会環境が不安定な中で、海外遠征に関心を持つ層は今後も増えそうです。\n\n※まとめ記事の正確な掲載日は**未確認**です。publishedには大会の最終日（11月29日）を入れています。",
+          "why_it_matters": "海外の高額大会で日本人が上位に入った事例は、受講生のモチベーションや上級コースの訴求材料になります。ただ、海外遠征を勧めるときは、オンラインカジノ系スポンサーとの距離や国内法との違いを丁寧に説明する必要があります。",
+          "importance": 2,
+          "published": "2026-11-29",
+          "sources": [
+            {
+              "title": "SoMuchPoker: APT Championship 2026: 28,218 Entries and $32.5M in Prizes",
+              "url": "https://somuchpoker.com/news/apt-championship-2026-record-breaking-festival"
+            },
+            {
+              "title": "SoMuchPoker: Vincent Huang Wins APT Championship 2026 Super High Roller",
+              "url": "https://somuchpoker.com/news/vincent-huang-wins-apt-championship-2026-super-high-roller"
+            },
+            {
+              "title": "PokerNews: APT Championship Main Event Second-Richest in History; Super High Roller Champions Crowned",
+              "url": "https://www.pokernews.com/news/2026/11/apt-championship-main-event-surpasses-guarantee-52879.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】消費税減税法案、参院で攻防大詰め 会期延長が焦点",
+          "subcategory": "国内",
+          "summary": "食料品の消費税減税法案は参院特別委で9日に4時間の質疑を行うことで与野党が合意したが、採決日程は決まっていない。与党は参院で過半数に4議席足りず、12日の会期末を前に延長論が強まっている。",
+          "detail": "**何が起きたか**\n- 自民の磯崎参院国対委員長と立憲の斎藤国対委員長が7日に会談し、参院特別委員会を**9日に開き4時間の質疑**を行うことで一致。ただし斎藤氏は「9日は当然、採決は行わない」と強調した。\n- 与党は**11日の参院本会議での可決・成立**を目指すが、参院では**過半数に4議席足りない**と報じられている。\n- NHKによると、国民民主党や公明党は法案修正が必要と主張し賛同のメドは立たず、与党は無所属議員への働きかけを進めている。\n\n**首相の説明**\n- 高市首相は7日の参院特別委で、減税終了後の**2029年4月**から所得に連動した現金給付制度を本格実施する考えを説明。共働きで子ども2人の世帯などに**年最大28万円**とされるが、対象の年収線引きに中間層から不満も出ている。\n- 財源として「外為特会」の活用に言及。ブルームバーグは、外為特会の剰余金を全額一般会計に繰り入れる方針（現行は30%以上を特会に留保するルール）と報じた。\n\n**今後の見通し**\n- 会期末は**12日**。衆院定数削減法案も参院で審議日程が決まっておらず、自民重鎮は「1週間程度の延長が必要」と語ったとされる。延長の有無と採決日は未確定。",
+          "why_it_matters": "食料品の消費税率が下がるかどうかは家計に直結し、財源として外為特会を使う方針は円相場・財政運営にも関わるため。",
+          "importance": 3,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "NHK: 消費税減税法案 9日の質疑で合意 参院 自民・立民 国対委員長",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774"
+            },
+            {
+              "title": "NHK: 消費税減税法案 国民 公明の賛同メド立たず無所属に働きかけも",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022"
+            },
+            {
+              "title": "時事通信: 消費減税採決へ大詰めの攻防 国会最終盤、会期延長が焦点",
+              "url": "https://www.jiji.com/jc/article?k=2026120500344&g=pol&m=rss"
+            },
+            {
+              "title": "The Japan Times: Takaichi proposes yearly cash benefits of up to ¥280,000 for working families",
+              "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/politics/takaichi-tax-debate-benefit/"
+            },
+            {
+              "title": "Bloomberg: Japan Plans to Tap Entire FX Reserve Surplus for Spending Plans",
+              "url": "https://bloomberg.com/news/articles/2026-12-08/japan-plans-to-tap-entire-fx-reserve-surplus-for-spending-plans"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "トランプ氏、政府閉鎖なら海外米軍撤収・ウクライナ支援停止と警告",
+          "subcategory": "国際",
+          "summary": "米政府のつなぎ予算が11日に期限を迎えるなか、トランプ大統領は民主党が政府閉鎖に追い込めばアジアや欧州から米軍を移動させ、ウクライナ支援も止めると警告した。ヘグセス国防長官の名で、閉鎖時に対ウクライナ支援停止と欧州駐留米軍削減を命じる覚書案も報じられた。",
+          "detail": "**何が起きたか**\n- トランプ大統領は7日（米国時間）、SNSで「民主党が政府閉鎖を強いれば、アジア、欧州（ウクライナとNATOを含む）、アフリカなどから部隊を移動せざるを得ない」と投稿。ウクライナを含む対外援助も止めると述べた。\n- ロイター等によると、ヘグセス国防長官の**署名前の覚書案**は、議会が歳出で合意できず政府閉鎖となった場合、米欧州軍などに**対ウクライナ支援の全活動停止**を指示し、欧州からの部隊撤収を進める内容。理由は「統合軍の資金不足」。欧州には約**8万人**の米軍が駐留するが、削減規模は示されていない。\n\n**背景**\n- 現行の政府資金は金曜（**12月11日**）に期限切れ。民主党はイランとの戦争（港湾封鎖を含む）への資金を制限する条件を求めている。\n- 一方Axiosなどは、国防総省自身の閉鎖時ガイダンスでは生命・財産保護に必要な軍事作戦は継続するとされ、閉鎖が撤収を必然とするわけではないと指摘。\n\n**見通し**\n- 覚書は未署名で、部隊移動の開始は確認されていない。11日の期限までに与野党合意できるかが焦点。ゼレンスキー大統領は米国に対しキーウとプーチン氏の間で「バランスを取る」姿勢をやめるよう求めている。",
+          "why_it_matters": "在日・在韓米軍を含む「アジアからの撤収」に言及した点は日本の安全保障に直結し、米政府閉鎖リスクは市場の波乱要因にもなるため。",
+          "importance": 3,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "US News (Reuters): Pentagon Readies Ukraine Aid Halt, European Troop Drawdown if No Budget Deal in Congress, Memo Says",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-07/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says"
+            },
+            {
+              "title": "CNBC: Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+              "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+            },
+            {
+              "title": "Axios: Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+              "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+            },
+            {
+              "title": "CBS News: Hegseth set to halt U.S. military support for Ukraine, pull some troops from Europe if government shuts down",
+              "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "【続報】7〜9月期GDP改定値、年率0.8%減に下方修正",
+          "subcategory": "経済・マーケット",
+          "summary": "内閣府が8日発表した7〜9月期の実質GDP改定値は前期比0.2%減、年率換算0.8%減で、速報値の年率0.1%減から下方修正された。輸出や公共投資、住宅投資が下振れし、4四半期ぶりのマイナス成長となった。",
+          "detail": "**数字のポイント**\n- 実質GDP：前期比**-0.2%**、年率**-0.8%**（速報値は年率-0.1%、市場予想は前期比0.0%）。\n- **4四半期ぶりのマイナス成長**。\n\n**改定の中身**\n- 下方修正：**輸出**（年率-0.2%→-0.9%）、**住宅投資**（-1.1%→-1.5%）、公共投資、民間在庫。\n- 上方修正：**設備投資**（前期比+1.6%→+1.8%）。\n- 時事通信は、自動車販売の回復はあったものの公共投資が下振れしたと伝えている。\n\n**見通し**\n- 景気の足踏みが確認された形で、12月17〜18日の日銀会合での利上げ判断や、政府の経済対策・減税論議に影響する可能性がある（影響の程度は未確認）。",
+          "why_it_matters": "日本経済が縮小局面にあることを示す基礎データで、日銀の利上げ判断や財政政策議論の前提になるため。",
+          "importance": 2,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "NHK: 7-9月期GDP改定値 年率-0.8％ 速報値から下方修正",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88105"
+            },
+            {
+              "title": "時事通信（Infoseek）: 実質ＧＤＰ、年０．８％減に下方修正＝車販売回復も、公共投資下振れ―７～９月期改定値",
+              "url": "https://news.infoseek.co.jp/article/jiji_2026120800226/"
+            },
+            {
+              "title": "テレ東BIZ: 実質GDP 年率0.8％減に下方修正 7－9月の改定値 住宅・輸出が下振れ",
+              "url": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_353937"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "日経平均、6万円を回復 エヌビディア決算書遅延で荒い値動き",
+          "subcategory": "経済・マーケット",
+          "summary": "8日の日経平均は一時1000円超下げた後に切り返し、388円高の6万12円と3日ぶりに6万円台を回復した。前日の米市場ではエヌビディアが四半期報告書の提出遅延で5.72%安となり、ナスダックは1.49%下落していた。",
+          "detail": "**東京市場（8日）**\n- 日経平均終値：**6万0012円33銭**（前日比+388円97銭、+0.65%）。TOPIXは**3893.24**。\n- 寄り付きは売り先行で1000円超下げたが、後場に米株先物や時間外の半導体株買い戻しを受けて切り返し、高値引け。売買代金は**7兆8030億円**。\n\n**米市場（7日）**\n- ダウ**340.18ドル安の50,420.61ドル**、ナスダック**1.49%安の23,826.04**。\n- エヌビディアは**5.72%安の130.87ドル**で4日続落。同社はSECへの届け出で、四半期報告書（10-Q）を期限内に提出できないと表明。財務に関する内部統制の重大な欠陥として、フアンCEOの私的関係を巡る行動規範違反などを挙げ、経営陣が「適切な姿勢を示せなかった」と認めた。\n- 5日間の延長期限（水曜）内に提出する予定で、決算修正は見込まないとしている。台湾での規制対象製品の出荷についてもコンプライアンス上の再評価を行っているという。\n\n**今後**\n- 10-Qの提出可否とFOMC結果が、AI・半導体株と日本株の方向感を左右しそう。",
+          "why_it_matters": "AI相場の中心銘柄のガバナンス問題が世界の半導体株・日経平均の変動要因になっているため。",
+          "importance": 2,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "日本経済新聞: 東証大引け 日経平均は3日ぶり反発 6万円回復 米株先物上昇で心理改善",
+              "url": "https://www.nikkei.com/article/DGXZQOFL07BU00X01C26A2000000/"
+            },
+            {
+              "title": "財経新聞: 日経平均は反発、半導体株に買い戻し広がり6万円回復",
+              "url": "https://www.zaikei.co.jp/article/20261208/881188.html"
+            },
+            {
+              "title": "財経新聞: NY株式：NYダウは340.18ドル安、テスラや半導体・AI関連銘柄が下げを主導",
+              "url": "https://www.zaikei.co.jp/article/20261208/881005.html"
+            },
+            {
+              "title": "Yahoo Finance (Reuters): Nvidia shares fall further as Huang's affair delays financial filing",
+              "url": "https://au.finance.yahoo.com/news/nvidia-shares-fall-further-huangs-164645091.html"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "中ロ高官「日本の再軍備の企て阻止」で一致",
+          "subcategory": "国際",
+          "summary": "中国の王毅外相は8日、北京でロシアのショイグ安全保障会議書記と会談し、日本の再軍備の企てを断固阻止し軍国主義の復活を許さないことで一致したと中国側が発表した。日中関係が冷え込む中、中ロが連携して日本をけん制する構図が鮮明になっている。",
+          "detail": "**何が起きたか**\n- 中国国営中央テレビ（CCTV）によると、王毅外相とショイグ書記は**8日、北京**で会談。「日本の再軍備のたくらみを断固阻止し、軍国主義の復活を許さない」ことで一致した。\n- ロイターによれば、周辺地域の安全と安定の維持でも一致し、外交・安保分野での連携強化を確認した。\n\n**背景**\n- 中ロは**7月**の王毅・ラブロフ外相会談でも、日本の再軍備や核保有の企てに反対する立場をそろえていた。\n- 日本では安保関連3文書の改定作業が進み、防衛費増額が議論されている。\n- 東京・JR馬喰町駅で中国籍留学生が女性をホームから突き落とし死亡させた事件を巡り、中国外務省は7日「悲劇だ」と遺憾の意を示す一方、「反日教育は存在しない」と主張した。\n\n**見通し**\n- 日本の防衛力強化に対する中ロの共同けん制は今後も続く可能性があり、日本政府の反応が注目される（政府の公式反応は未確認）。",
+          "why_it_matters": "日本の防衛政策見直しに対し中ロがそろって名指しで批判しており、東アジアの安全保障環境の厳しさを示すため。",
+          "importance": 2,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "NHK: 中ロ高官「日本の再軍備の企て阻止」で一致 日本をけん制",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670"
+            },
+            {
+              "title": "ニューズウィーク日本版: 中ロ、外交・安保連携強化で一致 日本の「再軍備阻止」必要と認識共有",
+              "url": "https://www.newsweekjapan.jp/articles/-/342628"
+            },
+            {
+              "title": "NHK: 中国外務省 ホーム突き落としは「悲劇」「反日教育存在せず」",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261207de87941"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "【続報】イラン、燃料節約で臨時休日 米の封鎖強まる",
+          "subcategory": "国際",
+          "summary": "米軍はイラン関連のガス運搬船が封鎖突破を図ったとして攻撃し、封鎖圧力を強めている。イランは燃料節約のため、9日（水）を官公庁閉鎖の臨時休日とすると8日に発表した。",
+          "detail": "**何が起きたか**\n- 米中央軍（CENTCOM）は、大型ガス運搬船「Fogas」が警告を繰り返し無視して海上封鎖の突破を図ったとして、米軍機が攻撃したと発表。オマーン湾での同様の事案も報じられている。\n- ブルームバーグによると、イラン政府は燃料節約のため**水曜を国民の休日**とし、官公庁を閉鎖、授業はオンラインに切り替える。\n\n**封鎖の効果**\n- 米財務省は、イランが**8月25日以降**原油を船積みしていないとしている。一方、WSJの分析では約**10億ドル**相当の原油が封鎖をすり抜けているとされる。\n- CBSによると、CIAはイランの石油収入が年末までに枯渇すると評価。トランプ大統領は追加協議や大規模戦闘の再開から距離を置き、封鎖で交渉の場に引き出す「戦略的忍耐」を取っている。\n- イラン側は封鎖を「戦争よりも敵対的で悪質」と非難し、国会議長は米国にとって封鎖を割に合わないものにすると表明。\n\n**見通し**\n- 米議会では民主党がイラン戦争・封鎖への予算制限を求めており、米政府閉鎖を巡る攻防とも連動している。ホルムズ海峡情勢は原油価格の変動要因。",
+          "why_it_matters": "ホルムズ海峡周辺の緊張は原油・ガス価格を通じて日本のエネルギーコストや物価に直結するため。",
+          "importance": 2,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "Bloomberg: Iran Declares National Holiday to Save Fuel Under US Blockade",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade"
+            },
+            {
+              "title": "CNBC: U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+              "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+            },
+            {
+              "title": "Bloomberg: US Strikes Iran-Linked Gas Tankers as Blockade Efforts Intensify in Gulf of Oman",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure"
+            },
+            {
+              "title": "Yahoo News: Iran admits the U.S. blockade is 'more hostile, more vicious, and more ugly' than war",
+              "url": "https://www.yahoo.com/news/politics/articles/iran-admits-u-blockade-more-195451200.html"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "【続報】防衛費「日本が主体的に判断」 与党と調整加速",
+          "subcategory": "国内",
+          "summary": "政府は安保関連3文書の改定に向け、防衛費の水準は日本が主体的に判断するとの立場を示し、与党との調整を加速する方針だ。ヘグセス米国防長官は日本に防衛費の増額を求めており、次期整備計画の総額が焦点となっている。",
+          "detail": "**何が起きたか**\n- NHKによると、政府は防衛費の水準について「あくまで日本が主体的に判断する」との立場で、与党との調整を加速させる方針。\n- ヘグセス米国防長官は、日本は防衛費を増額すべきだとの考えを示しており、中央日報はGDP比**3.5%**の韓国を引き合いに圧力をかけたと報じている。\n\n**金額を巡る論点（報道ベース）**\n- 防衛省は円安と物価高を理由に5年間で**70兆〜80兆円**を要求、自民・維新は最低**70兆円**を主張。財務省は**50兆円台**を維持する立場とされる。\n- 2025年度の防衛関連予算はGDP比**1.8%**（海保予算や公共事業費なども含む）。政府は合算対象の範囲拡大も検討しているとされる。\n\n**今後**\n- 3文書改定と次期防衛力整備計画の総額決定に向け、年末にかけて調整が本格化する見込み（最終決定時期は未確認）。米国の要求、中ロのけん制、財源問題が絡む。",
+          "why_it_matters": "数十兆円規模の国費配分と財源（増税・国債）に関わり、日米同盟や近隣国との関係も左右するため。",
+          "importance": 2,
+          "published": "2026-12-08",
+          "sources": [
+            {
+              "title": "NHK: 政府 防衛費の水準は日本が主体的判断 与党との調整加速の方針",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261207de88023"
+            },
+            {
+              "title": "中央日報（Yahoo!ニュース）: 米国防長官、「GDP比3．5％」の韓国引き合いに圧力…日本は防衛費5年間で最大70兆円検討",
+              "url": "https://news.yahoo.co.jp/articles/78739ff6787e29c6e6046888cfb344e526ea0818"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "12月9日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。12月9日、水曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日はどんな話題がありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は三本立てです。AIの活用事例、日本のポーカー業界、そして国内外の大型ニュース。特に今週は、アメリカの金融政策と予算期限、国内の減税法案が重なる、大事な一週間です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "じゃあまず、AIからお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "一つ目は、デザインツールのCanva（キャンバ）です。12月8日、これまで十数個あったAIの専門エージェントを、コーラという一つのエージェントにまとめて公開しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "一つにまとめると、何がいいんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ひとつの指示で、プレゼン資料もSNS画像も動画も、編集できる形で作ってくれます。しかも会社の発表では、AIを動かすコストが九割以上下がったそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、安くて便利になったと。日本ではもう使えるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "日本での提供時期はまだ確認できていません。ただ、使えるようになれば、アカデミーの集客用画像や講座スライド作りの手間がかなり減りそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "二つ目は？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "OpenAI（オープンエーアイ）、マイクロソフト、エヌビディア、Notion（ノーション）の四社が、AIエージェント同士で指示書やスキルを持ち運べるようにする作業部会を立ち上げました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ツールを乗り換えても、作り込んだ設定を使い回せるようになる、ということですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。まだ方向性の段階ですが、今のうちに教材づくりやSNS運用のノウハウを、指示書として文書にしておくと、将来の移行が楽になります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "三つ目もお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "マイクロソフトが、ウィンドウズのコパイロットで、言葉で説明するだけで小さなアプリを作れる、コパイロット・コードのプレビューを公開しました。例として、講義ノートを復習クイズに変える使い方が紹介されています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "それ、ポーカーのハンド問題集にそのまま使えそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まさにそこです。いまは米国とカナダの一部ユーザー向けですが、同じ発想は他のAIでもすぐ試せます。ほかに、メタのAIエージェント、ミューズがEUで提供開始されたことや、AIに買い物を任せるための専用プリペイドカードが国内で登場したことも押さえておきましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "続いてポーカーです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は一件です。台北で11月29日まで開かれたアジアン・ポーカー・ツアーの選手権で、最高額のスーパーハイローラーに出場した中井竜太選手が、ヘッズアップで敗れて準優勝しました。賞金はおよそ27万ドルです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "大会全体の規模はどうだったんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "総エントリーは2万8千あまり、賞金総額は約3千250万ドルで、ツアー史上2番目の規模だったそうです。アジアの大型大会はどんどん大きくなっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "アカデミーとしては、どう生かせますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "日本人の上位入賞は、生徒さんのモチベーションや上級コースの訴求材料になります。ただ海外遠征を話題にするときは、国内法との違いや、オンラインカジノ系スポンサーとの距離を丁寧に添えましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "年末年始の国内大会も近いですしね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。昨日お伝えした、12月24日開幕のJOPT東京に向けて、大会前講座の準備も進めておきたいところです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "最後に、国内外のニュースです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まず国内。食料品の消費税減税法案が、参議院で大詰めです。今日9日に委員会で4時間の質疑がありますが、与党は参院で過半数に4議席足りず、12日の会期末を前に延長論が出ています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "家計に直結する話ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "次にアメリカ。つなぎ予算が11日に期限を迎える中、トランプ大統領が、政府閉鎖になればアジアや欧州から米軍を動かし、ウクライナ支援も止めると警告しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "アジアって、日本も含まれるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "具体的な国名は示されていませんが、日本の安全保障に関わる発言なので要注意です。国防総省の覚書案はまだ署名前とされています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "マーケットはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカの金融政策を決める会合の結果が、日本時間あすの未明に出ます。きのうお伝えしたとおり利上げが有力で、ドル円は160円台。161円付近では介入への警戒も出ています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本の景気のほうは？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "7月から9月のGDP改定値は、年率0.8%のマイナスに下方修正されました。それでも日経平均は8日、388円高の6万12円で、6万円台を回復しています。エヌビディアの決算書の提出遅れで、半導体株は荒い動きです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ほかにも気になる話はありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "中国とロシアの高官が、日本の再軍備を阻止することで一致したと中国側が発表しました。日本では防衛費の水準をめぐる調整も進んでいます。またアメリカによるイランの港湾封鎖が激しくなり、エネルギー価格の変動要因になっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では最後に、今日これだけ覚えておけばOK、をお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "一つ目。あす未明のアメリカの利上げ判断と、11日の米予算期限。円安と市場の波乱、そして日本の安全保障への影響に注意です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "二つ目。日本の景気はマイナス成長に下方修正。消費税減税法案は今週が山場です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "三つ目。AIは、一つのエージェントで何でも作る方向へ。自社のノウハウを指示書として残しておくのが、いちばんの備えです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "よく分かりました。今日も一日がんばりましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "以上、12月9日のデイリーブリーフィングでした。いってらっしゃい。"
+      }
+    ]
+  }
+}

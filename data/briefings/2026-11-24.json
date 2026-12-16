@@ -1,0 +1,450 @@
+{
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T05:51:04+09:00",
+  "headline": "エヌビディアがフアン氏のCEO復帰を発表して米ハイテク株が急反発し、連休明けの東京市場は戻りが焦点。AIではAnthropicの開発出荷エージェント「Claude Ship」など、業務の現場への組み込みが進む。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Anthropic、PRのレビュー・修正・承認を担う「Claude Ship」",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "AnthropicがGitHubのプルリクエストを対象に、レビュー・修正・承認判断をエージェントで回す「Claude Ship」を公開しました。チームが決めたポリシーに従って、Claudeがマージの手前までを進めます。",
+          "detail": "**背景**\nコーディングエージェントでコードを書く速さは上がりましたが、PRのレビュー待ち、CIの失敗対応、コンフリクト解消が新しいボトルネックになっています。Claude Shipはこの「出荷までの工程」を対象にした製品です。\n\n**何が起きたか**\n- 3つのエージェントで構成されています。\n  - **Code Review**（一般提供）: 変更を調べ、マージ前に問題点を指摘します。\n  - **PR Steward**（パブリックベータ）: 失敗したCI、マージコンフリクト、レビューコメントに対応します。PRの承認やマージはしません。\n  - **Claude Approvals**（パブリックベータ）: チームがリポジトリにファイルとして書いた承認ポリシーに従い、定型的な変更を承認できます。ポリシーファイルがあるリポジトリでのみ動きます。\n- Claude Codeでは `/ship` コマンドから試せます。\n\n**提供条件・料金**\n- 対象はClaude Team / Enterpriseプランで、GitHub上のプロジェクトに限られます。\n- 料金はトークン従量です。管理者はCode ReviewとPR Stewardに利用上限を設定できます。\n- Anthropicは、自動承認をいきなり本番の判断に使わず、まず観察のみのモードで試すよう推奨しています。観察モードでも、Claudeのレビューを使うポリシーはCode Reviewとして課金されます。\n\n**今後の見通し**\n「人が最終承認する」前提がポリシー次第で緩む方向です。PR StewardとApprovalsの一般提供の時期は未確認です。",
+          "why_it_matters": "開発チームがあれば、定型PR（依存更新や軽微な修正など）の承認ルールを文書にしておくだけで、レビュー工数を減らす試験導入ができます。まず観察モードで、人の判断とどれだけ一致するかを測るのが現実的です。",
+          "importance": 3,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "9to5Mac: Anthropic launches new Claude Ship feature for builders",
+              "url": "https://9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders/"
+            },
+            {
+              "title": "Claude: Claude Ship（製品ページ）",
+              "url": "https://claude.com/product/claude-ship"
+            },
+            {
+              "title": "Claude Code Docs: Claude Ship",
+              "url": "https://code.claude.com/docs/en/claude-ship"
+            },
+            {
+              "title": "Investing.com (Reuters): Anthropic launches Claude Ship to help developers ship code faster",
+              "url": "https://www.investing.com/news/stock-market-news/anthropic-launches-claude-ship-to-help-developers-ship-code-faster-5046300"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Google検索のAI Mode、Wallet・Drive・Geminiと連携",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Googleが検索のAI Modeの「Personal Intelligence」をGoogle Walletに広げ、今後数週間でDriveとGeminiアプリにも対応させると発表しました。検索の回答が、ユーザーの決済や文書の情報を踏まえて個別化されます。",
+          "detail": "**背景**\nAI ModeのPersonal Intelligenceは、これまでGmail、カレンダー、フォトの情報をもとに回答を個別化してきました。今回の拡張で、お金と仕事の文書にまで範囲が広がります。\n\n**何が起きたか**\n- **Wallet**: 今回から提供されます。連携した口座の情報を読み取り専用で参照し、支出の削減やカード特典の活用を提案します。Googleは、送金や資金の管理はできないとしています。\n- **Drive**: 今後数週間で対応します。文書、スプレッドシート、PDFを参照できるようになり、確定申告の準備などが用途として挙がっています。\n- **Geminiアプリ**: 今後数週間で対応します。Geminiでのチャットや共有したファイルを、AI Modeが引き継いで使えるようになります。\n\n**仕組み・プライバシー**\n- 連携はすべて任意（オプトイン）です。検索のパーソナライズ設定にある「Connected Apps」から、いつでもオフにできます。\n- 回答の下に、どの情報を使ったかを示す「Personalization」アイコンが後日追加される予定です。\n- 一部報道によると、Wallet連携は11月13日にGeminiアプリで米国限定で始まっています。今回のAI Mode拡張の対象地域は未確認で、日本での提供は未確認です。\n\n**今後の見通し**\n検索が「その人のデータを読むエージェント」に寄っていく流れが強まっています。",
+          "why_it_matters": "検索の回答がユーザー個人のデータで最適化されると、一般的なSEOだけでは届かない場面が増えます。自社サービスでも「読み取り専用・任意で連携・どの情報を使ったか表示」という設計は、個人データをAIに使わせるときの信頼づくりの手本になります。",
+          "importance": 3,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "TechCrunch: Google Search's AI Mode can now tap into Drive and Wallet for more personalized responses",
+              "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
+            },
+            {
+              "title": "9to5Google: AI Mode adding Google Drive, Wallet, & Gemini app integration",
+              "url": "https://9to5google.com/2026/11/23/ai-mode-wallet-gemini/"
+            },
+            {
+              "title": "BetaNews: Google Wallet and Google Drive tailor search with Personal Intelligence in AI Mode",
+              "url": "https://betanews.com/article/google-wallet-google-search-with-personal-intelligence-in-ai-mode/"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "Audi、車内でTeams・OutlookをAI音声操作",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "AudiがCerence AIの「Mobile Work Agent」を、車載アプリ「connected work」として欧州28カ国で提供します。運転中にMicrosoft 365のメール、予定、会議を音声で扱えます。",
+          "detail": "**背景**\nCerence AIは、2025年9月のIAA MobilityでMicrosoft 365 Copilotと連携する車載エージェントを公開していました。今回、Audiが量産車への搭載を発表しました。LLMを使うこのエージェントをCerenceと共同開発した自動車メーカーは、Audiが初めてです。\n\n**何が起きたか**\n- Audi Application Storeで「connected work」アプリとして提供します。Audiは11月下旬の提供開始としています。\n- 対象は欧州28カ国で、言語はドイツ語と英語です。\n- 対象車種は2026年モデル以降のA5、Q5、A6、A6 e-tron、Q7、Q9です。Audiのリリースでは、これにQ6 e-tronも加わっています。\n- TeamsとOutlookを音声で操作し、メールの確認、予定の確認、会議への参加ができます。運転の状況に合わせて、必要な情報を先回りして用意するとしています。\n\n**セキュリティ**\n- Microsoft Intune、Entra、Purviewで業務データを保護します。Cerenceは、GDPRとEU AI Actに準拠しているとしています。\n- 米国での提供は発表されていません。料金は未確認です。\n\n**今後の見通し**\n社用車や営業車が、企業のIT部門が管理する「業務端末」として扱われ始めています。",
+          "why_it_matters": "企業向けAIを、画面の外（車内、現場、移動中）の音声で使う具体例です。外回りの多い営業や保守の業務で、移動時間をどう活かすか考える材料になります。社内IT管理（Intune／Entra）にどう組み込むかが、導入の鍵になります。",
+          "importance": 3,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "GlobeNewswire: Audi Debuts Cerence AI's Mobile Work Agent, Bringing Enterprise-Trusted Access to Microsoft 365 to the Car",
+              "url": "https://globenewswire.com/news-release/2026/11/23/3408055/0/en/audi-debuts-cerence-ai-s-mobile-work-agent-bringing-enterprise-trusted-access-to-microsoft-365-to-the-car.html"
+            },
+            {
+              "title": "Audi MediaCenter: Audi integrates new app with AI assistant for mobile work in the car with Cerence AI and Microsoft",
+              "url": "https://www.audi.com/en/media-releases/audi-integrates-new-app-with-ai-assistant-for-mobile-work-in-the-car-with-cerence-ai-and-microsoft-18450"
+            },
+            {
+              "title": "Cerence Investor Relations: Audi Debuts Cerence AI's Mobile Work Agent",
+              "url": "https://investors.cerence.com/news-events/press-releases/detail/387/audi-debuts-cerence-ais-mobile-work-agent-bringing-enterprise-trusted-access-to-microsoft-365-to-the-car"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "Innovaccer、医療音声AIにGrok Voiceを採用",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "医療AI企業のInnovaccerが、患者対応の音声エージェント「Gravity Voice」に、SpaceXSI（旧xAI）の音声対話モデル「Grok Voice」を組み込みました。予約や処方の再発行といった定型の電話を自動で処理します。",
+          "detail": "**背景**\nInnovaccerのGravity Voice Agentsは、電子カルテ、予約、電話の各システムと連携する医療向けの音声エージェントです。同社は、導入した顧客全体で平均通話時間が16.7%短くなったと公表しています（同社発表の数字）。\n\n**何が起きたか**\n- Gravity Voiceに、音声を入力として音声で返す（speech-to-speech）SpaceXSIのGrok Voiceを組み込みました。\n- 予約や処方の再発行（リフィル）など、定型的な電話を処理します。Grok Voice搭載版はすでに提供中と報じられています。\n\n**参考: Grok Voiceについて**\n- SpaceXSIは10月にGrok Voice 3.0を公開しました。Artificial Analysisの音声対話モデル指標で1位（86.9）とされ、Voice Agent APIの料金は1分0.08ドルです。\n- 今回の組み込みが3.0なのかどうか、導入している病院の名前や数は未確認です。\n\n**今後の見通し**\n汎用AIラボの音声モデルを業界特化SaaSが組み込む動きが広がっています。医療のように規制の厳しい分野でも、電話窓口の自動化が実際に導入され始めています。",
+          "why_it_matters": "コールセンターや予約窓口のある事業なら、業界特化SaaSと汎用の音声モデルを組み合わせる形がそのまま参考になります。分単位の料金がわかるので、人件費と並べて費用対効果を試算しやすい点も実務向きです。",
+          "importance": 2,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "SiliconANGLE: Innovaccer expands Gravity Voice AI agents with SpaceXSI's Grok Voice model",
+              "url": "https://siliconangle.com/2026/11/23/innovaccer-expands-gravity-voice-ai-agents-with-spacexsis-grok-voice-model/"
+            },
+            {
+              "title": "TechRepublic: SpaceXSI Launches Grok Voice 3.0 for AI Customer Support",
+              "url": "https://www.techrepublic.com/article/news-spacexsi-grok-voice-3-ai-customer-support/"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "Levenza、業務向けパーソナルAIエージェントを一般提供",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "外部資金を入れずに成長してきたスタートアップLevenzaが、会社員向けのパーソナルAIエージェントを世界で一般提供しました。日程調整、メール、会議室や会場の予約を代行し、音声AI研究所のFluid Inferenceも買収しました。",
+          "detail": "**背景**\n個人向けではMetaのMuse、OpenAIのDots、AnthropicのDuetといった「先回りして動くエージェント」が相次いで出ています。Levenzaは、この消費者向けの体験を企業の事務作業に持ち込む位置づけです。\n\n**何が起きたか**\n- 企業向けのパーソナルAIエージェントを世界で一般提供しました。\n- 対応する業務は、日程調整、メール、会議室や会場の予約です。経費精算と出張手配は2027年に追加する予定です。\n- 初の買収として、音声AI研究所のFluid Inferenceを取得しました。買収額は未確認です。\n- 外部資金を入れずに利益を出しながら成長してきたと説明しています。\n\n**今後の見通し**\n- 音声AIの技術を取り込んだことで、電話や音声の窓口への展開が考えられますが、具体的な計画は未確認です。\n- Microsoft 365やGoogle Workspaceといった大手が組み込むエージェントと、どう差をつけるかが課題になります。",
+          "why_it_matters": "日程調整や施設予約のような「調整業務」は、エージェントで最も自動化しやすい領域の一つです。総務・秘書業務のどこをAIに任せられるかを洗い出すときの、具体的な比較対象になります。",
+          "importance": 2,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "SiliconANGLE: Bootstrapped startup Levenza brings consumer-style personal agents to business workers",
+              "url": "https://siliconangle.com/2026/11/23/bootstrapped-startup-levenza-brings-consumer-style-personal-agents-to-business-workers/"
+            },
+            {
+              "title": "GlobeNewswire: Levenza launches personal AI agents globally for the enterprise",
+              "url": "https://www.globenewswire.com/news-release/2026/11/23/3408386/0/en/levenza-launches-personal-ai-agents-globally-for-the-enterprise.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": [
+        {
+          "id": "poker-1",
+          "title": "判断を採点する練習アプリ「Casino Edge」公開",
+          "subcategory": "業界・店舗・アプリ",
+          "summary": "Gorgom合同会社が、テキサスホールデムなど30以上のゲームで1手ごとの判断を採点する練習アプリ「Casino Edge」を、11月11日に47の国と地域・6言語で同時に公開しました。実際のお金を賭ける機能はなく、オンラインカジノではないと説明しています。",
+          "detail": "**背景**\nポーカー人気の高まりとともに、GTOトレーナーやクイズ型の学習アプリが増えており、「判断を練習する」ツールの競争が激しくなっています。\n\n**何が起きたか**\n- Gorgom合同会社が、11月11日にApp StoreとGoogle Playで「Casino Edge」を公開しました。\n- 世界47の国と地域で、6言語に同時対応しています。\n\n**仕組み**\n- テキサスホールデムやブラックジャックなど、30以上のゲームを収録しています。\n- 勝ち負けではなく、1手ごとの判断そのものを採点します。正解とその理由に加え、ルールごとの確率とハウスエッジを確認できます。\n- 実際のお金や賞品、換金できるチップは使わない、練習専用のアプリです。対象は18歳以上です。\n- 基本無料で、プレミアムは月額・年額の課金制です。\n\n**注意点**\nポーカー専用ではなく、カジノゲーム全般を扱うアプリです。ポーカー部分がどこまで深く作り込まれているかは未確認です。",
+          "why_it_matters": "「お金を賭けずに判断を鍛える」という打ち出し方は、アカデミーの学習価値と重なります。無料アプリとの違い（体系的なカリキュラム、講師によるレビュー、コミュニティ）を、改めてはっきり伝えておくとよいでしょう。",
+          "importance": 1,
+          "published": "2026-11-11",
+          "sources": [
+            {
+              "title": "PR TIMES: カジノゲームの判断を、お金を賭けずに練習。「Casino Edge」が世界 47 の国と地域・6 言語で同時公開、テキサスホールデム・ブラックジャックなど 30 ゲーム以上を収録",
+              "url": "https://prtimes.jp/main/html/rd/p/000000004.000160749.html"
+            },
+            {
+              "title": "Game*Spark: Casino Edge 公開リリース（PR TIMES転載）",
+              "url": "https://www.gamespark.jp/release/prtimes/20261111/327437.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】エヌビディア、フアン氏がCEOに復帰",
+          "subcategory": "経済・マーケット",
+          "summary": "米エヌビディアは11月23日、辞任していたジェンスン・フアン氏を即日付でCEOと取締役に戻すと発表した。株価は一時30%超上がり、NYダウも一時1300ドル超値上がりした。",
+          "detail": "**背景**\n- フアン氏は11月12日に社長兼CEOと取締役を辞任した（報道によっては「11日付」）。複数の婚外関係をめぐる報道や、中国のスパイとされる人物との関係が問題になっていた。\n- その後はコレット・クレスCFOが暫定CEOを兼ねていた。取締役会は当初、フアン氏を復帰させる考えはないとしていた。\n\n**何が起きたか**\n- 取締役会は全会一致で、フアン氏を社長兼CEOと取締役に即日付で戻すと決めた（SECへの8-K提出で確認）。\n- 会社は「米政府高官の意見」を聞いたうえで、国家安全保障上のリスクはないと判断したと説明している。トランプ大統領は、自分が取締役会を「説得した」と述べた。\n- 独立取締役でつくる委員会の調査はこの先も続ける。クレス氏はCFOに戻る。\n\n**市場の反応**\n- エヌビディア株は一時33〜37%上がった（報道によって数字が違う）。\n- NYダウは寄り付きから一時1300ドル超、ナスダック総合指数は一時1600ポイント超上がった。インテルも一時16%高。終値は**未確認**。\n\n**今後の見通し**\n- 民主党のシューマー、ウォーレン両上院議員は調査に乗り出す考えを示しており、政治問題になる可能性がある。",
+          "why_it_matters": "AI相場が大きく崩れる中で中心銘柄のトップが戻り、24日の東京市場では半導体株の反発材料になる見込みです。政権が民間企業の経営判断に関わったことにも注意が必要です。",
+          "importance": 3,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "時事ドットコム: フアン氏、ＣＥＯに復帰 安保リスクなしと判断―米エヌビディア",
+              "url": "https://www.jiji.com/jc/article?k=2026112300537&g=int&m=rss"
+            },
+            {
+              "title": "CBS News: Nvidia reinstates Jensen Huang as CEO",
+              "url": "https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/"
+            },
+            {
+              "title": "NVIDIA CORP - Form 8-K (SEC)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+            },
+            {
+              "title": "時事ドットコム: ＮＹ株、一時１３００ドル超高 ハイテク買い戻し、エヌビディア急騰",
+              "url": "https://www.jiji.com/jc/article?k=2026112300565&g=int&m=rss"
+            },
+            {
+              "title": "日本経済新聞: NYダウ一時1300ドル高 テック関連が大幅高、インテル2割上昇",
+              "url": "https://www.nikkei.com/article/DGXZQOFL232S30T21C26A1000000/"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "【続報】関文科相の問責決議案、野党が提出を協議",
+          "subcategory": "国内",
+          "summary": "議員会館で政治資金パーティーを開いていた問題で、野党は関芳弘文部科学相への問責決議案の提出を協議している。消費税減税関連法案の参院審議に響く可能性がある。",
+          "detail": "**背景**\n- 関文科相は衆院の内規に反して議員会館で政治資金パーティーを開き、官僚を講師役にして1人9万円の会費を受け取っていた。\n- 政府職員が出たパーティーが2024年に3回あったことも本人が認め、野党は態度を硬くしている。\n\n**何が起きたか**\n- 野党6党の参院国対委員長は18日、説明が不十分なら問責決議案の提出も視野に入れることで一致した。\n- 立憲民主党の斎藤嘉隆国対委員長は21日、提出は「やむを得ない」と述べ、24日にも野党各会派と協議して決める考えを示した。\n- 自民党内では辞任論も出ている。鈴木俊一幹事長は、消費税減税関連法案などを成立させることを優先する姿勢を示した。\n\n**今後の見通し**\n- 与党は参院で過半数を持っていないため、問責決議案は可決される可能性がある。法的拘束力はないが、野党が審議に応じなくなれば、与党が目指す12月上旬の減税法案成立に影響する。",
+          "why_it_matters": "食料品消費税減税がいつ始まるかは、家計や小売・外食の実務準備に直接関わります。国会日程が遅れるかどうかを見ておく必要があります。",
+          "importance": 2,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "NHK: 野党 関大臣の問責決議案協議 政府・与党 情勢見極め対応検討",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261123de80283"
+            },
+            {
+              "title": "時事ドットコム: 関文科相の進退焦点に 与党に辞任論、野党問責判断へ",
+              "url": "https://www.jiji.com/jc/article?k=2026112100387&g=pol"
+            },
+            {
+              "title": "東京新聞: 自民に関文科相辞任論が浮上 減税法案、参院審議への影響懸念",
+              "url": "https://www.tokyo-np.co.jp/article/529716"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "ウクライナ、リビア停泊中のロシア艦を水上ドローンで撃沈",
+          "subcategory": "国際",
+          "summary": "ゼレンスキー大統領は、リビア東部ベンガジの港に停泊していたロシア海軍のコルベット艦を水上ドローンで撃沈したと発表した。ウクライナがリビア沖でのロシア艦攻撃を主張したのは初めて。",
+          "detail": "**何が起きたか**\n- ゼレンスキー氏によると、22日（日）の未明、水上ドローン7機でコルベット艦「メルクーリー」を攻撃した。\n- 貨物船「アンガラ」も損傷し、艦に載っていたKa-27ヘリコプターも破壊したという。\n- 衛星画像では艦が転覆している。リビア東部の勢力も海軍基地での爆発を発表し、ロシア人とリビア人の計10人がけがをした。\n\n**背景**\n- ベンガジ周辺は、ロシアと関係の深いハフタル司令官の「リビア国民軍」が支配している。\n- ウクライナは、これまで空中ドローン中心だったロシア船への攻撃を強め、長距離攻撃も増やしている。\n\n**今後の見通し**\n- 国連リビア支援団は独立した調査を求め、リビアを外国の紛争に巻き込まないよう警告した。戦闘が地中海に広がり、海運の安全に影響する恐れがある。\n- 艦の損害の程度はウクライナ側の主張に基づいており、独立した検証は**未確認**。",
+          "why_it_matters": "ウクライナ戦争が黒海の外、地中海や北アフリカまで広がりつつあり、欧州周辺の海上輸送リスクと停戦交渉の行方に関わります。",
+          "importance": 2,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "時事ドットコム: ウクライナ、ロシア新型艦撃沈と発表 リビア東部の基地停泊中",
+              "url": "https://www.jiji.com/jc/article?k=2026112300125&g=int"
+            },
+            {
+              "title": "CNBC: Russian warship sinks at Libya port, as Zelenskyy hails operation",
+              "url": "https://www.cnbc.com/2026/11/23/ukraine-russia-warship-libya.html"
+            },
+            {
+              "title": "RFE/RL: Zelenskyy Confirms Ukraine Struck Russian Warship, Cargo Vessel Near Benghazi",
+              "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "韓国・李政権が外相ら交代、国情院長に初の女性",
+          "subcategory": "国際",
+          "summary": "李在明大統領は23日、外相と統一相を含む閣僚4人と国家情報院長の計5人を交代させると発表した。ぎくしゃくする米国との関係を立て直す狙いとの見方がある。",
+          "detail": "**何が起きたか**\n- 外相：趙顕氏に代えて、任雄淳・国家安保室第2次長を指名。\n- 統一相：鄭東泳氏の後任に、洪翼杓・前政務首席秘書官を起用。\n- 国家情報院長：元法相の康錦実氏を指名。女性の国情院長は初めて。\n- 大統領府は「急変する国際情勢の変化に新たなリーダーシップで対応することにより国益を最大化する」と説明した。\n\n**背景**\n- NHKは、情報共有などで関係がぎくしゃくしている米国との立て直しが狙いとの見方を伝えた。\n- 時事通信は、APEC首脳会議などの重要な外交日程を終えた後の交代とみている。\n\n**今後の見通し**\n- 指名された人は国会の人事聴聞会を受けるが、国会の表決なしで任命できる。\n- 新しい外交チームの対日・対北朝鮮の方針が今後の注目点。",
+          "why_it_matters": "日韓関係や北朝鮮政策の窓口が変わるため、外交・安全保障の環境や日韓ビジネスの先行きに影響しうる人事です。",
+          "importance": 2,
+          "published": "2026-11-23",
+          "sources": [
+            {
+              "title": "時事ドットコム: 外相、統一相が交代へ 韓国、情報機関トップに初の女性",
+              "url": "https://www.jiji.com/jc/article?k=2026112300249&g=int&m=rss"
+            },
+            {
+              "title": "日本経済新聞: 韓国大統領、外相に任雄淳氏指名 情報機関トップは初の女性起用へ",
+              "url": "https://www.nikkei.com/article/DGXZQOGM231AW0T21C26A1000000/"
+            },
+            {
+              "title": "NHK: 韓国イ政権 重要閣僚交代へ 対米関係立て直しねらいか",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261123de80277"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月24日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月24日、火曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。3連休明けですね。今日はどんな内容ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、エヌビディアのトップ復帰と連休明けの東京市場、AIが仕事の現場に入り込む新しい事例、そして国内外の政治の動きを取り上げます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずはエヌビディアからお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカの半導体大手エヌビディアが23日、今月辞任していたジェンスン・フアン氏を、CEOに即日で戻すと発表しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "えっ、辞めたばかりでしたよね？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうなんです。会社は、アメリカ政府高官の意見も聞いたうえで、安全保障上のリスクはないと判断したと説明しています。トランプ大統領は、自分が取締役会を説得したと話しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "市場の反応はどうでしたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "エヌビディア株は一時3割以上も上がり、ニューヨークのダウ平均も一時1300ドルを超える値上がりになりました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、今日の東京市場にも追い風ということですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その可能性があります。日経平均は先週金曜に3000円を超える大幅安でした。今日は連休明けで、半導体株を中心にどこまで戻すかが焦点です。円相場は1ドル159円台と、円安も続いています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "政府が民間企業の人事に口を出した、という点も気になりますね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。アメリカの野党、民主党の議員は調査に乗り出す構えで、政治問題になる可能性もあります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、AIのニュースに行きましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アンソロピックが、ソフトウェア開発の最後の工程を任せられる新機能、クロード シップを公開しました。コードのレビューや、テストが失敗したときの修正、さらにチームが決めたルールに沿った承認まで、AIが進めます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "承認までAIがやるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "承認のルールを文書にしたリポジトリでだけ動く仕組みです。会社も、まずは観察だけのモードで、人の判断とどれだけ一致するかを確かめるよう勧めています。開発チームがあるなら、定型的な修正から試す価値があります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "グーグルは、検索のAIモードを、グーグルウォレットやドライブと連携させると発表しました。自分の支出や文書の情報を踏まえて、検索の答えが一人ひとりに合わせて変わります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "便利そうですが、プライバシーは大丈夫なんでしょうか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "連携は任意で、ウォレットは読み取り専用です。どの情報を使ったかを示す表示も加わる予定です。個人データをAIに使わせるときの、信頼の作り方の手本になります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アウディは、車の中でマイクロソフトのチームズやアウトルックを、AIを通じて声で操作できるアプリを欧州で提供します。移動時間を仕事に使う、という流れの具体例です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "車の中で会議に出られるわけですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ほかに、医療AIのイノバッカーが、病院の予約や処方の電話を受ける音声AIに、グロックの音声モデルを組み込みました。料金は1分あたり約8セントで、人件費と比べやすいのも特徴です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "また、レベンザというスタートアップが、日程調整やメール、会議室の予約を代わりにこなす、会社員向けのAIエージェントを世界で提供し始めました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "調整の仕事は、AIに任せやすそうですね。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "続いて国際ニュースは？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ウクライナが、北アフリカのリビアの港に停泊していたロシアの軍艦を、水上ドローンで撃沈したと発表しました。ウクライナがリビア沖での攻撃を主張したのは初めてです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "戦場が黒海の外に広がっている、ということですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。地中海の海運の安全にも関わります。ただ、被害の程度はウクライナ側の主張で、独立した確認はまだです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "韓国では、李在明（イ・ジェミョン）大統領が、外務大臣など閣僚4人と、情報機関の国家情報院のトップを交代させると発表しました。国家情報院長に女性が就くのは初めてです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本との関係にも影響しそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。新しい外交チームが日本や北朝鮮にどう向き合うかが、今後の注目点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "議員会館で政治資金パーティーを開いていた問題で、野党が関文部科学大臣への問責決議案を出すかどうか、今日にも協議します。与党は参議院で過半数がないので、出されれば可決される可能性があります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "食料品の消費税の減税にも響くんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "野党が審議に応じなくなると、与党が目指す12月上旬の成立に影響が出ます。減税がいつ始まるかに関わるので、注目です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカーの話題はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "大きなニュースはありませんでしたが、お金を賭けずに、1手ごとの判断を採点する練習アプリ、カジノエッジが公開されています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "グローリーアカデミーとしては、こうした無料アプリと比べて、体系的なカリキュラムや講師のレビュー、仲間と学べるコミュニティといった違いを、改めて言葉にしておく良い機会です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、今日のまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。1つ目、エヌビディアのフアン氏がCEOに復帰し、連休明けの東京市場は反発できるかが焦点。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、AIは開発の承認、車の中、電話窓口まで、仕事の現場に入り込んでいる。3つ目、関大臣の問責決議案の行方が、消費税減税のスケジュールを左右します。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ありがとうございました。今日も一日がんばりましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "以上、デイリーブリーフィングでした。また明日。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:48:44+09:00",
+  "headline": "植田日銀総裁が12月利上げに含みを持たせ、日経平均は終値で6万円台を回復。今日からiDeCoの拡充が始まり、スペインでは右派が過半数を得て政権交代へ。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "AWS、AIネイティブなDocs・Sheets・Slidesを発表",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "AWSはre:Invent初日の11月30日、業務AI「AWS Quick」にAIエージェントが人と同じファイルを共同編集できるQuick Docs/Sheets/Slidesを追加すると発表した。Docsは12月、SheetsとSlidesは2027年1月にプレビュー開始予定。",
+          "detail": "**背景**\n- AWS Quickは2025年10月に「Amazon Quick Suite」として始まった業務向けAIワークスペース。今回、Microsoft 365やGoogle Workspaceに対抗するオフィスアプリ群を加えた。\n\n**発表内容**\n- AIエージェントが人と同じ文書を扱い、変更履歴付きで編集し、コメントに返信し、自分のカーソルも表示する設計。\n- Quick Sheetsはインメモリの列指向エンジンで動き、ピボットテーブルを含む500以上の一般的な関数に対応する。\n- Amazon S3やAuroraなどのデータソースと接続でき、元データが変わると文書側の情報も更新される。\n- Docsの基盤技術は、すでにAmazon社内で月15万人以上が使っているという。\n- コーディングエージェント「Kiro」にタスクを渡す連携もある（プレビュー）。\n\n**スケジュール・価格**\n- Docsは2026年12月、Sheets/Slidesは2027年1月にプレビュー開始予定。\n- 料金は報道により記述が異なる（AWS Quickは1ユーザー月20ドルからとする報道や、既存の有料契約に追加料金なしとする報道がある）。正式な料金は**未確認**。\n\n**見通し**\n- 「AIがツールを操作する」段階から「AIと人が同じ成果物を共同編集する」段階に進んでいる。オフィススイート市場の競争が激しくなりそうだ。",
+          "why_it_matters": "教材・レンジ表・受講生管理をスプレッドシートや文書で回している場合、AIエージェントがコメントに答えて資料を直接更新する運用がすぐ現実になる。社内データ（受講履歴など）と文書を直結させる設計を今のうちに考えておく価値がある。",
+          "importance": 3,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "TechCrunch: Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+              "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google"
+            },
+            {
+              "title": "Dataconomy: AWS Launches AI-native Quick Docs, Sheets And Slides",
+              "url": "https://dataconomy.com/2026/11/30/aws-launches-ai-native-quick-docs-sheets-and-slides/"
+            },
+            {
+              "title": "AI Magazine: AWS Quick Brings AI Agents Into Docs, Sheets and Slides",
+              "url": "https://aimagazine.com/news/aws-quick-brings-ai-agents-into-docs-sheets-slides"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Mistral、画像・動画・文章を横断検索できるオープンモデル公開",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Mistral AIは11月30日、画像・動画・多言語テキストを一つのベクトル空間に埋め込むオープンウェイトモデル「Clipstral（Mistral Multimodal Embed）」を公開した。Apache 2.0ライセンスで商用利用でき、約12.4億パラメータと小型。",
+          "detail": "**何が起きたか**\n- Mistralが、マルチモーダルの埋め込みモデル「Clipstral」（別名Mistral Multimodal Embed）をHugging Faceで公開した。技術レポートも出している。\n- 画像・動画・テキストを同じ1024次元の空間に写すため、テキストで動画を探す、写真から似た画像を探す、といった検索を一つのインデックスで行える。\n\n**仕様**\n- 約1.24Bパラメータ（視覚409M、動画50M、テキスト783M）。H100/H200のGPU 1枚で動くと報じられている。\n- 画像はネイティブ解像度で読み込み、動画は1クリップ16フレームで処理する。\n- ライセンスはApache 2.0で、商用利用できる。\n\n**性能（Mistral自身の主張）**\n- 画像検索のRecall@1は80.2%（Qwen3-VL-Embedding-2Bは77.5%）、動画検索は64.0%（同61.9%）。\n- 14のオープンウェイトモデルを37のベンチマークで比較したとしている。第三者による検証は**未確認**。\n\n**想定用途**\n- テキストから画像・動画を探す検索、ゼロショット分類、データセットの重複検出など。",
+          "why_it_matters": "解説動画やハンド画像が増えてきたら、「3betポットのリバーでブラフ」のような文章で該当シーンを探せる社内検索を自前で安く作れる。オープンウェイトなので、受講生向けの動画検索機能にも使いやすい。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "The Next Web: Mistral releases open-weight model for image and video search",
+              "url": "https://thenextweb.com/news/mistral-clipstral-multimodal-embedding"
+            },
+            {
+              "title": "TestingCatalog: Mistral releases Clipstral open multimodal embedding model",
+              "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/"
+            },
+            {
+              "title": "MLQ.ai: Mistral releases Clipstral, a 1.2B open model for image, video and text search",
+              "url": "https://mlq.ai/news/mistral-releases-clipstral-a-12b-open-model-for-image-video-and-text-search/"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "Apple、AP・BBCなど報道機関と提携しSiri AIの回答を強化",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Appleは11月30日、AP、BBC、CNNなど20を超える報道機関と提携し、記事をSiri AIの回答に使うと発表した。回答には出典記事へのリンクが付く。",
+          "detail": "**何が起きたか**\n- AppleはSiri AIの回答を最新で正確なものにするため、報道機関と商用契約を結んだ。\n- 提携先はAP、BBC、CNN、The Atlantic、Axios、The Washington Post、The Guardian、ABC（豪州）、朝鮮日報など。数は21社とする報道と「20社超」とする報道がある。\n\n**仕組み**\n- Siri AIが各社の最新記事と過去記事を使って回答し、使った記事へのリンクを表示する。\n- 契約金額は非公表。8月にWSJが「Appleは利用量に応じた支払いを望んでいる」と報じたが、最終契約の条件は**未確認**。\n- ドイツなどEUでの展開予定は現時点で示されていないとの報道もある。\n\n**見通し**\n- Appleは今後、世界や地域のメディアを追加するとしているが、時期は示していない。\n- AIアシスタントの競争の焦点が「モデルの性能」から「信頼できる一次情報をライセンスで確保できるか」に移りつつあることを示す事例。",
+          "why_it_matters": "AIアシスタントでは「信頼できる独自データと出典の表示」が差別化の要になる。GLORYが持つ独自のレンジデータや解説を出典付きで答えるAIコーチは、汎用AIとの差をはっきり示せる。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "TechCrunch: Apple strikes deals with news publishers to make Siri AI more useful",
+              "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+            },
+            {
+              "title": "The Next Web: Apple signs news deals with the BBC, CNN and others to improve Siri AI",
+              "url": "https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships"
+            },
+            {
+              "title": "iClarified: Apple Signs Deals With AP, BBC, and Other Publishers to Bring News to Siri AI",
+              "url": "https://iclarified.com/103920/apple-signs-deals-with-ap-bbc-and-other-publishers-to-bring-news-to-siri-ai"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "Anthropic、次期モデルの事前学習を6週間以上延期",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "AnthropicのDario Amodei CEOは11月30日のエッセイで、次期モデルの事前学習開始を11月から1月へ少なくとも6週間遅らせたと明らかにした。モデル重みのセキュリティとアラインメントを強化するためで、フロンティアAIの開発ペースを抑える法整備も呼びかけた。",
+          "detail": "**何が起きたか**\n- Amodei氏はエッセイ「We Must Pace the Frontier, Part 2」で、次期モデルの事前学習を**少なくとも6週間**（11月→1月）延期したと書いた。\n- 目的はモデル重みを守るセキュリティの強化とアラインメントの質の向上。安全上の事故や、その具体的な懸念が理由ではないと明言している。\n\n**関連する措置**\n- 1月の時点で安全・セキュリティの進み具合に満足できなければ、さらに延期するとBusiness Standardが報じている。\n- 新しいフロンティアモデルは、学習後2週間は次のモデルの研究開発に使わない、という「実験」も行う。\n- 政府や第三者による試験・リスク評価の義務化など、開発ペースを抑えるための法律も提案した。\n\n**見通し**\n- 延期されたのは「学習の開始」で、リリース時期は示されていない。\n- 各ラボの差が数カ月しかない競争の中で、自ら遅れを受け入れる判断は異例。他社が追随するかどうかが注目される。",
+          "why_it_matters": "Claudeの次の世代は当面出てこない見込みなので、現行モデルを前提にAI活用を設計すればよい。特定のベンダーに依存しすぎず、モデルを差し替えられる作りにしておくのが安全だ。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "TechCrunch: Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+            },
+            {
+              "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "title": "Business Standard: Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving",
+              "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-126113001523_1.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "さくらインターネット、月額固定で使える「シンプルAI」発表",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "さくらインターネットは、システムやサービスへのAI組み込みを想定し、月額固定料金でAIを提供する「シンプルAI」を発表した。従量課金の「さくらのAI Engine」とは別サービスで、モデルを長期間安定して提供する方針も打ち出している。",
+          "detail": "**背景**\n- 生成AIのAPIは従量課金が一般的で、利用が増えるとコストが読みにくいことが、サービスへの組み込みの壁になっていた。\n\n**発表内容**\n- 自社イベント「SAKURA DEKIRU Conference 2026」の基調講演で発表された（ITmedia NEWSは11月30日付で報道）。\n- 既存の「さくらのAI Engine」は従量課金だが、「シンプルAI」は**月額固定**。\n- 主な用途は、システムやサービスへのAI組み込み。\n- モデルの変更で応答が変わることを抑えるため、モデルを長期間安定して提供する方針も検討している。\n\n**未確定の点**\n- 月額の金額は提供開始時に公表される予定で、現時点では**未確認**。\n- 利用量の上限も**未確認**。\n- 提供開始日を2026年12月10日とする解説記事があるが、公式発表との照合は**未確認**。\n\n**見通し**\n- 国内のクラウド上で、費用が予測しやすいAIを使えることは、データを国内に置きたい企業や中小事業者にとって選択肢になる。",
+          "why_it_matters": "受講生向けのAI添削やQ&Aボットを組み込むとき、従量課金でコストが急に膨らむ心配が減る。料金が公表されたら、受講者数に対する原価を試算する候補になる。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "ITmedia NEWS: さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+              "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/"
+            },
+            {
+              "title": "Publickey: さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
+              "url": "https://www.publickey1.jp/blog/26/aiai_1.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-6",
+          "title": "AI顧客の感情が変化する接客トレーニング「スマトレAI」",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "HGソリューションズは、接客・サービス業向けのAI対話型セルフトレーニングサービス「スマトレAI」を展開すると発表した。AIが演じる顧客の感情が応対に応じてリアルタイムに変わる仕組みとされる。",
+          "detail": "**何が起きたか**\n- AI Watchによると、HGソリューションズが接客・サービス業向けのAI対話型セルフトレーニング「スマトレAI（Smart Training AI）」を展開すると発表した。\n- 見出しによれば、AIが演じる顧客の感情が、トレーニーの応対に応じてリアルタイムに変わる。\n\n**背景**\n- AIアバターを相手にするロールプレイ研修（AIロープレ）は国内で増えている。ハイパフォーマーの接客を分析して教材にする事例や、ペルソナや評価指標を自由に設定できるサービスが出ている。\n- 生成AIの登場で、決まったシナリオの分岐だけでなく、文脈に応じて相手が反応する練習ができるようになった。\n\n**未確認の点**\n- 料金、提供開始日、評価方法の詳細、導入企業は今回の調査では**未確認**。\n- 発表日はAI Watchの11月30日前後の記事群で確認したが、正確な日付は**未確認**。\n\n**示唆**\n- 「相手の状態がリアルタイムに変わるAIとの対戦・対話」を何度も練習できる形式は、接客以外のスキル教育にも応用できる。",
+          "why_it_matters": "相手のタイプや心理（タイト/ルース、ティルト）が変わるAI相手にプレイ判断や読みを練習する機能は、GLORY ACADEMYでもそのまま応用できる。練習後のフィードバックの設計を参考にしたい。",
+          "importance": 1,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "AI Watch: AI顧客の感情がリアルタイム変化、接客トレ「スマトレAI」",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2160314.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "日銀総裁、12月利上げに含み「次回会合含め判断」",
+          "subcategory": "経済・マーケット",
+          "summary": "植田日銀総裁は30日の名古屋での講演で、追加利上げを12月17〜18日の次回会合を含めて適切に判断すると述べた。市場が織り込む12月利上げ確率は約86%に上昇したと報じられている。",
+          "detail": "**何が起きたか**\n\n- 植田和男総裁は11月30日、名古屋市での金融経済懇談会で講演し、追加利上げについて**「次回会合を含め適切に判断」**と表明。\n- 現在の金融環境は緩和的だとして、引き続き政策金利を引き上げ緩和度合いを調整していく姿勢を示した。\n- 株価急落時の対応を問われ、2026年は株価が急落した場面でも利上げを実施したと説明した。\n\n**数字**\n\n- 政策金利は現在**1.25%**。次の利上げで**1.5%**になる見通しと報じられている。\n- スワップ市場が織り込む12月利上げ確率は、前週の80%未満から**約86%**に上昇（報道ベース）。\n- 物価面では、11月の東京都区部コアCPIが前年比2.9%上昇（10月2.6%）。電気・ガス代補助の終了でエネルギーが押し上げた。\n\n**今後の見通し**\n\n- 次回金融政策決定会合は**12月17〜18日**。講演は12月利上げへの「地ならし」との受け止めが多い。\n- 円相場は30日午後に1ドル=159円台後半で推移しており、円安と物価の動向も判断材料になる。",
+          "why_it_matters": "利上げが実施されれば住宅ローン変動金利や預金金利、企業の借入コストに波及する。年末の金利・為替見通しを語る上での基本情報。",
+          "importance": 3,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "日本経済新聞: 日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」",
+              "url": "https://www.nikkei.com/article/DGXZQOUB292JP0Z21C26A1000000/"
+            },
+            {
+              "title": "東京新聞: 日銀利上げ、12月にも判断 植田総裁、物価上昇を警戒",
+              "url": "https://www.tokyo-np.co.jp/article/531631"
+            },
+            {
+              "title": "nippon.com（時事）: 追加利上げ、12月含め判断＝株安でも「金融は緩和状態」―日銀総裁",
+              "url": "https://www.nippon.com/ja/articles/-/58177"
+            },
+            {
+              "title": "日本経済新聞: 都区部物価2.9%上昇、加速はエネルギー主導 11月コアコアは伸び鈍化",
+              "url": "https://www.nikkei.com/article/DGXZQOFL2718HTX21C26A1000000/"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "【続報】スペイン総選挙で右派が過半数、政権交代へ",
+          "subcategory": "国際",
+          "summary": "11月29日のスペイン総選挙で中道右派の国民党が第1党となり、極右ボックスと合わせて下院の過半数を確保した。サンチェス首相は敗北を認め、フェイホー党首による政権交代が見込まれる。",
+          "detail": "**結果（暫定）**\n\n- 国民党（PP）が第1党。議席数は報道により**132〜134**と差がある。\n- 極右ボックス（Vox）は**52議席**前後と、2023年の33議席から大きく伸長。\n- PPとボックスの合計は過半数（176）を上回る（CNBC・時事は計184と報道）。\n- サンチェス首相の社会労働党（PSOE）は**116議席**で第2党。投票率は79.59%との報道（未確認）。\n\n**反応**\n\n- サンチェス首相は結果を受け入れるとして、フェイホー党首に電話で祝意を伝えた。\n\n**今後の流れ**\n\n- 新議会は**12月23日**に初会合とされ、首相指名投票へ。PPは単独過半数に届かず、**ボックスの協力（閣外・連立など形は未定）**が必要。\n- 時事通信は「来年1月にも政権交代」と報道。\n- 欧州で左派政権がまた一つ退く形となり、欧州政治の右傾化を示す結果と受け止められている。",
+          "why_it_matters": "EU第4の経済大国で極右が政権運営に関与する可能性があり、移民政策やEUの政治バランス、ユーロ相場にも影響しうる。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "日本経済新聞: スペイン総選挙、サンチェス首相が敗北宣言 中道右派・極右が過半数",
+              "url": "https://www.nikkei.com/article/DGXZQOGR2827V0Y6A121C2000000/"
+            },
+            {
+              "title": "時事ドットコム: スペイン総選挙、右派が過半数制す 来年１月にも政権交代へ",
+              "url": "https://www.jiji.com/jc/article?k=2026113000169&amp=&g=int&amp=&m=rss"
+            },
+            {
+              "title": "NHK: 【解説】スペイン総選挙 中道右派の国民党が第1党へ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261130de83431"
+            },
+            {
+              "title": "CNBC: Spain election: Sánchez defeat signals rightward shift",
+              "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "金正恩氏が国賓として訪中へ、習氏と今年2度目の会談か",
+          "subcategory": "国際",
+          "summary": "中国共産党中央対外連絡部と北朝鮮の朝鮮中央通信は30日、金正恩総書記が習近平国家主席の招待で中国を国賓訪問すると発表した。日程は公表されていないが、韓国情報機関は12月1日到着・3日帰国とみている。",
+          "detail": "**何が発表されたか**\n\n- 11月30日、中国共産党中央対外連絡部（新華社が報道）と朝鮮中央通信が、金正恩氏の**国賓としての訪中**を同時発表。\n- 具体的な日程・訪問先は示されていない。\n- 韓国の国家情報院は、金氏が**12月1日に中国到着、3日に帰国**との見方を示したと報じられている（公式発表ではなく未確認）。\n\n**背景**\n\n- 習氏は**2026年6月に平壌を国賓訪問**しており、実現すれば半年で相互の国賓訪問となる。\n- 金氏は10月に遼寧省丹東を訪れたが、その際は習氏ではなく王滬寧氏が対応した。\n- ロシアとの関係を深める北朝鮮に対し、中国が影響力を保とうとしているとの分析がある。\n\n**注目点**\n\n- 米国のマイアミでのG20首脳会議を前にした訪中とされ、**対米方針**や非核化を巡る発言、中朝の経済協力が焦点。\n- 中国外務省報道官は招待を確認し会談が行われるとしたが、時期は示していない。前日には共同通信などが「12月上旬にも訪中」と報じていた。",
+          "why_it_matters": "北東アジアの安全保障と日本の対北朝鮮政策に関わる動き。中朝接近が米朝対話や拉致・核ミサイル問題にどう影響するかが注目される。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "東京新聞: 金正恩氏、中国訪問へ 10月以来、対米方針注目",
+              "url": "https://www.tokyo-np.co.jp/article/531628"
+            },
+            {
+              "title": "産経新聞（Yahoo!ニュース）: 金正恩氏が中国を国賓訪問へ 北朝鮮も発表、習氏招待",
+              "url": "https://news.yahoo.co.jp/articles/22c0b41813eccfbe8e75de2dbff6207925f82f5c"
+            },
+            {
+              "title": "CNBC: North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+              "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "日経平均、終値で6万円台回復 1359円高",
+          "subcategory": "経済・マーケット",
+          "summary": "30日の東京株式市場で日経平均は前週末比1359円64銭高の6万0070円75銭と3日続伸し、約半月ぶりに終値で6万円台を回復した。米国のAI・半導体株高を受け、キオクシアが急騰した。",
+          "detail": "**30日の市場**\n\n- 日経平均終値は**6万0070円75銭（+1359円64銭、+2.32%）**で3営業日続伸。終値での6万円台は13日以来。\n- TOPIXは63.46ポイント高の3878.66。\n- 27日の米国市場でAI・半導体関連株が大幅高となった流れを引き継ぎ、**キオクシアは12%高**。\n\n**為替・米国株**\n\n- 円相場は株高に伴う円売りと米長期金利上昇で、午後に**1ドル=159円74銭**まで円安が進んだ。\n- 27日のNYダウは591.99ドル高の5万0774.94ドル。30日の米国株はハイテク中心に続伸との報道があるが、確定終値は未確認。\n\n**今後の注目点**\n\n- 日経などは「AI慎重論なお」と指摘しており、AI関連株の持続性が焦点。\n- 今週は米雇用統計が控え、12月の日銀会合（17〜18日）に向けた利上げ観測も相場材料。\n- 米S&P500は前週、2025年4月以来の大幅な週間上昇を記録したと報じられており、世界的にAI関連株の買い戻しが続いている。",
+          "why_it_matters": "6万円という節目の回復は、年金運用や個人のNISA資産にも直結する話題。円安水準（159円台）は輸入物価や日銀判断にも影響する。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "日本経済新聞: 日経平均株価が3日続伸 終値は1359円高の6万0070円",
+              "url": "https://www.nikkei.com/article/DGXZQOFL300F90Q6A131C2000000/"
+            },
+            {
+              "title": "日本経済新聞: 日経平均終値6万円回復 キオクシア連騰、AI慎重論なお",
+              "url": "https://www.nikkei.com/article/DGXZQOUB292GFTZ21C26A1000000/"
+            },
+            {
+              "title": "Yahoo!ファイナンス（フィスコ）: 東京為替：ドル・円は切り返し、上値は重い",
+              "url": "https://finance.yahoo.co.jp/news/detail/6712f6b04a71dea7c5d40bd9fc170e144d469092"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "12月1日からiDeCo上限引き上げ、所得税の控除見直しも適用",
+          "subcategory": "国内",
+          "summary": "12月1日からiDeCoの加入年齢上限が70歳未満に広がり、会社員（企業年金なし）の掛金上限は月6.2万円に引き上げられる。所得税の基礎控除引き上げ（58万→62万円）などの税制改正も施行され、12月の年末調整で反映される。",
+          "detail": "**iDeCo（個人型確定拠出年金）**\n\n- 加入できる年齢の上限を**70歳未満**に拡大。\n- 掛金上限（2026年12月分＝2027年1月引き落とし分から）\n  - 会社員（企業年金なし）：月2.3万円 → **月6.2万円**\n  - 自営業など（第1号）：月6.8万円 → **月7.5万円**\n  - 公務員：月2.0万円 → 月5.4万円（報道ベース）\n  - 専業主婦（夫）など（第3号）：月2.3万円のまま\n\n**所得税（令和8年度税制改正）**\n\n- 所得税法上の**基礎控除が58万円→62万円**。合計所得489万円以下は特例加算42万円で最大104万円（令和8・9年分）。\n- 給与所得控除の最低保障額や扶養親族の所得要件も見直し。\n- 毎月の源泉徴収には反映されず、**12月の年末調整でまとめて精算**される。\n\n**その他**\n\n- 改正公益通報者保護法の施行（通報者への報復的な解雇などに罰則）も12月とされるが、詳細は未確認。",
+          "why_it_matters": "会社員の手取り（年末調整の還付）や老後資金づくりの選択肢に直接関わる。iDeCoの掛金変更は勤務先への手続きが必要な場合がある。",
+          "importance": 2,
+          "published": "2026-12-01",
+          "sources": [
+            {
+              "title": "NHK: iDeCo 加入年齢の上限を70歳未満に拡大 掛金限度額引き上げ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261201de84007"
+            },
+            {
+              "title": "松井証券: 【iDeCo】掛金拠出限度額・加入可能年齢の引き上げについて(2026年12月施行)",
+              "url": "https://www.matsui.co.jp/news/2026/detail_0731_01.html"
+            },
+            {
+              "title": "国税庁: 令和8年分 年末調整関係資料（基礎控除等の改正）",
+              "url": "https://www.nta.go.jp/publication/pamph/gensen/nencho2026/pdf/102.pdf"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "イスラエル、ガザへの国際安定化部隊の試験派遣を承認",
+          "subcategory": "国際",
+          "summary": "イスラエルの安全保障閣議は29日、米主導の国際安定化部隊（ISF）のガザへの初期試験派遣を承認した。任務はハマスの武装解除に限定され、派遣時期や規模は示されていない。",
+          "detail": "**何が決まったか**\n\n- イスラエルの暫定政権（安全保障閣議）が11月29日、**国際安定化部隊（ISF）の初期パイロット派遣**を承認。米国の圧力を受けた判断と報じられている。\n- イスラエル外務省によると任務は**ハマスの武装解除**の一点に限定。ロイターは、国連安保理決議が認めた権限より狭いと報じた。\n- 平和評議会の特使ムラデノフ氏は、イスラエルがISFの地位協定に署名したと明らかにした。\n\n**背景**\n\n- ISFは2025年11月の**国連安保理決議2803**で承認（トランプ氏の20項目和平計画を支持）。モロッコ、コソボ、アルバニア、カザフスタン、ウガンダが部隊派遣を表明。\n- イスラエルは7月にも一度承認したが、極右閣僚の反発で数週間後に撤回していた。\n\n**未定の点**\n\n- 開始時期、規模、参加国は未発表。以前の報道では第1陣は約200人でラファ周辺が想定とされるが未確認。\n- ガザ統治委員会や新警察組織については引き続き阻止しており、停戦後の統治の行方は不透明。",
+          "why_it_matters": "ガザ停戦の「第2段階」に進めるかの試金石で、中東情勢やエネルギー価格の安定にも関わる。",
+          "importance": 2,
+          "published": "2026-11-30",
+          "sources": [
+            {
+              "title": "Al Jazeera: Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+              "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+            },
+            {
+              "title": "The Times of Israel: After US pressure, Israel approves initial deployment of international force in Gaza",
+              "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
+            },
+            {
+              "title": "UPI: Israeli Cabinet approves initial deployment of peacekeepers into Gaza",
+              "url": "https://www.upi.com/Top_News/World-News/2026/11/30/Cabinet-okays-initial-deployment-peacekeepers-into-Gaza/8431795999690"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "米軍、ホルムズ海峡で機雷敷設図ったイラン無人艇を破壊",
+          "subcategory": "国際",
+          "summary": "米中央軍は29日、ホルムズ海峡で機雷を敷設しようとしたイラン革命防衛隊の無人艇を航空機で破壊したと発表した。イラン側は米無人機が漁船を攻撃したと主張しており、説明が食い違っている。",
+          "detail": "**何が起きたか**\n\n- 米中央軍（CENTCOM）は11月29日、イラン革命防衛隊（IRGC）が発進させた**無人の水上艇**を、機雷敷設前に米軍機が精密誘導弾で破壊したと発表。\n- 使用機種や攻撃地点は明らかにしていない。主要な航路に機雷はないとしている。\n\n**食い違う主張**\n\n- イラン軍は同日、**米無人機がシリク沖で3人が乗った漁船を攻撃**したと主張。無人艇だった・IRGCの機雷敷設用だったという点はCENTCOMの説明のみで、独立した確認はない。\n\n**背景**\n\n- 米軍は8月にもララク島でイランの機雷敷設用ランチャー2基を破壊しており、海峡周辺での米イラン間の緊張が続いている。\n- 3月に機雷敷設艇16隻を破壊したとの報道もある（未確認）。\n\n**見通し**\n\n- ホルムズ海峡は日本の原油輸入の大半が通過する要衝で、緊張が高まれば原油価格や海運保険料の上昇につながりうる。",
+          "why_it_matters": "日本のエネルギー安全保障に直結する海域での軍事衝突であり、ガソリン・電気料金の動向にも影響しうる。",
+          "importance": 1,
+          "published": "2026-11-29",
+          "sources": [
+            {
+              "title": "Stars and Stripes: US aircraft destroys Iranian drone accused of attempting to lay mines in Strait of Hormuz",
+              "url": "https://www.stripes.com/theaters/middle_east/2026-11-29/us-destroys-iranian-drone-laying-mines-hormuz-23617665.html"
+            },
+            {
+              "title": "Fox News: US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
+              "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says"
+            },
+            {
+              "title": "DroneXL: CENTCOM Destroys an IRGC Sea Drone It Says Was About to Mine Hormuz",
+              "url": "https://dronexl.co/2026/11/30/centcom-destroys-irgc-sea-drone-mines-hormuz/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "12月1日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。12月1日、火曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日から12月ですね。今日はどんな内容ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、日銀の利上げ観測と日経平均の6万円回復、今日から始まるiDeCo（イデコ）の拡充、スペインの政権交代などの大きなニュースに加えて、AWS（エーダブリューエス）やアップルのAIの新しい動きをお届けします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まずは国内の経済から。日銀の植田総裁が30日、名古屋での講演で、追加の利上げを12月17日からの次の会合も含めて判断すると述べました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、12月に利上げがあるかもしれない、ということですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。市場が見込む12月の利上げの確率は、およそ86パーセントまで上がったと報じられています。実施されれば、住宅ローンの変動金利や預金の金利、会社の借入コストに影響します。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "株式市場では、日経平均が1359円高の6万70円で取引を終え、約半月ぶりに終値で6万円台を回復しました。アメリカのAIや半導体の株高を受けて、キオクシアが大きく上がりました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "円安のほうはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "1ドル159円台と、円安水準が続いています。輸入物価にも、日銀の判断にも関わるので、引き続き注目です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そして今日、12月1日から、iDeCoの加入できる年齢の上限が70歳未満に広がります。企業年金のない会社員の掛金の上限も、月6万2000円に引き上げられます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "それは大きいですね。税金のほうも変わるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。所得税の基礎控除の引き上げなども、今月の年末調整に反映されます。掛金を変えるには勤務先での手続きが必要な場合があるので、確認しておくと安心です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "続いて海外です。スペインの総選挙は、中道右派の国民党が第1党となり、極右のボックスと合わせて下院の過半数を確保しました。サンチェス首相は敗北を認め、8年ぶりの政権交代が見込まれます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "きのうの時点ではまだ開票中でしたよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。結果がはっきりしました。EUで4番目の経済大国で、極右政党が政権運営に関わる可能性があり、移民政策やヨーロッパの政治バランスにも影響しそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "北朝鮮の金正恩（キム・ジョンウン）総書記が、習近平国家主席の招待で、国賓として中国を訪問すると発表されました。韓国の情報機関は、今日到着して3日に帰国するとみています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本にとっては、北朝鮮をめぐる安全保障に関わる話ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "中東では、イスラエルの安全保障閣議が、アメリカ主導の国際安定化部隊のガザへの試験的な派遣を承認しました。任務はハマスの武装解除に限られ、時期や規模は示されていません。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ホルムズ海峡では、アメリカ軍が、機雷を敷設しようとしたイランの無人艇を破壊したと発表しました。イラン側は漁船が攻撃されたと主張していて、説明が食い違っています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "原油の通り道なので、ガソリン代にも響きそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "では、AIの話題です。アマゾンのクラウド部門AWSが、年次イベントのリインベントの初日に、AIエージェントが人と同じファイルを一緒に編集できる文書、表計算、スライドのツールを発表しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "グーグルやマイクロソフトのオフィスに対抗するわけですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。文書は12月、表計算とスライドは来年1月にプレビューが始まる予定です。教材やレンジ表、受講生の管理を表計算で回しているなら、AIが自動で更新してくれる日が近づいています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "次にアップルです。AP通信やBBC、CNNなど20を超える報道機関と提携し、記事をSiri（シリ）のAIの回答に使うと発表しました。回答には出典記事へのリンクが付きます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "AIの答えに、出どころがちゃんと付くんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。AIの差別化は、信頼できる独自のデータと出典の表示にある、という流れです。独自の解説やデータを持つGLORY ACADEMY（グローリーアカデミー）にとっては、追い風になる考え方です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "Anthropic（アンソロピック）のダリオ・アモデイCEOは、次のモデルの学習開始を少なくとも6週間遅らせたと明かしました。安全対策を強めるためで、開発のペースを抑える法整備も呼びかけています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "新しいクロードは、しばらく出てこないということですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。当面は今のモデルを前提に使い方を設計すればよさそうです。ほかにも、フランスのミストラルが、画像、動画、文章をまとめて検索できる無料公開のモデルを出しました。解説動画の中から、言葉で場面を探す仕組みを安く作れるようになります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "国内では、さくらインターネットが、月額固定料金で使えるAIサービスを発表しました。従量課金と違って、使いすぎて請求が膨らむ心配が減ります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカーの話題はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、国内のポーカー業界で新しく押さえるべきニュースはありませんでした。先にお伝えした神戸の大会主催者の逮捕を受けて、大会や練習会の参加費や賞品の扱いの点検は続けておきましょう。年末には、12月24日から高田馬場でJOPT（ジェイオプト）の東京大会が始まります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "では最後に、今日これだけ覚えておけばOKという3点です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "一つ目。日銀の12月の利上げ観測が高まり、日経平均は6万円台を回復しました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "二つ目。今日からiDeCoの拡充と、所得税の控除の見直しが始まります。自分のお給料と老後資金に関わります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "三つ目。AWSのAI文書ツールやアップルと報道機関の提携など、AIが仕事の道具になる流れが加速しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "金利と制度に注目、AIは道具として使う、ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。それでは今日も良い一日を。アオイと"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ケンでした。また明日。"
+      }
+    ]
+  }
+}

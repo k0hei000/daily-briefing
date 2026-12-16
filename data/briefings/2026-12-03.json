@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T05:49:14+09:00",
+  "headline": "Googleが応答0.39秒の音声AI「Gemini 4 Live」を発表し、OpenAIは常時稼働エージェント「Dots」を拡大。金正恩氏は初の国賓訪中で習氏と会談、エヌビディアCEOは議会で中国へのチップ流出を認め、今日上院で公開証言に臨む。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Google「Gemini 4 Live」発表、応答0.39秒の音声AI",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Googleがリアルタイム音声モデル「Gemini 4 Live」と同時通訳向け「Gemini 4 Live Translate」を発表した。応答は0.39秒で、Gemini 3.8 Liveの3倍超速いとしている。",
+          "detail": "**背景**\n- 音声AIは「待ち時間」が体験の質を大きく左右する。Googleは従来の「Gemini 3.8 Live」を置き換える形で次世代音声モデルを投入した。\n\n**何が起きたか**\n- 2026年12月2日、Googleは「Gemini 4 Live」と「Gemini 4 Live Translate」の2つのリアルタイム音声モデルを発表。\n- Gemini 4 Liveの応答時間は0.39秒で、Gemini 3.8 Liveの3倍超速いとされる。\n- Live Translateは70以上の言語で待ち時間を1.83秒に短縮したと報じられている。\n\n**具体的な仕組み**\n- 開発者向けにはGoogle AI StudioとGemini Live API経由で2,000種類以上のプリセット音声を提供。\n- 新機能「プロアクティブ・ビデオ」は、カメラや画面の映像を見続け、場面が変わると自ら話しかける。\n- 生成音声にはすべて知覚できない電子透かし「SynthID」が入る。\n\n**今後の見通し**\n- 12月10日からGeminiアプリ、Search Live、翻訳、Meet、Samsungと共同開発のGeminiスマートグラスに展開予定と報じられている（展開先の詳細はGoogle公式発表での確認は未確認）。",
+          "why_it_matters": "画面共有を見ながら声で即答できる音声AIは、ポーカーのハンドレビューやオンライン講座の「AIコーチ」として組み込める可能性が高く、Live APIでのプロトタイプ検討に値する。",
+          "importance": 3,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "Android Headlines: Google Unveils Gemini 4 Live with 0.39-Second Voice Replies, Proactive Video, and Faster Live Translation",
+              "url": "https://www.androidheadlines.com/2026/12/google-gemini-4-live-translate-launch.html"
+            },
+            {
+              "title": "Startup Fortune: Google's Gemini 4 Live cuts voice replies to 0.39 seconds and adds proactive video",
+              "url": "https://startupfortune.com/googles-gemini-4-live-cuts-voice-replies-to-039-seconds-and-adds-proactive-video/"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "OpenAI、常時稼働エージェント「Dots」をPlusと欧州へ拡大",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIは常時稼働型AIエージェント「Dots」を月額20ドルのChatGPT Plus利用者へ広げ、欧州にも展開すると報じられた。プロンプトを待たず専用クラウドPC上で動き続けるのが特徴だ。",
+          "detail": "**背景**\n- DotsはOpenAIがDevDay 2026で発表した「常時稼働」型のAIエージェント。各エージェントが自分専用のクラウドコンピューター上で24時間動き、指示を待たずに作業を進める。\n- 当初は月額500ドルの新プランなど上位層向けで、Pro向け提供は欧州経済領域・スイス・英国を除外していた。\n\n**何が起きたか**\n- Bloombergは12月2日、OpenAIがDotsを月額20ドルのChatGPT Plus利用者に展開し、欧州にも拡大すると報じた。\n- 一部報道では11月19日から米国の一部Plus／Business Standard利用者でテストが始まっていたとされる。\n\n**注意点**\n- Plus向けが全面提供か限定テストか、欧州のどのプランが対象かは報道間で食い違いがあり未確認。\n- Dotsが動くモデル名（GPT-6 Astra等）も報道により記述が異なる。\n\n**今後の見通し**\n- Meta、Anthropicに先行して欧州で常時稼働エージェントを提供する形となり、一般ユーザー層への「放置型AI」普及が進む見込み。",
+          "why_it_matters": "月額20ドル帯で常時稼働エージェントが使えるなら、受講生の質問一次対応やSNS・教材の定期更新など「人が張り付かない運営業務」をAIに任せる試験導入が現実的になる。",
+          "importance": 3,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "Bloomberg: OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users"
+            },
+            {
+              "title": "Crypto Briefing: OpenAI brings always-on Dots agents to Europe before Meta and Anthropic",
+              "url": "https://cryptobriefing.com/openai-dots-ai-agents-launch-europe/"
+            },
+            {
+              "title": "The Next Web: OpenAI launches dots, always-on AI agents with their own cloud computers",
+              "url": "https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "Sakana AI、初のスマホアプリ公開 無料で利用可",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "国内AI企業のSakana AIが、AIチャット「Sakana Chat」を使える公式アプリをiOS・Android向けに公開した。現行機能は無料で、有料プランも今後提供予定だ。",
+          "detail": "**背景**\n- Sakana AIは2026年3月から対話型AIサービス「Sakana Chat」をWebで提供してきたが、専用アプリはなくスマホではブラウザ利用だった。11月にはβテスターを募集していた。\n\n**何が起きたか**\n- 12月2日、「Sakana AIアプリ」をApp StoreとGoogle Playで公開。\n- 配信地域は日本、台湾、韓国、シンガポール、米国、カナダ、オーストラリア、ニュージーランドの8カ国・地域。今後拡大予定。\n\n**機能**\n- Web検索、PDF・Word・Excel・画像を添付しての要約・分析、コード実行、レポートやスライド作成に対応。\n- ブラウザ版と同じアカウントで利用できる。\n- CNET Japanは中国発のAIモデルなども活用していると報じている。\n\n**今後の見通し**\n- 開発中の新モデル「Sakana Sawara」などを実装予定。\n- 有料プランを提供予定だが価格は未発表。",
+          "why_it_matters": "国産勢も「無料でまず使わせ、後から有料プラン」というフリーミアム導線でアプリ化しており、GLORY ACADEMYでも無料のAI練習ツールから有料講座へ送客する設計の参考になる。",
+          "importance": 2,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "ITmedia AI＋: Sakana AIがモバイルアプリを配信 現行機能は無料 有料プランの提供も予定",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/"
+            },
+            {
+              "title": "gihyo.jp: Sakana AI、Sakana Chatを利用できる公式アプリをiOSとAndroid向けに公開",
+              "url": "https://gihyo.jp/article/2026/12/sakana-chat-mobile-app"
+            },
+            {
+              "title": "ITmedia NEWS: Sakana AIのAIチャットがスマホアプリに 無料で利用可能、有料プランも予定",
+              "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "OpenAI、AWSと提携拡大 セキュリティ特化「GPT-6.2 Cyber」発表",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIはAWS re:InventでAWSとの提携拡大を発表し、サイバーセキュリティ特化モデル「GPT-6.2 Cyber」を明らかにした。Bedrock上でOpenAIエージェントを動かすマネージドサービスも公開プレビューとなった。",
+          "detail": "**背景**\n- OpenAIとAWSは2026年4月に提携を拡大し、BedrockでOpenAIモデルやCodex、Managed Agentsを限定プレビュー提供していた。\n\n**何が起きたか**\n- 12月1日、re:Invent 2026に合わせ両社がさらなる提携拡大を発表。\n- セキュリティ特化モデル「GPT-6.2 Cyber」を発表。サイバーセキュリティタスクの性能向上とトークン消費削減をうたうが、提供開始日やベンチマーク値は示されていない。\n- 一部報道では、一定要件を満たすAWS顧客にBedrock経由で提供されるとされる（詳細は未確認）。\n- 「Amazon Bedrock Managed Agents for OpenAI」が公開プレビューに。長いタスクでも文脈を保持するエージェント構築を支援する。\n- 顧客のAIアプリ構築を支援する共同のフォワードデプロイ・エンジニアリング提供も発表。\n\n**今後の見通し**\n- AnthropicのClaudeに続き、OpenAIもAWS上での企業向けエージェント基盤を強化しており、クラウド選択とモデル選択の分離が進む。",
+          "why_it_matters": "会員情報や決済を扱う小規模事業者ほど、セキュリティ診断をAIに任せる流れは追い風で、自社サイトや会員システムの脆弱性チェックにAIを使う選択肢が広がる。",
+          "importance": 2,
+          "published": "2026-12-01",
+          "sources": [
+            {
+              "title": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+            },
+            {
+              "title": "Cybersecurity News: OpenAI Releases GPT-6.2 Cyber With Advanced Cybersecurity Capabilities",
+              "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/"
+            },
+            {
+              "title": "SiliconANGLE: AWS and OpenAI collaborate to help customers build and scale AI apps",
+              "url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "Nvidia、オープンモデル「Nemotron 4」を発表",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Nvidiaがオープンウェイトの新モデル群「Nemotron 4」を発表し、コーディングとエージェント向けの最新フロンティアモデルと位置付けた。3サイズ展開で、エージェント向け「Super」が2027年初頭に最初に登場する。",
+          "detail": "**背景**\n- NvidiaはNemotron 3（Nano／Super／Ultra）などのオープンウェイトモデルを継続的に公開し、米国発のオープンモデルの担い手となってきた。\n- 同日にはAmazonもオープンウェイトモデルを発表しており、オープンモデル競争が激化している。\n\n**何が起きたか**\n- 12月1日、CNBCによるとNvidiaは「Nemotron 4」を発表。コーディングとエージェント向けの最新フロンティアモデルとしている。\n- 3サイズ展開で、エージェント向けに設計された「Super」が最初に2027年初頭に登場予定。\n- あわせてバイオテック、自動運転、ロボット、構造化データ分析向けのモデルも公開するとした。\n\n**注意点**\n- パラメータ数やライセンス条件など詳細仕様は本稿執筆時点で未確認。\n\n**今後の見通し**\n- 実際の提供は2027年初頭からで、商用利用条件次第では自社運用型AIの有力候補になる。",
+          "why_it_matters": "オープンウェイトの高性能モデルが増えれば、ハンド履歴など自社データを外部に出さずに解析する独自AIを低コストで作れる余地が広がる。",
+          "importance": 2,
+          "published": "2026-12-01",
+          "sources": [
+            {
+              "title": "CNBC: Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
+              "url": "https://cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-6",
+          "title": "保険代理店向けCORE54、電話一次対応AI「Grace AI」",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "米CORE54が保険代理店・ブローカー・コールセンター向けソフトウェアの展開を発表し、音声AIアシスタント「Grace AI」を組み込んだ。着信に応答して初期情報を聞き取り、担当者へ振り分ける。",
+          "detail": "**背景**\n- 保険代理店やコールセンターでは、問い合わせの一次受付と振り分けが人手を圧迫しやすい業務の一つ。\n\n**何が起きたか**\n- 12月2日付のプレスリリースで、CORE54が保険代理店、ブローカー、コールセンター向けソフトウェアプラットフォームの展開を発表。\n- 中核機能として音声AIアシスタント「Grace AI」を搭載。\n\n**仕組み**\n- 着信電話にAIが応答し、事前情報を聞き取る。\n- 内容に応じて適切な担当エージェントへ問い合わせを振り分ける。\n\n**注意点**\n- 導入社数、料金、対応言語などの詳細はリリースからは未確認。\n\n**今後の見通し**\n- 「AIが一次受付、人が対応・成約」という分業は、業種を問わず中小事業者に広がっている。",
+          "why_it_matters": "体験申込や入会相談の一次受付をAIに任せ、温度感の高い見込み客だけをスタッフに回す分業は、GLORY ACADEMYの問い合わせ対応にもそのまま転用できる。",
+          "importance": 1,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "SignalNews Binghamton: CORE54 Launches AI Software for Insurance Agencies and Brokerages",
+              "url": "https://signalnewsbinghamton.com/press-releases/152721/core54-launches-ai-software-for-insurance-agencies-and-brokerages/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "金正恩氏が初の国賓訪中、習主席と会談し経済協力拡大で一致",
+          "subcategory": "国際",
+          "summary": "北朝鮮の金正恩総書記が12月1日、初の国賓として訪中し、北京で習近平国家主席と会談しました。両首脳は経済協力の拡大で一致し、金氏は米国との首脳会談に応じる用意があるとも伝えられています。",
+          "detail": "### 背景\n- 北朝鮮の指導者による国賓訪中は、祖父の金日成主席が1982年に訪れて以来とされます（NBC・UPI）。\n- 金氏の訪中は2011年の権力継承後7回目。2週間前には習氏がトランプ米大統領・プーチン露大統領と3カ国首脳会談を開いたばかりでした。\n\n### 何が起きたか\n- 習氏は人民大会堂での会談で、国境をまたぐインフラ整備や人的・物的往来の円滑化を関係機関に指示したと時事通信が報じています。\n- 金氏は中国との関係を「対外関係における第一の戦略事業」と位置づけ、経済・貿易、インフラ、観光での協力拡大に関心を示しました。\n- 北朝鮮側は、両首脳が主権と安全保障を共に守ると誓ったと発表しました。\n- 新華社は、金氏が米国との首脳会談に応じる意思を示したと伝えています。\n- 一方、AP系の分析では、習氏は北朝鮮の核問題に触れないまま経済協力の深化を約束したとされています。\n\n### 今後の見通し\n- 中国が米朝首脳会談の仲介役を担い、北朝鮮への影響力を固めるねらいがあるとの見方が出ています。\n- 米朝会談の具体的な日程や合意は発表されていません。非核化をめぐる進展も、現時点では未確認です。",
+          "why_it_matters": "中国が北朝鮮への後ろ盾を鮮明にし、米朝対話の仲介にも動けば、日本の安全保障と拉致・核問題の外交環境が変わる可能性があります。",
+          "importance": 3,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "UPI: Xi, Kim Jong Un agree to expand cooperation on state visit to China",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/02/Kim-Jong-Un-Xi-Jinping-summit-China-North-Korea-Beijing/3151796201243/"
+            },
+            {
+              "title": "時事ドットコム: 中朝友好を確認、対米も協議か 金正恩氏と習主席が首脳会談",
+              "url": "https://www.jiji.com/jc/article?k=2026120100671&g=int"
+            },
+            {
+              "title": "CNBC: North Korea's Kim Jong Un holds talks with China's Xi in historic state visit",
+              "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+            },
+            {
+              "title": "東京新聞: 金正恩氏「中国は強力な支援と助けをもたらした」…初の国賓訪中で習近平氏と会談",
+              "url": "https://www.tokyo-np.co.jp/article/532049"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "【続報】エヌビディアCEO、議会で中国へのチップ流出を認める　株価下落",
+          "subcategory": "経済・マーケット",
+          "summary": "米エヌビディアのフアンCEOが12月1日、下院の非公開聴取で、同社半導体の一部が中国に流出していたと宣誓のうえで認めたと議員が明らかにしました。2日の同社株は下落し、3日には上院銀行委員会で公開証言する予定です。",
+          "detail": "### 背景\n- 輸出規制の対象となる米国製AI半導体が中国へ流れたとの疑惑で、米議会が調査を広げていました。スーパー・マイクロの元社員らが25億ドル相当のエヌビディア製品を中国に密輸した罪で起訴された事件もあります。\n\n### 何が起きたか\n- フアン氏は12月1日、下院外交委員会と下院中国特別委員会で非公開の聴取に応じました。\n- 委員会の民主党トップであるミークス議員は、フアン氏が宣誓のうえで「一部の半導体が中国に流出していた」と認めたと発表しました。同社のこれまでの説明と食い違うと報じられています。\n- ブルームバーグによると、司法省は密輸捜査に絡んでエヌビディアに召喚状を出しました（捜査対象ではなく証人としての扱い）。\n- 2日の米市場で同社株は一時5%近く下がり、下落率は2〜3%程度と報じられました。数字は媒体と時点で異なります。東京市場でも、この報道が午後の半導体株の重しになりました。\n\n### 今後の見通し\n- 3日に上院銀行委員会で公開証言の予定です。\n- 専門家の間では、証言そのものより、議会が新たな輸出規制を導入するかどうかが最大のリスクだとの見方が出ています。",
+          "why_it_matters": "AI相場をけん引するエヌビディアの規制リスクは、日本の半導体関連株や日経平均の値動きにも直接つながります。",
+          "importance": 3,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "Yahoo Finance: Why Nvidia Stock Is Down Today",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-173702821.html"
+            },
+            {
+              "title": "BBC News（Yahoo!ニュース）: エヌビディアのフアンCEOが米議会で証言",
+              "url": "https://news.yahoo.co.jp/articles/07a5aac53ce412f178b275eb9db303e47cbb50a3"
+            },
+            {
+              "title": "財経新聞: 【視点】エヌビディア株、フアンCEOの議会証言で荒い値動きも―真のリスクは新たな輸出規制と専門家",
+              "url": "https://www.zaikei.co.jp/article/20261202/880096.html"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "【続報】首相、消費減税法案の会期内成立を指示　参院審議が再開",
+          "subcategory": "国内",
+          "summary": "高市首相は12月2日、萩生田幹事長代行に、食料品の消費税減税法案と衆院定数削減法案を会期末の12日までに成立させるよう指示しました。参院特別委員会は同日に審議を再開しましたが、与党は参院で過半数に届いておらず、成立は見通せません。",
+          "detail": "### 背景\n- 食料品の消費税率を2年間1%（国税0.78%）に下げる法案は、11月6日に衆院を通過し、11月11日に参院で審議入りしました。\n- 参院の特別委員会は、関芳弘文部科学相の答弁をめぐる与野党の攻防で中断していました。自民・立憲の国対委員長が12月2日の質疑再開で合意していました。\n\n### 何が起きたか\n- 高市首相は2日、官邸で萩生田光一幹事長代行と会い、「なんとか会期内に収めてほしい」と述べました。萩生田氏が会談後に記者団に明かしています。\n- 特別委員会は40人で、委員長は自民です。委員長を除く構成は与党19人・野党20人で、野党が過半数を握ります。\n- 与党は、法案に賛成している日本保守党（2議席）を加えても、参院全体の過半数に2議席足りないと報じられています。\n\n### 今後の見通し\n- 委員会で否決されても、委員長の否決報告を経て本会議で採決することはできます。\n- 立憲民主党は質疑時間の追加や首相の出席を求めています。会期延長論も出ており、12日の会期末に向けて攻防が続きます。2日の審議の具体的な中身は未確認です。",
+          "why_it_matters": "成立すれば2027年4月から食料品の税率が下がり、家計に直接影響します。少数与党の国会運営を占う試金石でもあります。",
+          "importance": 2,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "秋田魁新報（共同通信）: 首相、会期内成立を指示 減税・定数減法案巡り",
+              "url": "https://www.sakigake.jp/news/article/20261202CO0133/"
+            },
+            {
+              "title": "時事ドットコム: 与党、消費税審議の挽回図る 国会会期末にらみ攻防激化",
+              "url": "https://www.jiji.com/jc/article?k=2026112800237&g=pol"
+            },
+            {
+              "title": "NHK: 参議院 消費税減税法案 来月2日に質疑実施で与野党が合意",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261127de82743"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "「脱ホルムズ」へ原油調達多角化法が成立　迂回コストを交付金で補填",
+          "subcategory": "国内",
+          "summary": "ホルムズ海峡を通らない原油の調達を後押しする原油等調達多角化法が、12月2日の参院本会議で成立しました。タンカーの再保険を国が一部肩代わりする原油等輸送保険法も同日に成立しています。",
+          "detail": "### 背景\n- 日本の原油調達は9割以上をホルムズ海峡経由に頼っており、海峡封鎖でその弱さが表に出たと指摘されています。\n- 政府は10月13日に関連3法案を閣議決定していました。\n\n### 何が起きたか（法律の仕組み）\n- **多角化法**: 石油元売りなどが海峡を避けて原油を輸入し、コストが増えた場合、増えた分を交付金で支払います。原資は業界から集める納付金です。\n- **輸送保険法**: 紛争時に海外の保険会社とタンカーの再保険契約を結べない場合、保険金の一部を国が肩代わりします。\n- 3本目の法案はJOGMEC法の改正で、産油国のパイプライン建設を支援する内容です。成立したかどうかは未確認です。\n\n### 足元の情勢\n- イラン革命防衛隊は、12月1日夜にもタンカー2隻が機雷に触れて爆発・炎上したと主張しています。独立した確認は取れていません。\n- 2日の北海ブレント原油は1バレル95〜96ドル前後で推移しました。\n\n### 今後の見通し\n- 交付金の水準や納付金の負担割合など、制度の細部が今後の焦点です。ガソリンや電気料金への波及も注目されます。",
+          "why_it_matters": "エネルギー安全保障の仕組みが法律として整い、原油の調達コストと国内のエネルギー価格に中長期で影響します。",
+          "importance": 2,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "佐賀新聞（共同通信）: 原油調達多角化法が成立 「脱ホルムズ」の交付金新設",
+              "url": "https://www.saga-s.co.jp/articles/-/1842066"
+            },
+            {
+              "title": "nippon.com（時事）: 原油調達多角化法が成立＝ホルムズ海峡回避を支援",
+              "url": "https://www.nippon.com/ja/articles/-/58290"
+            },
+            {
+              "title": "FinanceFeeds: Oil Price Today: Brent Near $96 After Iran Claims Hormuz Tanker Mine Strikes",
+              "url": "https://financefeeds.com/oil-price-today-brent-near-96-after-iran-claims-hormuz-tanker-mine-strikes/"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "スマホのロック解除を命じデータを捜査側が抽出、最高裁「違法」",
+          "subcategory": "国内",
+          "summary": "最高裁第1小法廷は、容疑者にスマホのロックを解除させ、データを捜査機関が抜き出すことを前提とした令状請求を違法とする初めての判断を示しました。これを受け、警察庁は全国の警察に同種の令状請求を当面見合わせるよう連絡しました。",
+          "detail": "### 背景\n- 今年5月に施行された「電磁的記録提供命令」は、捜査機関が電子データの提供を命じられる制度です。\n\n### 何が起きたか\n- 最高裁第1小法廷は11月30日付の決定で、警察と検察による計2件の請求を違法と判断しました。裁判官5人全員一致の意見です。\n- 問題とされたのは、ロック解除だけを命じ、データの抽出は捜査機関が行うという運用です。最高裁は令状を取り消し、検察官の請求を却下しました。\n- 制度そのものについては、「既に存在するデータの提供を間接的に強制するもので、供述を得ようとするものではない」として合憲としました。そのうえで、命令は明確で、実際に従えるものでなければならないと指摘しています。\n- 警察庁は全国の警察に、同種の令状請求を当面見合わせるよう連絡しました。\n\n### 今後の見通し\n- スマホを使う特殊詐欺や「トクリュウ」（匿名・流動型犯罪グループ）の捜査で、運用の見直しは避けられません。\n- 法務・警察当局が制度設計をどう見直すかが焦点です。",
+          "why_it_matters": "デジタル時代の捜査権限とプライバシー保護の線引きを最高裁が初めて示し、全国の捜査実務に影響する判断です。",
+          "importance": 2,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "日本経済新聞: スマホのデータ提供命令、捜査機関が抽出は「違法」 最高裁初判断",
+              "url": "https://www.nikkei.com/article/DGXZQOUD015M40R01C26A2000000/"
+            },
+            {
+              "title": "新潟日報（共同通信）: 警察庁、令状請求見合わせを全国に連絡",
+              "url": "https://www.niigata-nippo.co.jp/articles/-/954053"
+            },
+            {
+              "title": "Infoseekニュース（MBS）: スマホのロック解除させ捜査機関がデータ抽出は「違法」 最高裁が令状取り消し",
+              "url": "https://news.infoseek.co.jp/article/mbs_3127176/"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "NATO外相会合、ルビオ氏「戦争拡大」に警鐘　ミサイル迎撃は合意できず",
+          "subcategory": "国際",
+          "summary": "ブリュッセルで12月2日にNATO外相会合が開かれ、ルビオ米国務長官は、ロシアのウクライナ侵攻が他国に広がる危険を強く警告しました。ポーランドなどはウクライナ上空でロシアのミサイルを撃ち落とすよう求めましたが、ルッテ事務総長は「コンセンサスはない」と述べました。",
+          "detail": "### 背景\n- ロシアのミサイルや無人機がNATO加盟国の領域に入る事案が続いています。ハイブリッド攻撃への対応が大きな論点になっています。\n\n### 何が起きたか\n- ルビオ氏は「今ある戦争より悪いのは、他国に広がる戦争だけだ」と述べ、戦争の拡大に警鐘を鳴らしました。\n- 冒頭発言では、ほかの外相と違ってロシアを名指ししませんでした。\n- ポーランドとウクライナは、ロシアのミサイルがウクライナ上空にあるうちに同盟国が撃ち落とす案の検討を求めました。\n- ルビオ氏は、ウクライナ上空を含めて自衛権はあるとしつつ、ウクライナとの調整が必要だとの考えを示しました。\n- ルッテ事務総長は、32カ国の同盟内に迎撃の「コンセンサスはない」と明言しました。ドイツのワーデフール外相は、NATOは自らの領域の防衛に専念すべきだとしています。\n\n### 今後の見通し\n- 議題には、厳しい冬を迎えるウクライナへの支援も含まれていました。\n- 停戦をめぐる外交と並行して、欧州が直接の衝突をどこまで避けられるかが焦点です。",
+          "why_it_matters": "ウクライナ戦争がNATOとロシアの直接衝突に広がるかどうかは、エネルギー価格や世界経済の行方を左右します。",
+          "importance": 2,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "CBS News: U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles",
+              "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/"
+            },
+            {
+              "title": "RFE/RL: At NATO, Rubio Warns Russia's War Against Ukraine Risks Spillover",
+              "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html"
+            },
+            {
+              "title": "Military.com: Rubio Warns Against Widening the Ukraine War as Poland Seeks Missile Shootdowns at NATO",
+              "url": "https://www.military.com/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "日経平均5日続伸、276円高の6万632円　一時1400円超高も伸び悩み",
+          "subcategory": "経済・マーケット",
+          "summary": "12月2日の東京市場で、日経平均株価は前日比276円高の6万632円で取引を終え、5日続伸しました。米国のハイテク株高を受けて一時1400円を超えて上昇しましたが、午後はエヌビディアをめぐる報道や金融政策への警戒から上げ幅を縮めました。",
+          "detail": "### 何が起きたか\n- 終値は6万632円73銭で、前日比276円88銭（0.46%）高でした。\n- 1日の米市場では半導体を中心にハイテク株が上がり、ナスダック総合指数は1.31%高でした。この流れでAI・半導体株に買いが先行し、日経平均は一時6万1000円台を回復しました。\n- 午後は、エヌビディアのフアンCEOの議会聴取をめぐる米議員の声明が伝わり、半導体株が値を消しました。\n\n### 背景\n- 日銀の植田総裁は11月30日の講演で、12月17〜18日の金融政策決定会合での利上げに含みを持たせました。政策金利は現在1.25%で、利上げすれば1.5%になります。\n- 12月2日発表の米ADP雇用統計では、11月の民間雇用者数は7万6000人増と、予想をやや下回りました。米雇用統計の公式発表は今週金曜日の予定です。\n\n### 今後の見通し\n- 3日のフアン氏の上院公開証言、週末の米雇用統計、12月中旬の日米の金融政策会合が、相場の次の焦点です。",
+          "why_it_matters": "日経平均は6万円台で推移していますが、AI半導体株頼みの相場には米国の規制リスクと日銀の利上げという逆風が意識されています。",
+          "importance": 1,
+          "published": "2026-12-02",
+          "sources": [
+            {
+              "title": "日本経済新聞: 東証大引け 日経平均は5日続伸 AI・半導体株に買い先行も上値では売り",
+              "url": "https://www.nikkei.com/article/DGXZQOFL0262E0S6A201C2000000/"
+            },
+            {
+              "title": "株探: 日経平均2日大引け＝5日続伸、276円高の6万632円",
+              "url": "https://kabutan.jp/news/marketnews/?b=n202612020864"
+            },
+            {
+              "title": "Yahoo!ファイナンス（ウエルスアドバイザー）: 半導体株が後場に値を消す、エヌビディアＣＥＯの議会聴取巡る米議員声明が重し",
+              "url": "https://finance.yahoo.co.jp/news/detail/bbbe89639b57d5667d253b843008e696ee625e62"
+            },
+            {
+              "title": "CNBC: Private companies added 76,000 jobs in November, close to expectations",
+              "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+            },
+            {
+              "title": "Investing.com: U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22%",
+              "url": "https://investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-022-5059714"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "12月3日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。12月3日、木曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日の目次をお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、グーグルとオープンエーアイの新しいAIの話、北朝鮮の金正恩（キム・ジョンウン）総書記の訪中、エヌビディアの議会証言、そして国会の動きをお届けします。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずはAIからお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "グーグルが、リアルタイムで会話できる音声AI「ジェミニ・フォー・ライブ」を発表しました。話しかけてから答えが返ってくるまで、わずか0.39秒。前のモデルより3倍以上速いそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "0.39秒って、ほとんど人と話しているのと同じですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。さらに、カメラや画面を見続けて、場面が変わると自分から話しかけてくる機能もあります。12月10日からジェミニのアプリなどに順次入る予定です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、画面を見ながら横でしゃべってくれるコーチみたいなものですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まさにそうです。ポーカーなら、ハンドを再生しながら声で解説してくれるAIコーチを作れるかもしれません。開発者向けの窓口もあるので、試作してみる価値はあります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "オープンエーアイのほうは？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "オープンエーアイが、ずっと動き続けるAIエージェント「ドッツ」を、月額20ドルのプラスプランの利用者や欧州にも広げると、ブルームバーグが報じました。指示を待たずに、専用のクラウドのパソコン上で作業を続けるのが特徴です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "放っておいても働いてくれるAIが、手頃な値段で使えるようになるんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。ただ、全員に提供されるのか、一部のテストなのかは報道で食い違っていて、未確認です。問い合わせの一次対応や教材の定期更新など、人が張り付かない業務を任せる試験導入を考えるきっかけになりそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内の話題はありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "日本のサカナエーアイが、初めてのスマホアプリを出しました。今ある機能は無料で、有料プランは今後用意するそうです。まず無料で使ってもらい、後から有料に誘う流れは、アカデミーの集客設計の参考にもなります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ほかにも大きな発表はありましたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アマゾンのイベントに合わせて、オープンエーアイがセキュリティ専門のモデルを発表しました。また、エヌビディアも、中身を公開するオープンなモデル「ネモトロン・フォー」を、来年の初めから出すと発表しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "続いてポーカーの話題です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、国内のポーカー業界で新しく取り上げるべきニュースはありませんでした。ここ数週間は、無許可の大会や賭博店の摘発が続いています。グローリーアカデミーとしては、賞金や参加費の扱いが適法かを、イベントのたびに確認しておくのが安心です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では国内外のニュースをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "北朝鮮の金正恩総書記が12月1日、国賓として中国を訪れ、習近平（シー・ジンピン）国家主席と会談しました。北朝鮮の指導者が国賓として訪中するのは、1982年以来とされています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "どんな話をしたんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "両首脳は経済協力の拡大で一致しました。中国の国営通信は、金氏がアメリカとの首脳会談に応じる意思を示したとも伝えています。ただ、核の問題には触れなかったという分析もあり、日本の安全保障への影響が注目されます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "エヌビディアの話は、きのうも出ていましたね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい、その続報です。フアンCEOが1日の下院の非公開の聞き取りで、同社の半導体の一部が中国に流れていたと、宣誓したうえで認めたと議員が発表しました。2日の株価は下がり、今日3日には上院で公開の証言を行う予定です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本の株にも影響しそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "実際、2日の日経平均は一時1400円を超えて上がりましたが、この報道で上げ幅を縮めました。終わり値は276円高の6万632円で、5日続けての上昇です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国会のほうはどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "高市首相が2日、食料品の消費税を下げる法案と、衆議院の定数を減らす法案を、12日の会期末までに成立させるよう指示しました。ただ参議院では与党が過半数に届かず、成立するかは見通せません。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "また2日には、ホルムズ海峡を通らずに原油を調達するための法律が成立しました。遠回りで増えた輸送コストを交付金で補う仕組みです。日本は原油の9割以上をこの海峡経由で輸入しているとされ、エネルギーの安全保障に関わる法律です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ほかに覚えておくべきことは？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "最高裁が、容疑者にスマホのロックを解除させ、データは捜査機関が抜き出すという令状の請求を、違法とする初めての判断を示しました。警察庁は、同じような請求を当面見合わせるよう全国の警察に連絡しています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "海外では、NATO（ナトー）の外相会合で、アメリカのルビオ国務長官が戦争が広がる危険に警鐘を鳴らしました。ウクライナ上空でロシアのミサイルを撃ち落とす案は、合意に至っていません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では最後にまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。1つ目、グーグルが人と同じ速さで話せる音声AIを発表し、オープンエーアイは放っておいても働くエージェントを広げている。AIコーチや業務の自動化を考えるチャンスです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、金正恩氏が国賓として訪中し、中国との経済協力を拡大。アメリカとの首脳会談の可能性も出てきました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "3つ目、エヌビディアの中国流出問題で、今日の上院証言に注目。国会は消費税減税と定数削減の法案が、12日の会期末に向けて大詰めです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "よくわかりました。今日も一日がんばりましょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "お聞きいただきありがとうございました。また明日お会いしましょう。"
+      }
+    ]
+  }
+}

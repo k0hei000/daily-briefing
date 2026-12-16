@@ -1,0 +1,510 @@
+{
+  "date": "2026-11-20",
+  "generated_at": "2026-11-20T05:49:43+09:00",
+  "headline": "アンソロピックが過去最大のIPOでナスダック上場、一方でNYダウは一時1100ドル安とAI相場の持続性が焦点に。米中ロは初の3首脳会談で核リスク対話に合意したが、削減目標は示されず。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Google、中位モデル「Gemini 4 Neon」を公開",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "GoogleがGemini 4ファミリーの新モデル「Neon」を公開し、Gemini API、Geminiアプリ（有料プラン）、Antigravityで提供を始めた。HydrogenとCarbonの中間に位置し、入力100万トークンあたり3ドルの価格で、コーディングや企業用途を狙う。",
+          "detail": "**背景**\n- Googleは11月にGemini 4 Carbon（GA）やHydrogenを相次いで出しており、Neonはその間を埋める中位モデルになる。\n\n**何が起きたか**\n- 11月18日に公式ブログで「Gemini 4 Neon」を発表した。\n- 提供先は、Google AI StudioのGemini API、Gemini for business（APIとモデル選択）、有料のAI Pro/Ultra会員向けのGoogle Antigravity、Pro/Ultra会員向けのGeminiアプリ。\n- AI Proでは従来のArgonに代わって Neonが入る。Carbonは引き続きAI Ultra専用。\n\n**数字・仕組み**\n- コンテキストは100万トークン。思考レベルはLow/Medium/High/Extra Highの4段階でHydrogenと同じ。\n- 価格はキャンペーン中が入力3ドル/出力15ドル（100万トークンあたり）で、終了後は4ドル/20ドルになる。無料枠はない。\n- Google公表のベンチマークは Terminal-Bench Science 70.5%、HLE-Diamond 71.3%など（第三者検証は未確認）。\n\n**見通し**\n- OpenAIのGPT-6.2と同じ週の発表で、中価格帯での価格競争が続きそうだ。",
+          "why_it_matters": "Gemini APIで学習コンテンツやハンド解説を生成するなら、Carbonほど高くなく Hydrogenより賢い選択肢が増えた。GPT-6.2 Solと費用・品質を並べて比べる価値がある。",
+          "importance": 3,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Google Blog: Introducing Gemini 4 Neon",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+            },
+            {
+              "title": "9to5Google: Google launches Gemini 4 Neon with Carbon quality at Flash speeds, live for AI Pro",
+              "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
+            },
+            {
+              "title": "Notebookcheck: Gemini 4 Neon replaces Argon for Google AI Pro subscribers",
+              "url": "https://www.notebookcheck.net/Gemini-4-Neon-replaces-Argon-for-Google-AI-Pro-subscribers.1454281.0.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Salesforce、営業・顧客対応AIエージェント3種を日本で提供",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "セールスフォース・ジャパンは11月18日、Salesforce World Tour Tokyoに合わせて、AIエージェント「Piper」「Fin」「Paige」を日本で提供し始めた。商談づくり、顧客対応、社内のIT・人事対応をそれぞれ受け持つ。",
+          "detail": "**背景**\n- SalesforceはAgentforceの中で、特定の仕事をすぐ任せられる「Job-Ready Agents」をそろえている。\n- PiperはSalesforce Japanの公式サイトで日本語で先に動いていた。\n\n**何が起きたか**\n- 11月18日、World Tour Tokyoに合わせて3種のエージェントの日本提供を発表した。\n  - **Piper**: 問い合わせから商談を生み出すインバウンド営業（AI-SDR）\n  - **Fin**: 顧客対応のエージェント\n  - **Paige**: 社員からのIT・人事の依頼に対応。Slack、Microsoft Teams、ポータルなどで使える\n- 他のAIエージェントを継続的に改善する「Agent Optimizer」のオープンベータも同時に発表した。\n\n**不明点**\n- 日本での料金体系は検索した範囲では未確認。\n\n**見通し**\n- 国内では、問い合わせ対応やインサイドセールスをAIに任せる事例が大企業から広がっていきそうだ。",
+          "why_it_matters": "無料体験の申込者への初回フォローや、よくある質問への回答はPiperやFinのような形で自動化しやすい。Salesforceを使わなくても、同じ設計（問い合わせ→見込み度の判定→案内）を自社のLINEやフォームで真似できる。",
+          "importance": 2,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Salesforce: Salesforce、高付加価値業務に特化したAIエージェント「Piper」「Fin」「Paige」を日本市場で提供開始",
+              "url": "https://www.salesforce.com/jp/news/stories/agentforce-job-ready-ai-agents-japan-news/"
+            },
+            {
+              "title": "Salesforce: Salesforce、Salesforce World Tour Tokyoを開催",
+              "url": "https://www.salesforce.com/jp/news/press-releases/2026/11/18/salesforce-world-tour-tokyo-2026/"
+            },
+            {
+              "title": "PR TIMES: Salesforce、Salesforce World Tour Tokyoを開催",
+              "url": "https://prtimes.jp/main/html/rd/p/000000425.000041550.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "Suno、曲からMVを作る動画機能「Visuals」",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "AI音楽サービスのSunoが、自分の曲からリリック動画やアルバムアート、短い動画クリップを作れる新機能「Visuals」を公開した。中国MiniMaxのモデルを土台にしており、著作権をめぐる議論も呼んでいる。",
+          "detail": "**背景**\n- Sunoは曲を作るAIとして広く使われているが、大手レーベルから著作権訴訟を起こされている。\n\n**何が起きたか**\n- 11月17日（米国時間）に動画生成機能「Visuals」を公開した。\n- ライブラリにある曲から、リリック動画、アルバムアート、最長15秒のクリップを作れる。テキストの指示で延長や編集ができ、クリップをつなげればMVになる。\n- 曲の構成に合わせ、歌詞の口の動きも合わせるとしている。\n\n**仕組み・料金**\n- MiniMaxの「H3」モデルを Suno独自のデータで調整した。MiniMaxはディズニーなどのハリウッドスタジオから訴えられている。\n- 特定のアーティストや著名人、著作権のあるキャラクターを出そうとする指示はフィルターで止め、外部に共有する前の動画には見えない透かしを入れる。\n- 動画には音楽とは別のクレジットを使う。月額120ドルのPlatinumプランも報じられている。\n- アプリでの提供時期は報道によって違う（未確認）。",
+          "why_it_matters": "音声から動画をまとめて作る流れは、ポーカー解説の音声や台本からショート動画を量産する作業にも応用できる。ただし学習元モデルの権利問題があるので、商用に使う前に利用規約を確かめたい。",
+          "importance": 2,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Digital Music News: Suno Launches 'Visuals' for Music Video Creation, Potentially Drawing Major Hollywood Studio Litigation",
+              "url": "https://www.digitalmusicnews.com/2026/11/17/suno-visuals-launch/"
+            },
+            {
+              "title": "Music Business Worldwide: Suno launches AI music video tool built on model from MiniMax",
+              "url": "https://www.musicbusinessworldwide.com/suno-launches-ai-music-video-tool-built-on-model-from-minimax-the-chinese-ai-firm-being-sued-by-disney-and-other-hollywood-studios/"
+            },
+            {
+              "title": "The Next Web: Suno adds AI video to its music app, with filters for artists' faces",
+              "url": "https://thenextweb.com/news/suno-visuals-ai-video-lyric-videos-album-art"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "Cognition、数週間続く開発を任せる「Devin Bots」",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "AIコーディングのCognitionが、複数のDevinエージェントを束ねて数日から数週間の開発プロジェクトを進める「Devin Bots」を発表した。AnthropicのDuetやOpenAIのDotsに対抗する。",
+          "detail": "**背景**\n- 主要ラボがそれぞれ長時間動くエージェント（Anthropic Duet、OpenAI Dots）を出しており、Cognitionはソフトウェア開発に特化した製品で対抗する。\n\n**何が起きたか**\n- 11月17日、Fortuneの独占記事で「Devin Bots」が発表された。\n- 各Botはメモリを持って動き続けるエージェントで、大きなプロジェクトを分け、個々のDevinに割り振る「マネージャー」役を務める。\n- 人の承認が必要な判断は人に上げられる。\n\n**数字・仕組み**\n- 先行利用企業（Decagon、Fireworks AI、Reductoなど）での利用は2週間で10倍に増えたとしている（同社発表）。\n- 開発者のパソコンに保存されたパスワードやキーに触れないよう、Botは別のクラウドコンピュータ上で動く。\n- Bot専用の料金や利用上限は未確認。\n\n**見通し**\n- 「タスク単位」でなく「成果単位」でAIに仕事を任せる流れが、開発の現場で進みそうだ。",
+          "why_it_matters": "小さなチームでも、学習アプリやレンジ表ツールの改修を長期でAIに任せられる可能性がある。ただ料金が未公表なので、まずは小さな改修案件で試すのが現実的。",
+          "importance": 1,
+          "published": "2026-11-18",
+          "sources": [
+            {
+              "title": "Fortune: Exclusive: Cognition bets on Devin Bots coding agents in challenge to Anthropic's Duet and OpenAI's Dots",
+              "url": "https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/"
+            },
+            {
+              "title": "AlphaSignal: Cognition's Devin Bots Now Run Parallel Coding Sessions, Hitting 2,000 Pull Requests Weekly",
+              "url": "https://alphasignal.ai/news/cognition-s-devin-bots-now-run-parallel-coding-sessions-hitting-2-000-pull"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": [
+        {
+          "id": "poker-1",
+          "title": "岡山市でポーカー賭博店を摘発、経営者ら10人を現行犯逮捕",
+          "subcategory": "法規制・行政",
+          "summary": "岡山中央署は11月18日夜、岡山市北区田町のビルの一室にあるポーカー賭博店を家宅捜索しました。経営者とディーラーを賭博開帳図利の疑いで、客8人を賭博の疑いで、計10人を現行犯逮捕しています。",
+          "detail": "**何が起きたか**\n- 岡山中央署は内偵捜査を経て、11月18日夜に岡山市北区田町の店舗を家宅捜索し、19日に逮捕を発表しました。\n- 逮捕されたのは次の10人です。\n  - 経営者の男（54）とディーラーの男（41）：賭博開帳図利の疑い\n  - 24〜49歳の男性客8人：賭博の疑い\n- 店は「BAR CHEVROLET（シボレー）」と報じられています。\n\n**容疑の内容（報道ベース）**\n- トランプなどを使い、客に金銭を賭けさせるポーカー賭博をさせていた疑いです。\n- 店は手数料の名目で客から金銭を受け取っていたとされます。\n- 警察は、10人の認否を捜査に支障があるとして明らかにしていません。資金の流れや背後関係を調べています。\n- 客8人は取り調べのあと釈放されたという報道があります（詳細は未確認）。\n\n**背景**\n- 神戸の大会主催者の逮捕（風営法違反）と同じ時期の摘発です。こちらは風営法ではなく、刑法の賭博罪で立件されています。\n- アミューズメントポーカーとして営業する店舗と、金銭を賭けさせる賭博店の違いを、警察は明確に区別して取り締まっています。",
+          "why_it_matters": "報道が続くと「ポーカー＝賭博」というイメージが強まりやすくなります。アカデミーの発信では、金銭を賭けない遊技・競技としてのポーカーと賭博との違いを明確に示し、受講者が違法な店に出入りしないよう注意を促すべきです。",
+          "importance": 2,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "KSB瀬戸内海放送: 岡山市北区田町のポーカー賭博店 経営者とディーラー 客8人を現行犯逮捕",
+              "url": "https://news.ksb.co.jp/article/17063009"
+            },
+            {
+              "title": "OHK岡山放送: 岡山市の繁華街でポーカー賭博店を摘発 経営者の54歳男と客ら計10人を賭博の疑いで現行犯逮捕",
+              "url": "https://news.yahoo.co.jp/articles/1e51501ee254a0e19f99bcfb2abbdca82bc8cde9"
+            },
+            {
+              "title": "山陽新聞デジタル: ポーカー賭博場開いたか 岡山中央署、容疑で経営者ら2人と客8人逮捕",
+              "url": "https://news.yahoo.co.jp/articles/bf37487f943f87415e53b31e9f746d7f3349616b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "米中ロ初の3首脳会談、核リスク対話など4項目の「平和宣言」",
+          "subcategory": "国際",
+          "summary": "トランプ米大統領、習近平国家主席、プーチン大統領が中国・深圳で史上初の3者首脳会談を開き、4項目の「平和宣言」を発表した。核リスク低減の対話開始では一致したが、核弾頭削減の数値目標や交渉日程は示されなかった。",
+          "detail": "**背景**\n- 深圳で開かれたAPEC首脳会議に合わせ、米中ロ3カ国の首脳会談が初めて開催された。\n- 米ロ間の直近の核軍備管理合意は今年2月に失効しており、核軍拡への懸念が高まっていた。\n\n**宣言の主な内容（4項目）**\n- 「核戦争に勝者はなく、決して戦ってはならない」と再確認し、核リスク低減と核不拡散に関する「対話」に入る\n- 石油製品の世界的な生産・供給を増やす\n- 国連改革を推進する\n- 国際刑事裁判所（ICC）や類似機関は「管轄権を濫用してはならない」と牽制\n\n**残された課題**\n- ホワイトハウスによると、交渉開始時期や拘束力のある上限設定の有無は明示されていない。報道では3カ国の核弾頭計1万1082発の削減は合意に至らなかったとされる。\n- トランプ氏は議題に挙げていたとされるが、宣言はウクライナ戦争に触れていない。\n- 3カ国が単一文書を出したのか、中ロが別々に発表したのかは報道間で表現が分かれている（未確認）。\n\n**日本の反応**\n- 高市首相は同日夜のトランプ氏との電話会談後、日本はICCを支持してきた立場を伝えたと説明した。",
+          "why_it_matters": "米中ロが核問題で初めて3者の枠組みを持った一方、ICC牽制など日本の立場と相いれない内容も含まれ、日米関係や国際秩序の議論に直結する。",
+          "importance": 3,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "The Hill: Donald Trump, Xi Jinping, Vladimir Putin reach peace declaration during rare summit in China",
+              "url": "https://thehill.com/policy/international/6229659-trump-xi-putin-peace-declaration-china-summit/"
+            },
+            {
+              "title": "Kyiv Post: Putin, Trump and Xi Call for UN Reform, Nuclear Dialogue in 'Declaration on Peace'",
+              "url": "https://www.kyivpost.com/post/90605"
+            },
+            {
+              "title": "産経新聞（Yahoo!ニュース）: 米中露が初の首脳会談で共同宣言 核リスク低減で一致、ICCへの牽制も",
+              "url": "https://news.yahoo.co.jp/articles/2188adaf894ae044538daeb0851b4bc5d64c589f"
+            },
+            {
+              "title": "財経新聞: 米中ロ首脳が初の3者会談、核弾頭1万1082発の削減は合意に至らず",
+              "url": "https://www.zaikei.co.jp/article/20261119/878455.html"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "アンソロピックがナスダック上場、史上最大IPO　NYダウは一時1100ドル安",
+          "subcategory": "経済・マーケット",
+          "summary": "米AI開発アンソロピックが19日ナスダックに上場し、初値は公開価格83ドルを34%上回る111.50ドルとなった。一方でAIの収益性への警戒からNYダウは一時1100ドル超下落し、約5カ月ぶりに5万ドルを割り込んだ。",
+          "detail": "**何が起きたか**\n- 対話AI「Claude」を開発するアンソロピックがティッカー「ANT」でナスダックに上場。公開価格83ドルに対し初値は111.50ドル（34%高）。\n- 調達額は約813億ドルとの報道（Yahoo Finance）と、約793億7700万ドルとする共同通信の報道（円換算は見出しで12.6兆円）があり、いずれもSpaceXを上回る過去最大のIPOとされる。\n- 時価総額は日経によると初値ベースで約1.4兆ドル（約224兆円）、完全希薄化後ベースで約2兆ドル。\n- 株価はその後売りに押され、一時90ドル台前半まで下落。初日の終値は未確認。\n\n**市場全体**\n- ダウ平均は朝方200ドル高で始まったが、午後に下げ幅を拡大し一時1100ドル超安、節目の5万ドルを割った。ナスダック総合指数も大幅反落。\n- AI企業が巨額投資に見合う利益を上げられるかへの不安と、エヌビディアの経営の不透明感が重荷になったと報じられている。ダウ・ナスダックの19日終値は未確認。\n\n**今後**\n- 東京市場（20日）でもAI・半導体関連株への波及が焦点になる。",
+          "why_it_matters": "AIブームを象徴する巨大IPOと同時にAI株の急落が起き、AI投資の持続性が市場の最大の論点になっている。日本株や年金・投信の運用成績にも直結する。",
+          "importance": 3,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "日本経済新聞: アンソロピック上場、初値111.5ドル 公開価格3割高で時価総額220兆円",
+              "url": "https://www.nikkei.com/article/DGXZQOGN19CLX0Z11C26A1000000/"
+            },
+            {
+              "title": "日本経済新聞: NYダウ一時1000ドル超急落、5カ月ぶり5万ドル割れ テック売り連鎖",
+              "url": "https://www.nikkei.com/article/DGXZQOFL19CNV0Z11C26A1000000/"
+            },
+            {
+              "title": "共同通信（Yahoo!ニュース）: 米AI開発アンソロピック上場 12.6兆円調達、過去最大",
+              "url": "https://news.yahoo.co.jp/articles/3b25748fd58e725a37419b136dc3a840e790a727"
+            },
+            {
+              "title": "NPR: Investors scramble for a piece of AI giant Anthropic in blockbuster IPO",
+              "url": "https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion"
+            },
+            {
+              "title": "共同通信（Yahoo!ニュース）: NY株一時1100ドル超安 AI懸念で節目5万ドル割れ",
+              "url": "https://news.yahoo.co.jp/articles/481cff9ea4e92171aa6742b0b9ca8dcd46cae6ff"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "【続報】楽天証券、最大1572万口座の情報漏えい恐れ　金融庁が報告命令",
+          "subcategory": "国内",
+          "summary": "楽天証券が不正アクセスを受け、年収や金融資産を含む顧客情報が漏えいした恐れがあると発表した。金融庁は19日、同社に報告徴求命令を出した。",
+          "detail": "**何が起きたか**\n- 楽天証券が17日、第三者による不正アクセスを公表。\n- 年収・金融資産などの個人情報が最大約447万口座分、ログインIDなどが最大約1125万口座分漏えいした可能性があり、合計最大約1572万口座。\n- 対象は本番システムではなく、システム検証用の「テスト環境」に置かれたデータとされる。\n- パスワード・暗証番号の漏えいや、今回の件による不正取引は現時点で確認されていないという。\n- 漏えいの恐れがある項目には出金先口座の金融機関名・口座番号・名義人も含まれる。\n\n**当局・市場の反応**\n- 金融庁は19日、金融商品取引法などに基づく報告徴求命令を出し、原因分析や再発防止策の報告を求めた（個人情報保護法も根拠とする報道あり）。\n- 親会社の楽天銀行株は18日に一時ストップ安となり、終値は15%超下落。\n\n**注意点**\n- 楽天銀行を名乗るフィッシングメールの報告があり、便乗詐欺への警戒が呼びかけられている。",
+          "why_it_matters": "国内最大級のネット証券の大規模漏えいで、利用者本人や家族が影響を受けている可能性が高い。新NISAで口座を持つ人は不審なメールへの注意が必要。",
+          "importance": 2,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "日本経済新聞: 金融庁、楽天証券に報告徴求命令 顧客情報漏洩で",
+              "url": "https://www.nikkei.com/article/DGXZQOUB19ADX0Z11C26A1000000/"
+            },
+            {
+              "title": "NHK: 資産情報漏えいした可能性の楽天証券に金融庁が報告徴求命令",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261119de78725"
+            },
+            {
+              "title": "東京新聞: 楽天証券に報告徴求命令 金融庁、顧客情報漏えいで",
+              "url": "https://www.tokyo-np.co.jp/article/529378"
+            },
+            {
+              "title": "piyolog: 楽天証券への不正アクセスについてまとめてみた",
+              "url": "https://piyolog.hatenadiary.jp/entry/2026/11/18/100525"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "ICJ、ロヒンギャ迫害をジェノサイドと認定　国家責任の初判断",
+          "subcategory": "国際",
+          "summary": "国際司法裁判所（ICJ）は19日、ミャンマーによるロヒンギャ迫害がジェノサイド条約に違反すると認定し、賠償を命じた。ICJが国家の行為としてジェノサイドを認定したのは初めてとされる。",
+          "detail": "**背景**\n- 2017年のミャンマー国軍の掃討作戦で多数のロヒンギャが殺害され、隣国バングラデシュに大量の難民が流出。\n- 西アフリカのガンビアがイスラム協力機構（OIC）の支援を受け、2019年11月に提訴していた。\n\n**判決の内容**\n- 岩沢雄司所長が判決を読み上げ、裁判官9対6の賛成多数でジェノサイド条約違反を認定。\n- 治安部隊が約1万人を殺害したと認定し、性暴力や出生を妨げる措置も認めた。ジェノサイド防止義務も怠ったと判断。\n- 「直接かつ公然の扇動」は認めなかったとの報道がある。\n- ミャンマーに損害賠償義務があり、額は後日決定。避難民が安全かつ尊厳をもって帰還できるようにすべきとした。判決は上訴できない。\n\n**今後**\n- バングラデシュの難民担当者は、判決で直ちに帰還が始まるわけではないとしている。約120万人とされるロヒンギャの状況改善につながるかは不透明。\n- ガザを巡り南アフリカがイスラエルを訴えている裁判への影響を指摘する分析もある。",
+          "why_it_matters": "国際法上「国家によるジェノサイド」を初めて認めた歴史的判決で、日本人の所長が言い渡した点や、ガザ訴訟など他の紛争への波及が注目される。",
+          "importance": 2,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "共同通信（Yahoo!ニュース）: ロヒンギャ迫害は集団殺害 国家の責任初認定、ICJ",
+              "url": "https://news.yahoo.co.jp/articles/040fa41205c27a149c7adf7880300f990472baaf"
+            },
+            {
+              "title": "毎日新聞（Yahoo!ニュース）: ミャンマーのロヒンギャ迫害、ジェノサイドと認定 ICJが判決",
+              "url": "https://news.yahoo.co.jp/articles/82869a9afeb8601c4cf0c37a2cb9066db1919afd"
+            },
+            {
+              "title": "RFA: World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
+              "url": "https://www.rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
+            },
+            {
+              "title": "Al Jazeera: What the ICJ genocide ruling means for the Rohingya people",
+              "url": "https://www.aljazeera.com/news/2026/11/19/what-the-icj-ruling-means-for-the-rohingya"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "【続報】エヌビディア、フアン氏辞任後に中国向けH200出荷停止",
+          "subcategory": "経済・マーケット",
+          "summary": "ジェンスン・フアン氏がCEOを辞任したエヌビディアで、暫定CEOのコレット・クレス氏が中国向けの「ホッパー」製品の出荷を停止したと明らかにした。取締役会はフアン氏を復帰させない方針を示している。",
+          "detail": "**背景**\n- フアン氏は、米当局が中国情報機関との関係を指摘する女性との不倫問題を受けてCEOを辞任した（11月12日には解任検討が報じられていた）。\n- ロイターは、この関係が少なくとも75億ドル相当のAIチップの中国企業への迂回輸出に寄与したと報じたとされる。\n\n**何が起きたか**\n- 決算説明会でクレス暫定CEOが「ライセンスを受けたホッパーのデータセンター製品は中国に出荷していない」と明言。トランプ政権が輸出を認めた「H200」が対象で、業績見通しからも中国のデータセンター向け売上を除外した。\n- 10月25日までの四半期の同製品の中国向け売上は24億ドル。停止の理由や再開の有無は説明されていない。\n- ハーベイ・ジョーンズ取締役会議長はフアン氏を復帰させない方針で、後任CEO探しに人材会社ハイドリック&ストラグルズを起用。フアン氏側は復帰に意欲との報道もあり、食い違いがある。\n- 輸出管理と国家安全保障を監督する新委員会を設置（委員長スーザン・ノラ・ジョンソン氏）。\n\n**今後**\n- AI半導体の盟主の経営不安は、19日の米株急落の一因にも挙げられている。",
+          "why_it_matters": "AI相場の中心企業の経営と対中ビジネスが同時に揺らいでおり、半導体関連が多い日本株にも影響が及びやすい。",
+          "importance": 2,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "Technology.org: Nvidia Stops Shipping Licensed Hopper AI Chips to China, Interim CEO Says",
+              "url": "https://www.technology.org/2026/11/19/nvidia-stops-shipping-hopper-h200-ai-chips-china-kress/"
+            },
+            {
+              "title": "Fox Business: Nvidia halts China AI chip shipments despite US approval, excludes sales from outlook",
+              "url": "https://www.foxbusiness.com/fox-news-tech/nvidia-halts-china-ai-chip-shipments-despite-us-approval"
+            },
+            {
+              "title": "Quartz: Nvidia is stopping AI chip shipments to China after Jensen Huang's exit",
+              "url": "https://qz.com/nvidia-stops-china-ai-chip-shipments-huang-exit-111826"
+            },
+            {
+              "title": "読売新聞（Yahoo!ニュース）: 「ＡＩ業界の中央銀行」エヌビディア、フアン氏退場で巨額投資のあり方が見直される可能性",
+              "url": "https://news.yahoo.co.jp/articles/f63b343f35972a59d01652b06cc571ea53aadaa2"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "【続報】食料品消費税1%法案、与党は会期内成立へ　文科相問題が影",
+          "subcategory": "国内",
+          "summary": "食料品の消費税率を2年間1%に下げる法案は参院で審議が続き、与党は会期内成立を目指す。一方、関芳弘文科相の政治資金パーティー問題で野党6党は問責決議案の提出検討で一致した。",
+          "detail": "**法案の状況**\n- 法案は11月6日に衆院を通過。成立すれば2027年4月1日から2年間、軽減税率対象の飲食料品の税率が8%から1%に下がる。\n- 参院は11日に審議入りし、13日から特別委で実質審議。与党は参院で過半数を持たず、多数派工作を進めている。\n- NHKによると、与党は来月中旬までの会期内に成立させる方針。\n\n**関文科相を巡る問題**\n- 関氏が衆院内規に反して議員会館で政治資金パーティーを開き、省庁職員に説明をさせていたことが判明。\n- 18日の参院特別委では、2024年3月に経済産業省の課長を講師に招き、会費1人9万円のパーティーを開いていたことも自ら明らかにした。\n- 参院の野党6党は説明が不十分なら問責決議案の提出を検討することで一致し、首相の任命責任も追及する構え。\n\n**今後の見通し**\n- 参院で否決された場合は衆院での再可決（与党は衆院で3分の2超）が基本線との見方がある。文科相問題が審議日程に影響するかが焦点。",
+          "why_it_matters": "食料品の消費税が1%になるかは家計に直結し、成立時期や国会運営の行方は年末の政局も左右する。",
+          "importance": 2,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "NHK: 与党 消費税法案の会期内成立を 野党 関文科相への追及強める",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261119de78076"
+            },
+            {
+              "title": "時事通信（Infoseekニュース）: 文科相パーティー、２４年３月も＝会費９万円、野党「問責」検討",
+              "url": "https://news.infoseek.co.jp/article/jiji_2026111800540/"
+            },
+            {
+              "title": "KSB（ANN）: 関文科大臣への問責提出も検討で一致 野党6党",
+              "url": "https://news.ksb.co.jp/ann/article/17061620"
+            },
+            {
+              "title": "JBpress: 参院で消費減税法案が否決されたらどうなるのか？",
+              "url": "https://jbpress.ismedia.jp/articles/-/98090"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "日経平均続伸、419円高の5万9444円　AI関連が主導",
+          "subcategory": "経済・マーケット",
+          "summary": "19日の東京市場で日経平均株価は前日比419円93銭高の5万9444円21銭で取引を終えた。アンソロピック上場への期待からAI関連株が買われ、ソフトバンクグループと東京エレクトロンの2社で約246円押し上げた。",
+          "detail": "**19日の東京市場**\n- 日経平均終値は5万9444円21銭（前日比419円93銭高）で続伸。前日終値は5万9024円28銭。\n- 一時600円を超える上げ幅となったが、利益確定売りで伸び悩んだ。\n- ソフトバンクグループと東京エレクトロンの2銘柄で指数を約246円押し上げ、値がさのAI関連株頼みの上昇だった。\n- TOPIXは3822.47とわずかに下落し、相場全体の広がりは乏しかった。\n\n**背景と今後**\n- 前日の米国市場ではエヌビディア決算後にAI株離れが起き、ダウは561ドル安と下げていたが、東京市場はアンソロピック上場を前にした期待買いが上回った。\n- 上昇は指数寄与の大きい少数銘柄に集中しており、TOPIXが下落した要因の業種別内訳は未確認。\n- 米アンソロピックのIPOへの期待が日本のAI関連株に波及した。\n- ただし同日夜の米国市場ではダウが一時1100ドル超下落しており、20日の東京市場でAI関連株に反動が出るかが焦点（20日の動きは未確認）。",
+          "why_it_matters": "日経平均は6万円目前まで来ているが、上昇が少数のAI関連銘柄に偏っており、米国のAI株動向次第で振れやすい状態にある。",
+          "importance": 1,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "共同通信（Yahoo!ニュース）: 東証終値、419円高",
+              "url": "https://news.yahoo.co.jp/articles/1495e85161a5360220aceb77f1b9ec8392677e69"
+            },
+            {
+              "title": "THE GOLD ONLINE（Yahoo!ニュース）: 日経平均「419.93円高」で続伸…アンソロピックIPOへの期待波及、指数を246円押し上げた〈2社の存在〉",
+              "url": "https://news.yahoo.co.jp/articles/a048beec07a502137f2ec9dafab9a78a6b544425"
+            },
+            {
+              "title": "OANDA: 日経平均サマリー（19日）",
+              "url": "https://www.oanda.jp/lab-education/market_news/mn_1044845_202611191753/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月20日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月20日、金曜日のブリーフィングです。今日は、アンソロピックの過去最大の上場と米中ロの初の3首脳会談、岡山でのポーカー賭博店の摘発、そしてAIの新しいサービスをお届けします。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "大きな話が並びましたね。まずはどこから？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "マーケットからいきましょう。チャットAIのクロードを作るアンソロピック（Anthropic）が、19日にナスダックに上場しました。調達額はスペースXを超えて、過去最大のIPOとされています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "株価はどうなったんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "公開価格の83ドルに対して、初値は34％高い111ドル50セントでした。ただ、その後は売りに押されて、一時90ドル台前半まで下がっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "お祝いムードだけではなかったと。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。同じ日、NYダウは一時1100ドルを超えて下がり、約5カ月ぶりに5万ドルを割り込みました。AI企業が巨額の投資に見合う利益を出せるのか、という不安が広がっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "エヌビディアの経営の混乱も重なっているんですよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。フアン氏の辞任後、暫定CEOのクレス氏が、中国向けのH200という半導体の出荷を止めたと明らかにしました。取締役会はフアン氏を戻さない方針です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本株への影響は？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "19日の日経平均は、上場への期待でAI関連株が買われ、419円高の5万9444円でした。ただ上昇はソフトバンクグループと東京エレクトロンに偏っています。今日の東京市場は、アメリカの急落をどう受け止めるかが焦点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "続いて国際ニュースです。米中ロの首脳がそろったそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "トランプ大統領、習近平（シー・ジンピン）国家主席、プーチン大統領が、中国の深圳（シンセン）で初めて3者で会談し、4項目の平和宣言を出しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "中身はどういうものですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "核のリスクを下げるための対話を始めること、石油製品の供給を増やすこと、国連改革、そして国際刑事裁判所への牽制です。ただ核弾頭を減らす目標や交渉の日程はなく、ウクライナにも触れていません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本はどう反応したんでしょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "高市首相は19日夜、トランプ大統領と電話で話し、日本は国際刑事裁判所を支持してきたという立場を伝えたと説明しています。日中の正式な首脳会談は、見送られる見通しです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国際的な裁判では、大きな判決もありましたね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。国際司法裁判所が、ミャンマーによるロヒンギャへの迫害をジェノサイドと認め、賠償を命じました。国家の行為としてジェノサイドを認めた初めての判断とされ、日本人の岩沢雄司所長が言い渡しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内で気をつけるべきニュースは？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "楽天証券の情報漏えいの続報です。漏れた恐れがあるのは合わせて最大1572万口座で、そのうち約447万口座は年収や資産の情報も含みます。金融庁が19日、報告を命じました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "利用者はどうすればいいですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "楽天を名乗る偽のメールが出回っています。メールのリンクからログインせず、公式アプリから確認してください。国会では、食料品の消費税を2年間1％にする法案について、与党が今の会期中の成立を目指しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "次はポーカーです。今日はどんな話題ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "岡山市北区のポーカー賭博店が摘発され、経営者とディーラー、それに客8人の、合わせて10人が現行犯逮捕されました。客にお金を賭けさせ、手数料の名目でお金を取っていた疑いです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "おととい神戸で大会の主催者が逮捕されたばかりですよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。神戸は風営法の許可の問題でしたが、今回は刑法の賭博罪です。警察は、アミューズメントとして営業する店と、お金を賭けさせる店をはっきり分けて取り締まっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "グローリーアカデミーとしては、何を意識すればいいでしょう。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "こうした報道が続くと、ポーカーは賭博だというイメージが強まりがちです。発信では、お金を賭けない競技としてのポーカーとの違いをはっきり示し、受講生には違法な店に近づかないよう具体的に伝えておくのが大切です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "最後にAIです。新しいモデルも出たんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "グーグルが、Gemini 4 ネオンという中くらいの性能と価格のモデルを出しました。入力100万トークンあたり3ドルで、有料のAI Proでも使えます。教材づくりにAPIを使うなら、比較候補が一つ増えました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "日本で使えるサービスの話はありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "セールスフォースが、商談づくり、顧客対応、社内の問い合わせを受け持つ3種類のAIエージェントを、日本で提供し始めました。無料体験に申し込んだ人への最初のフォローは、同じ考え方で自動化しやすい部分です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "動画や開発の分野ではどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "音楽AIのスノー（Suno）が、曲からミュージックビデオやジャケット画像を作る機能を出しました。解説の音声からショート動画を作る作業にも応用できそうですが、権利の議論もあるので、規約の確認が先です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "またコグニションは、数日から数週間かかる開発を、複数のエージェントに分けて進める仕組みを発表しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、今日のまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。1つ目、アンソロピックが過去最大の上場を果たした一方で、NYダウは急落し、AI相場が続くかどうかが最大の焦点になっていること。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、米中ロが初めて3首脳で会談し、核の対話で一致したものの、具体的な削減目標はないこと。3つ目、岡山でポーカー賭博店が摘発され、賭けない競技と賭博との違いを伝える発信がいっそう大切になっていることです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "楽天証券を使っている人は、偽メールにも注意ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。それでは今日も良い一日を。また明日お会いしましょう。"
+      }
+    ]
+  }
+}

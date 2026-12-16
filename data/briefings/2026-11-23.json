@@ -1,0 +1,461 @@
+{
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T05:55:00+09:00",
+  "headline": "AI株の急落を受け、連休明け24日の東京市場は警戒ムード。COP31は合意なく閉幕し、AIではAnthropic研究者がClaudeと共にリーマン予想の証明を主張した。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Anthropic研究者、Claudeと共にリーマン予想の証明を主張",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Anthropicの研究者レベント・アルポーゲ氏が、Claudeと共同でリーマン予想を証明したと発表した。証明はLeanで書かれた形式証明として公開され、21日にLean FROとMathlibの共同声明が「正しい」と認定した。",
+          "detail": "**背景**\n1859年に提起されたリーマン予想は、数学で最も有名な未解決問題とされてきた。\n\n**何が起きたか**\n- Anthropicのリサーチサイエンティスト、レベント・アルポーゲ氏が11月20日、自身のサイトに4ページのノートを公開し、Claudeの助けを借りて証明を見つけたと主張した。一般化リーマン予想にも拡張できるとしている\n- 論文は出さず、Lean 4のファイル175,187個（14分割のアーカイブ）だけを公開。論文にするのは「slopの茶番」だと述べた\n- 11月21日、Lean FROとMathlibが共同声明を出し、証明の正しさに「完全な確信」を示した。ITmediaは、証明がLeanで1700万行に及ぶと報じている\n- MITのアンドリュー・サザーランド氏は、Claude Codeを使ってLeanコードを独自にコンパイルし検証した\n\n**注意点**\n- Leanが保証するのは、コードが形式化された命題と矛盾しないことまで。その命題が本当にリーマン予想を正しく表しているかは、専門家による確認が続いている\n- 報道によると、Anthropic社としての公式声明は出ていない\n\n**今後の見通し**\n数学界での検証が進むにつれ、「AIと形式検証を組み合わせて研究する」というやり方が他の分野にも広がる可能性がある。",
+          "why_it_matters": "AIの出力を機械的に検証できる仕組み（ここではLean）と組み合わせると、信頼性が大きく上がることを示した事例です。ポーカー教育でも、AIが作った解説をソルバー出力と自動で照合する仕組みにすれば、品質を担保しやすくなります。",
+          "importance": 3,
+          "published": "2026-11-21",
+          "sources": [
+            {
+              "title": "ITmedia NEWS: Anthropicの数学者、「Claude」と共同で「リーマン予想」を証明したと主張 Leanコミュニティが「正しい」と認定",
+              "url": "https://itmedia.co.jp/news/article/2611/22/2000003388"
+            },
+            {
+              "title": "Scientific American: Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+              "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+            },
+            {
+              "title": "The Next Web: Anthropic mathematician says he and Claude proved the Riemann hypothesis",
+              "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean"
+            },
+            {
+              "title": "Startup Fortune: Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic",
+              "url": "https://startupfortune.com/lean-groups-certify-claude-assisted-riemann-hypothesis-proof-from-anthropic/"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Claude、Team/Enterprise向けにPC操作機能をベータ提供",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Anthropicは11月20日、ClaudeがユーザーのPC画面を見て、許可されたデスクトップアプリを操作する「Computer use」のベータ版をTeam・Enterpriseプラン向けに提供開始した。初期設定はオフで、管理者が有効にしてから組織ごとに順次展開される。",
+          "detail": "**背景**\nAnthropicは11月12日に、Google Meetの会議に参加するClaude Meetings（ベータ）を出したばかり。業務用のエージェント機能を相次いで広げている。\n\n**何が起きたか**\n- 11月20日付のリリースノートに「Computer use (beta) for Team and Enterprise plans」が載った\n- 新しいClaude Desktopの画面で動き、Computerアクセスが有効ならWeb版やモバイル版のClaudeからも使える\n- 組織に対しては段階的に展開される\n\n**有効化の手順**\n- OwnerまたはPrimary Ownerが「組織設定 → Capabilities」でChat and Cowork unifiedをオンにし、Claude DesktopのComputer useをオンにする\n- 次に各ユーザーが、使うPCとアカウントごとに「Enable computer use」をオンにする\n- 最新版のClaude Desktopを、Claudeに使わせるPCで開いておく必要がある\n- 操作を許可するアプリは管理者がリストで制御できると報じられている（詳細は未確認）\n\n**今後の見通し**\n同じ時期にGoogleもGeminiのMac版で同様の機能を出しており、「AIがPCを直接操作する」機能の業務向け競争が本格化している。",
+          "why_it_matters": "API連携のないツールでも、生徒管理表への転記や決済画面の確認といった手作業の定型業務をAIに任せられる可能性があります。ただ、権限をどこまで渡すかの線引きが先に必要です。",
+          "importance": 3,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "Claude Help Center: Release notes",
+              "url": "https://support.claude.com/en/articles/12138966-release-notes"
+            },
+            {
+              "title": "Claude Help Center: Set up computer use for Team and Enterprise plans",
+              "url": "https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans"
+            },
+            {
+              "title": "AI Weekly: Claude Computer Use Beta Lands on Team and Enterprise Plans",
+              "url": "https://aiweekly.co/alerts/claude-computer-use-beta-lands-on-team-and-enterprise-plans"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "Google、世界モデルGenie 4をGemini APIで開発者に公開",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Googleは、操作できる3D世界を生成する世界モデル「Genie 4」を、Gemini APIとGoogle AI Studioで開発者に公開した。前日の11月18日には、Project Genieで一部のGoogle AI Ultra契約者向けに提供を始めていた。",
+          "detail": "**背景**\nGenie 4は10月27日に発表されたGoogle DeepMindの世界モデル。11月18日から、Project Genie（ブラウザで動く世界生成のプロトタイプ）で一部のUltra契約者に順次提供されている。\n\n**何が起きたか**（API公開は11月19日。対象期間を11/19まで広げて掲載）\n- Gemini APIのInteractions API（v1beta）と、AI Studioの対話型キャンバスやスターターアプリから使える\n- テキストや参照画像から、720p・24fpsの連続した世界を、同期した音声付きで生成する\n- キーボード操作と途中で入力するテキストで、天候、照明、物体、出来事をリアルタイムに変えられる\n- Project Genie側では、世界を作るエージェントや、共有・リミックス用のギャラリーも追加された\n\n**料金・制約**\n- 有料枠のみとする報道が多く、ストリーミング映像1秒あたり約0.10ドルとの報道もある（公式料金は未確認）\n- 長いセッションでは細部が崩れることがあるとGoogle自身が認めている\n\n**今後の見通し**\nゲーム、トレーニング、シミュレーションなどで試作が進むとみられる。",
+          "why_it_matters": "テキストから「体験できる場面」を作れるため、将来はポーカーテーブルの臨場感を再現した学習教材のような使い方も考えられます。いまはコストが高いため、試作の段階と見るのが妥当です。",
+          "importance": 1,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "Google Blog: Genie 4 now available through the Gemini API",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+            },
+            {
+              "title": "TestingCatalog: Google opens Genie 4 world model to developers in Gemini API",
+              "url": "https://www.testingcatalog.com/google-opens-genie-4-world-model-to-developers-in-gemini-api/"
+            },
+            {
+              "title": "Google Blog: Project Genie update featuring Genie 4",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "Thinking Machines、ノートPCで動く公開モデルを発表",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "Mira Murati氏が率いるThinking Machines Labが、オープンウェイトモデル「Inkling 2 Mini」をApache 2.0ライセンスで公開した。総パラメータは26.4B（1トークンあたりの稼働は3.4B）で、メモリ32GB以上のMacでも動かせるとされる。",
+          "detail": "**何が起きたか**\n- 11月20日、Thinking Machines LabがInkling 2 MiniをHugging Faceで公開した。ライセンスはApache 2.0（別途、利用規約あり）で、リポジトリはゲートなしの公開と報じられている\n\n**仕様**\n- MoE（専門家混合）構成で、総パラメータ26.4B、1トークンあたりの稼働は3.4B。一部の層を繰り返し使う「ループ構造」により、実効的な稼働パラメータは約5.4B相当\n- 入力はテキストと画像、出力はテキスト。コンテキストは100万トークン\n- チェックポイントは約20GBで、32GB以上のMacやNVIDIA DGX Sparkで動くとされる\n- Artificial AnalysisのIntelligence Indexは20\n\n**注意点**\n- ループ構造の詳細は報道によって食い違っている\n- 開発元が示すベンチマークは未確認\n\n**今後の見通し**\n社外にデータを出さずに手元で動かせる、実用的な小型モデルの選択肢が増える。",
+          "why_it_matters": "生徒の個人情報やハンド履歴を外部APIに送らず、手元のMacで要約や分類を回せる選択肢になります。性能は最上位モデルに及ばないため、用途を絞った使い方が向いています。",
+          "importance": 1,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "MLQ.ai: Thinking Machines releases Inkling 2 Mini, an open looped model that runs on a laptop",
+              "url": "https://mlq.ai/news/thinking-machines-releases-inkling-2-mini-an-open-looped-model-that-runs-on-a-laptop/"
+            },
+            {
+              "title": "Let's Data Science: Thinking Machines Lab releases Inkling 2 Mini, an open-weight looped MoE",
+              "url": "https://letsdatascience.com/news/thinking-machines-lab-releases-inkling-2-mini-an-open-weight-170080f4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】連休明け東京市場に警戒、24日の取引再開が焦点",
+          "subcategory": "経済・マーケット",
+          "summary": "日経平均は20日、歴代5番目の下げ幅となる3,007円安の5万6,436円で取引を終えた。その夜の米株急落を受け、24日の取引再開でも下値を探る展開が警戒されている。ドル円は158円台半ばに下げた。",
+          "detail": "**20日の東京市場**\n- 日経平均：前日比3,007.56円安（-5.06％）の56,436.65円で終了。下げ幅は歴代5番目で、4月9日以来の安値水準\n- 週間の下落率は約7.7％\n- アドバンテスト、ソフトバンクグループ、東京エレクトロンの3銘柄で下落幅の約44％を占めたとの分析がある\n\n**週末から連休にかけて**\n- 20日夜の米国市場でナスダックがさらに5％超下落した\n- 日経平均先物の夜間取引は一時54,773円まで下げたと報じられている\n- 23日は勤労感謝の日で休場のため、東京市場は24日（火）に再開する\n\n**為替**\n- ドル円は20日のNY市場で158円54銭で取引を終えた。19日は160円の手前で伸び悩み、為替介入への警戒が上値を抑えた\n- 米国の期待インフレが下振れして利上げ観測がやや後退したことと、リスク回避の円買いが重なった\n- 10月の全国消費者物価指数（生鮮食品を除く）は前年比2.2％上昇で、市場予想をやや下回った\n\n**見通し**\nFRBの12月利上げ観測によるドル買いと、160円手前での介入警戒の綱引きが続く見込み。",
+          "why_it_matters": "連休明けの24日は、日本株がさらに下げて始まる可能性がある。為替介入が意識される160円水準とあわせて、資産運用や企業業績の見通しに関わる。",
+          "importance": 3,
+          "published": "2026-11-21",
+          "sources": [
+            {
+              "title": "OANDA証券: 日経平均が1日で3,008円安、AI・半導体株に何が起きている？",
+              "url": "https://www.oanda.jp/lab-education/market_news/20261120_nikkei_3000_drop/"
+            },
+            {
+              "title": "FNNプライムオンライン（Yahoo!ニュース）: 連休明けの東京市場は下値探る展開か アンソロピック株急落",
+              "url": "https://news.yahoo.co.jp/articles/e20e8001ceb0ee7c938323b7c347f75531ac4a6c"
+            },
+            {
+              "title": "株探: 為替週間見通し：伸び悩みか、米利上げ期待も為替介入への警戒が重し",
+              "url": "https://s.kabutan.jp/news/n202611210232/"
+            },
+            {
+              "title": "ロイター（ニューズウィーク日本版）: 全国コアCPI、10月は＋2.2％",
+              "url": "https://www.newsweekjapan.jp/articles/-/340767"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "【続報】COP31が合意なく閉幕、化石燃料めぐる対立で",
+          "subcategory": "国際",
+          "summary": "トルコ・アンタルヤで開かれた国連気候変動会議COP31は、会期を2日延長したものの全体合意をまとめられずに22日閉幕した。合意なしで終わるのは2009年以来で、グテーレス国連事務総長は「深く失望」と述べた。",
+          "detail": "**何が起きたか**\nCOP31は11月22日、包括的な合意文書を採択できないまま閉幕した。\n- 会期は予定より2日延長され、史上最長の会議になったと報じられている\n- 合意なしで終わるのは2009年のコペンハーゲン会議以来\n\n**対立の構図**\n- EU：化石燃料からの「移行」を明記しない文書は受け入れられないと主張\n- サウジアラビア、ロシア、インド：化石燃料の段階的削減は自国経済へのリスクになるとして反対\n- 途上国向けの気候資金も主要な争点になった\n\n**一部合意したもの**\n- 「公正な移行」の仕組みに労働者や地域社会がどう関わるかについては合意した\n- 気候資金の検証の次の段階でも合意した\n- COP28（ドバイ）で決めた「化石燃料からの移行」の合意は引き続き有効\n\n**今後**\n議長を務めたオーストラリアのボーエン氏も「非常に残念」と述べた。各国の削減目標の引き上げや資金の議論は次回会合に持ち越される。",
+          "why_it_matters": "脱炭素をめぐる国際協調が後退したことを示す結果になった。日本のエネルギー政策や、企業の脱炭素投資の判断にも影響しうる。",
+          "importance": 3,
+          "published": "2026-11-22",
+          "sources": [
+            {
+              "title": "UN News: COP31 ends without climate pact as UN chief warns there is 'no ambiguity in the science'",
+              "url": "https://news.un.org/en/story/2026/11/1168855"
+            },
+            {
+              "title": "CNN: Global climate summit collapses as countries fail to agree on moving away from fossil fuels",
+              "url": "https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure"
+            },
+            {
+              "title": "NPR: Climate change talks fall apart in final hours over fossil fuels",
+              "url": "https://www.npr.org/2026/11/22/nx-s1-6046195/cop31-climate-talks-close-disappointment"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "【続報】イランがバーレーン攻撃、米は「恒久的」核合意を模索",
+          "subcategory": "国際",
+          "summary": "イラン革命防衛隊は21日、バーレーンにある米軍のパトリオット・レーダー2基を攻撃したと主張した。バーレーン側は、被害を受けたのは民間の工業施設で2人が負傷したと反論している。トランプ米大統領は、後の政権が覆せない「恒久的」な核合意を目指すと述べた。",
+          "detail": "**バーレーンへの攻撃**\n- イラン革命防衛隊（IRGC）は11月21日、ミサイルとドローンでバーレーンのリファとアワリの米軍拠点を攻撃し、パトリオット防空システムのレーダー2基を破壊したと主張した\n- 理由として、米軍の無人機による領空侵犯や、ホルムズ海峡のヘンガム島のレーダー施設への攻撃を挙げた\n- バーレーン外務省は、攻撃されたのは民間の工業施設で火災が起き2人が負傷したと発表し、イラン側の説明を否定した。被害の実態は**未確認**\n- 13日にもイランが同様の主張をしたが、米中央軍はレーダーが被弾したことを否定していた\n\n**米国の姿勢**\n- トランプ大統領はFOXニュースのインタビューで、将来の政権が覆せない「恒久的」な核合意を望むと述べた\n- 交渉は、制裁、凍結資産、ホルムズ海峡をめぐるイラン側の要求で行き詰まっていると報じられている\n- CBSは、次の判断は2027年になる可能性があると伝えた\n\n**見通し**\nイランの最高安全保障委員会は、自国施設が攻撃されればイスラエルのインフラに報復すると警告している。中東情勢の緊張が続いている。",
+          "why_it_matters": "ペルシャ湾周辺の軍事的な緊張は、原油価格やホルムズ海峡の航行に直結する。原油の多くを中東に頼る日本のエネルギー価格にも影響する。",
+          "importance": 2,
+          "published": "2026-11-22",
+          "sources": [
+            {
+              "title": "The National: Two injured, one critically, in Iranian attack on industrial plant in Bahrain",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/11/22/two-injured-one-critically-in-iranian-attack-on-industrial-plant-in-bahrain/"
+            },
+            {
+              "title": "TRT World: Iran says struck US Patriot radars in Bahrain; Manama says attack hit civilian industrial site",
+              "url": "https://www.trtworld.com/article/1b7ac3dfdb5e"
+            },
+            {
+              "title": "CBS News: Trump says he wants \"permanent\" deal with Iran; warns next move may not come until 2027",
+              "url": "https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "福島・北塩原村が大雪で孤立続く、日本海側は土砂災害に警戒",
+          "subcategory": "国内",
+          "summary": "20日からの大雪で倒木が相次ぎ、福島県北塩原村（裏磐梯）では国道が通行止めになり、500世帯余りと宿泊客450人以上が孤立している。22日に緊急車両は通れるようになったが、一般車両の通行再開の見通しは立っていない。",
+          "detail": "**被害の状況**\n- 福島県北塩原村では20日からの大雪で倒木が相次ぎ、国道459号などが通行止めになった\n- 514世帯948人と、450人以上の宿泊客が孤立していると報じられている（初期の報道では約370世帯）\n- 停電も続き、村は豪雪災害対策本部を設置した\n- 22日に国道459号と県道の一部で1車線分の除雪が進み、緊急車両は通れるようになった。一般車両の通行再開の見通しは立っていない\n\n**周辺地域**\n- 日本海側を中心に雨や雪が続き、新潟県では土砂災害への厳重な警戒が呼びかけられた\n- 天候不良で、福島市や長野市などの一部地域で携帯電話がつながりにくくなった（ソフトバンク発表）\n\n**今後**\n連休明けにかけて、除雪の進み具合や停電の復旧、宿泊客の移動手段の確保が焦点になる。11月としては早い時期の本格的な雪害で、冬に向けた備えも課題になる。",
+          "why_it_matters": "初冬の大雪で孤立や停電が起きた。観光地の被害で、雪の地域への移動や物流に影響が出る可能性がある。",
+          "importance": 2,
+          "published": "2026-11-22",
+          "sources": [
+            {
+              "title": "新潟日報: 千人超孤立の福島県北塩原村、一般車両の通行再開は見通し立たず",
+              "url": "https://www.niigata-nippo.co.jp/articles/-/947652"
+            },
+            {
+              "title": "tenki.jp（FNN）: 福島・北塩原村で514世帯が孤立 大雪で国道通行止めに 宿泊客450人超も足止め",
+              "url": "https://tenki.jp/news/fnn/3f823d9b-8aea-4111-80a6-42a0f41f8ecf.html"
+            },
+            {
+              "title": "KSB（ANN）: 福島・北塩原村 住民や宿泊客の孤立状態続く 大雪で倒木相次ぎ",
+              "url": "https://news.ksb.co.jp/ann/article/17071899"
+            },
+            {
+              "title": "ソフトバンク: 天候不良の影響により携帯電話サービスがご利用できない状況について",
+              "url": "https://www.softbank.jp/mobile/info/personal/important/20261121-01/"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "【続報】関文科相のパーティー問題、玉木氏「問責に値」",
+          "subcategory": "国内",
+          "summary": "関芳弘文部科学相が政治資金パーティーに官僚を呼び、企業関係者に政策を説明させていた問題で、国民民主党の玉木代表は22日、参院での問責決議案に値すると述べた。消費税減税法案の審議への影響も指摘され、国会運営の火種になっている。",
+          "detail": "**問題の内容**\n- 関文科相が、自身の政治資金パーティーに文科省の官僚を呼び、企業関係者に政策を説明させていたことが問題になっている\n- 関氏は当初、官僚を呼んだのは2回と説明していたが、20日夜に別に3回あったことを明らかにした\n\n**各党の反応**\n- 国民民主党の玉木代表は「参院への問責決議案提出に値する」と述べた。国会での説明を「虚偽答弁」と批判した\n- 玉木氏は、消費税減税関連法案などに影響が出ないよう、関氏自身が進退を判断すべき時だと述べた\n- 立憲民主党の幹事長は、高市首相の任命責任を指摘した\n- 木原官房長官は「本人の説明が重要。人事は総理が決めること」と述べた\n- 自民党内からも辞任を求める声が出ていると報じられている\n\n**国会日程への影響**\n- 食料品の消費税率を8％から1％に下げる法案は、参院の特別委員会で審議中で、会期末の12月12日までの成立を目指している\n- 参院では与党が過半数に届かず、野党の協力が成立の鍵になる\n- 衆院の定数を31削減する法案も、与党が月内の衆院通過を目指しており、24日に参考人質疑が予定されている",
+          "why_it_matters": "閣僚の進退問題が長引けば、消費税減税法案などの重要法案の審議日程に響く。参院で過半数を持たない与党にとって、法案成立の不確実性が高まる。",
+          "importance": 2,
+          "published": "2026-11-22",
+          "sources": [
+            {
+              "title": "時事ドットコム: 玉木氏、文科相は「問責に値」 立民幹事長、高市首相の任命責任指摘",
+              "url": "https://www.jiji.com/jc/article?k=2026112200094&g=pol"
+            },
+            {
+              "title": "共同通信（Yahoo!ニュース）: 玉木氏「文科相問責に値」 パーティー問題巡り",
+              "url": "https://news.yahoo.co.jp/articles/1c56a38221e2635b6e078e8c6df5d0140acf6f8a"
+            },
+            {
+              "title": "日本経済新聞: 消費税減税法案が参院審議入り 給付の制度設計など、特別委で議論へ",
+              "url": "https://www.nikkei.com/article/DGXZQOUA110C40R11C26A1000000/"
+            },
+            {
+              "title": "NHK: 衆議院議員の定数削減法案 今国会成立へ早期の衆院通過目指す 自民・維新幹部",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261116de76590"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "デンマーク、ロシアの暗殺計画を阻止と発表 EUにビザ停止を提案",
+          "subcategory": "国際",
+          "summary": "デンマークは、ウクライナ系米国人ラッパーを狙ったロシア情報機関による暗殺計画を阻止したとして、ロシアの国防武官を追放した。さらにEU全体でロシア人への観光ビザ発給を止めるよう加盟国に提案した。",
+          "detail": "**何が起きたか**\n- デンマークの情報機関は、9月25日に予定されていたコンサートを前に、ウクライナ系米国人ラッパー「Kyivstoner」を狙った暗殺計画を阻止したと発表した。ロシア情報機関の関与があったとしている\n- 容疑者2人はコペンハーゲン北部ヘレルプで車の中にいたところを逮捕された。2人は容疑を否認している\n- ラスムセン外相は、ロシアの国防武官を追放すると表明し、ロシア大使を呼び出した\n- 在コペンハーゲンのロシア大使館は「証拠がない」と反発している\n\n**EUへの提案**\n- デンマークは加盟国への文書で、ロシア国民への観光ビザ発給の停止を提案した\n- 生体情報のないロシアのパスポートを、シェンゲン圏全体で認めない措置も求めた\n- 提案は週明けにブリュッセルで開かれるEU大使級会合で示される予定\n- 欧州委員会は対ロシア制裁の第22弾を近く示すとされる\n\n**背景**\nウクライナの和平交渉は、米国が仲介した11月のアブダビ協議でも、捕虜交換で合意した以外に大きな進展がなかった。欧州ではロシアによる破壊工作への警戒が強まっている。",
+          "why_it_matters": "ロシアが欧州で行っているとされる「ハイブリッド攻撃」への対抗措置が強まる流れを示している。EUの対ロシア制裁や欧州の安全保障環境の変化につながりうる。",
+          "importance": 1,
+          "published": "2026-11-21",
+          "sources": [
+            {
+              "title": "US News（Reuters）: Exclusive-Denmark Pushes EU to Tighten Travel Curbs on Russians After Foiled Plot",
+              "url": "https://www.usnews.com/news/world/articles/2026-11-21/exclusive-denmark-pushes-eu-to-tighten-curbs-on-russians-after-foiled-plot-message-to-member-states-shows"
+            },
+            {
+              "title": "The Copenhagen Post: Denmark expels Russian diplomat over alleged assassination plot targeting Ukrainian rapper",
+              "url": "https://cphpost.dk/2026-11-21/news/round-up/denmark-expels-russian-diplomat-over-alleged-assassination-plot-targeting-ukrainian-rapper/"
+            },
+            {
+              "title": "Kyiv Independent: Denmark calls for EU-wide travel restrictions on Russians following foiled assassination plot",
+              "url": "https://kyivindependent.com/denmark-calls-for-eu-wide-travel-restrictions-on-russians-following-foiled-assassination-plot/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月23日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月23日、勤労感謝の日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。祝日ですけど、ニュースは盛りだくさんみたいですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。今日は、連休明けの東京市場の見通し、気候変動会議の決裂、中東情勢、そしてAIではリーマン予想の証明と、パソコン操作機能の広がりを取り上げます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずはマーケットからですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "金曜20日の日経平均は3007円下げ、5万6436円で終わりました。下げ幅は歴代5番目です。その夜にはアメリカのナスダックも5％以上下がりました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "昨日もお伝えした急落ですよね。何か新しい動きはありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は祝日で東京市場はお休みです。夜間の取引では日経平均の先物が一時5万4773円まで下げたと報じられていて、24日の取引再開でも下値を探る展開が警戒されています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、明日の朝は株価の動きに要注意、ということですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。ドル円は158円台半ばです。160円の手前では為替介入への警戒が続き、アメリカの利上げ観測との綱引きになっています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "10月の全国の消費者物価は、生鮮食品を除いて前の年より2.2％上がり、予想をやや下回りました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "次は国際ニュースです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "トルコで開かれていた国連の気候変動会議、コップ・サーティーワンが、全体の合意をまとめられないまま22日に閉幕しました。会期を2日延ばしても決まらず、合意なしで終わるのは2009年以来です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "何で揉めたんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "化石燃料です。EUは化石燃料からの移行を文書に書くよう求め、サウジアラビアやロシア、インドが反対しました。国連のグテーレス事務総長は深く失望したと述べています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "脱炭素の国際協調が一歩後退した、と。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。中東では、イランがバーレーンにある米軍のレーダーを攻撃したと主張し、バーレーン側は民間の工場が被害を受け2人がけがをしたと反論しています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "トランプ大統領は、後の政権が覆せない恒久的な核合意を目指すと話していますが、交渉は行き詰まっています。原油価格に響きうる動きです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ヨーロッパでも何かありましたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "デンマークが、ロシアの情報機関によるウクライナ系の歌手の暗殺計画を阻止したとして、ロシアの国防武官を追放しました。EU全体でロシア人への観光ビザを止めるよう提案もしています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "国内はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "福島県の北塩原村、裏磐梯で、大雪による倒木で国道が通行止めになり、500世帯以上と宿泊客450人以上が孤立しています。緊急車両は通れるようになりましたが、一般車両の再開は見通しが立っていません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "11月で、もう雪の被害ですか。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "国会では、関文部科学大臣が自分の政治資金パーティーに官僚を呼んでいた問題で、国民民主党の玉木代表が問責に値すると発言しました。消費税減税法案の審議日程に響くかが焦点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカーの話題はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、ここ数日お伝えしてきた神戸や新宿、岡山の摘発以降、大きな新しいニュースはありませんでした。年末のJOPT東京に向けて、サテライトの情報などを引き続き見ていきます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では最後にAIです。リーマン予想って、あの数学の超難問ですよね？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。アンソロピックの研究者、レベント・アルポーゲさんが、AIのクロードと一緒にリーマン予想を証明したと発表しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "本当ですか！どうやって正しいと確かめるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "証明を、リーンという、コンピューターが一行ずつチェックできる形式で公開したんです。21日には、リーンの開発団体などが正しいとする共同声明を出しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "一言でいうと？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "AIの出力を機械で検証できる仕組みと組み合わせると、信頼性が一気に上がる、ということです。ただ、問題の書き方そのものが正しいかの確認は続いています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ポーカー教育でも、AIが作った解説をソルバーの結果と自動で照らし合わせる、といった応用が考えられます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ほかにはどんな発表がありましたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アンソロピックは、クロードがパソコンの画面を見てアプリを操作する機能を、法人向けプランでベータ提供し始めました。管理者が有効にしてから使う仕組みです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "便利そうですけど、ちょっと怖くもありますね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そこが大事な点です。どのアプリを触らせるか、権限の線引きを先に決めておく必要があります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "グーグルは、操作できる3Dの世界を作る世界モデル、ジーニー・フォーを開発者向けに公開しました。シンキング・マシーンズ・ラボは、ノートパソコンでも動く公開モデルを出しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "手元のパソコンで動くなら、個人情報を外に出さずに使えそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "では、今日これだけ覚えておけばOKの3点です。1つ目、AI株の急落を受けて、連休明け24日の東京市場は警戒が必要です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "2つ目は？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、COP31が合意なしで閉幕し、脱炭素の国際協調が後退しました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "3つ目、AIは検証できる仕組みと組み合わせると強く、パソコンを操作する新しい段階にも入りつつあります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "よく分かりました。ありがとうございました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日も良い一日を。デイリーブリーフィングでした。"
+      }
+    ]
+  }
+}

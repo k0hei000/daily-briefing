@@ -303,7 +303,7 @@ const BRIEFINGS = /*__DATA__*/[];
   const impBar = (n) => `<span class="imp" title="重要度 ${n}/3">${[1, 2, 3].map((i) => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`;
 
   function renderDateNav() {
-    $("dateSel").innerHTML = days.map((d, i) => `<option value="${i}">${esc(fmtDate(d.date))}</option>`).join("");
+    $("dateSel").innerHTML = days.map((d, i) => `<option value="${i}">${esc(d.title || fmtDate(d.date))}</option>`).join("");
     $("dateSel").value = String(dayIdx);
     $("prevDay").disabled = dayIdx >= days.length - 1;
     $("nextDay").disabled = dayIdx <= 0;
@@ -313,8 +313,8 @@ const BRIEFINGS = /*__DATA__*/[];
     const day = days[dayIdx];
     renderDateNav();
     if (!day) { $("dateTitle").textContent = "まだブリーフィングがありません"; return; }
-    $("dateTitle").textContent = fmtDate(day.date);
-    $("headline").textContent = day.headline || "";
+    $("dateTitle").textContent = day.title || fmtDate(day.date);
+    $("headline").textContent = (day.period ? `対象期間: ${day.period}。` : "") + (day.headline || "");
 
     const topics = day.topics || [];
     if (filter !== "all" && !topics.some((t) => t.id === filter)) filter = "all";
@@ -331,7 +331,7 @@ const BRIEFINGS = /*__DATA__*/[];
         const idx = flat.push({ topic: t, item: it }) - 1;
         const read = readSet.has(keyOf(day, it));
         return `<button class="card${read ? " read" : ""}" type="button" data-i="${idx}" style="--c:${esc(t.color)}">
-          <div class="meta">${impBar(it.importance || 1)}${it.subcategory ? `<span class="tag">${esc(it.subcategory)}</span>` : ""}${it.published ? `<span>${esc(it.published)}</span>` : ""}</div>
+          <div class="meta">${impBar(it.importance || 1)}${it.subcategory ? `<span class="tag">${esc(it.subcategory)}</span>` : ""}${it.published ? `<span>${esc(it.published)}</span>` : ""}${it.briefing_date ? `<span>${esc(it.briefing_date)}号</span>` : ""}</div>
           <h3>${esc(it.title)}</h3>
           <p>${esc(it.summary)}</p>
           <span class="more">詳細を読む →</span>
@@ -355,7 +355,7 @@ const BRIEFINGS = /*__DATA__*/[];
     const { topic, item } = flat[i];
     const day = days[dayIdx];
     $("sheet").style.setProperty("--c", topic.color);
-    $("sMeta").innerHTML = `<span class="tag" style="background:${esc(topic.color)};color:#fff">${esc(topic.name)}</span>${item.subcategory ? `<span class="tag">${esc(item.subcategory)}</span>` : ""}${impBar(item.importance || 1)}${item.published ? `<span>${esc(item.published)}</span>` : ""}`;
+    $("sMeta").innerHTML = `<span class="tag" style="background:${esc(topic.color)};color:#fff">${esc(topic.name)}</span>${item.subcategory ? `<span class="tag">${esc(item.subcategory)}</span>` : ""}${impBar(item.importance || 1)}${item.published ? `<span>${esc(item.published)}</span>` : ""}${item.briefing_date ? `<span>${esc(item.briefing_date)}号</span>` : ""}`;
     $("sTitle").textContent = item.title;
     $("sWhy").innerHTML = item.why_it_matters ? `<b>なぜ重要か</b>${esc(item.why_it_matters)}` : "";
     $("sWhy").style.display = item.why_it_matters ? "" : "none";
@@ -394,7 +394,7 @@ const BRIEFINGS = /*__DATA__*/[];
     const p = day.podcast || {};
     script = Array.isArray(p.script) ? p.script : [];
     line = 0;
-    $("pTitle").textContent = p.title || `${fmtDate(day.date)}のブリーフィング`;
+    $("pTitle").textContent = p.title || `${day.title || fmtDate(day.date)}のブリーフィング`;
     $("tList").innerHTML = script.map((s, i) => `<li data-l="${i}"><b>${esc(s.speaker || "")}</b><span>${esc(s.text)}</span></li>`).join("");
     $("pLine").textContent = !synth ? "このブラウザは読み上げに対応していません（台本は読めます）"
       : script.length ? `約${p.duration_min || Math.max(1, Math.round(script.reduce((n, s) => n + s.text.length, 0) / 330))}分・${script.length}セリフ` : "今日のポッドキャスト台本はありません";

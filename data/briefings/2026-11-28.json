@@ -1,0 +1,529 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T05:50:37+09:00",
+  "headline": "関文科相の問責決議案は4票差で否決され、食料品の消費税減税法案の審議は12月2日に再開へ。東京都区部の物価は補助終了で2.9%に加速し、日経平均は1211円高と大きく戻した。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "米感謝祭のEC、AI経由の流入が前年比162%増",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Adobeの集計で、2026年の米感謝祭当日のオンライン支出は過去最高の71億ドル（前年比10.4%増）になった。AIアシスタント経由で小売サイトに来た訪問は約162%増え、ほかの経路より購入率が74%高かったと報じられている。",
+          "detail": "**背景**\n- Adobeは、今年のホリデー商戦でAI経由のトラフィックが感謝祭当日に前年比159%、ブラックフライデーに95%、サイバーマンデーに88%伸びると予測していた。\n- 11月22日時点で、シーズン累計のAI経由流入は前年比127%増だった。\n\n**何が起きたか**\n- 感謝祭当日（11月26日）の米国オンライン支出は71億ドル。前年比10.4%増で、Adobe自身の予測69億ドルを上回った。\n- モバイル経由の支出比率は過去最高の63.2%。\n- AI経由の小売サイト流入は約162%増と、予測の159%を上回った。\n- AI経由の訪問者は、他の流入元より購入率が74%高い。訪問あたり売上が92%高いとする報道もあるが、これは二次情報のみで**未確認**。\n\n**見通し**\n- ブラックフライデーからサイバーマンデーまでの実績が続けて公表される見込み。AIで「調べる」役割が定着する一方、決済は人が行う構図だと分析されている。",
+          "why_it_matters": "検索エンジンに加えて、生成AIからの送客が「質の高い流入」として数字に表れ始めた。自社ECや店舗サイトでも、AIに正しく参照される商品情報・構造化データの整備（いわゆるAI検索対策）とAI経由流入の計測を、今すぐ検討する価値がある。",
+          "importance": 3,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "TipRanks (The Fly): Adobe data shows AI traffic soaring as Thanksgiving online sales reach $7.1B",
+              "url": "https://www.tipranks.com/news/the-fly/adobe-data-shows-ai-traffic-soaring-as-thanksgiving-online-sales-reach-7-1b-thefly-news"
+            },
+            {
+              "title": "Pomegra: Adobe: Thanksgiving Online Sales Hit Record $7.1B in 2026",
+              "url": "https://pomegra.io/news/adobe-thanksgiving-online-sales-hit-record-71b-in-2026"
+            },
+            {
+              "title": "shashi.co: Adobe Thanksgiving Data Shows AI Traffic Up 162% and Converting 74% Better",
+              "url": "https://www.shashi.co/2026/11/adobe-thanksgiving-data-shows-ai.html"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "Anthropic、Claudeで基幹APIをRustへ全面移行",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Anthropicは、Claude APIの中核であるMessages APIをPythonからRustへ移行した経緯を技術ブログで公開した。コードの多くをClaudeが書き、エージェントのチームが新旧の挙動差を検証したという。",
+          "detail": "**背景**\n- Messages APIは、Claude APIへのすべての呼び出しを受けるエンドポイントで、もとはPythonのモノリスだった。\n- 先に、出力パース部分だけをRust化してPythonから呼ぶ方式を試したが、CPU削減は8〜10%にとどまった。そこで全面的な書き換えに切り替えた。\n\n**何が起きたか（11月25日公開のブログ）**\n- コアのリクエスト処理の初版は、Claudeが約1週間で書いたと報じられている。\n- 稼働中のPython版を「正解」として出力を比較し、Claudeエージェントのチームが差分を突き止めて修正した。\n- 報道によると、リクエストあたりのCPUは約70%減、メモリは80%以上減。Claude Codeのリクエストでは、最初のトークンが返るまでの時間の中央値が約20%短縮した。\n- サービスは一度も停止せず、機能開発も並行して続けた。\n\n**注意点**\n- 以前のポッドキャストではCPU削減を「40〜50%（概算）」と話していたという報道もあり、数値には幅がある（**未確認**）。\n- 「Claudeがマージ済みコードの80%超を書いている」という数字は全社の値で、今回の移行に限ったものではない。",
+          "why_it_matters": "AIにコードを書かせる段階から、「旧システムを正解にしてAIエージェントに差分検証をさせる」段階に進んだ実例と言える。レガシー刷新や言語移行を抱える企業には、シャドートラフィックで比較する手順を含めてそのまま参考にできる。",
+          "importance": 3,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "Let's Data Science: How Anthropic Moved Its Messages API From Python to Rust",
+              "url": "https://letsdatascience.com/blog/claude-rewrote-anthropic-api-in-rust-checking-took-months"
+            },
+            {
+              "title": "madrobot.blog: Claude rewrote Anthropic's Messages API in Rust, cutting CPU 70%",
+              "url": "https://madrobot.blog/2026/11/25/claude-rewrote-messages-api-rust/"
+            },
+            {
+              "title": "explainx.ai: Anthropic Messages API Rust rewrite - claimed vs verified",
+              "url": "https://explainx.ai/blog/anthropic-messages-api-rust-rewrite-claude-wrote-code-cpu-40-50-percent-claimed-vs-verified-2026"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "OpenAI、処理中も中身を守る「Private Inference」を試験提供",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIは、コンフィデンシャル・コンピューティングで推論中のプロンプトと応答を保護する「Private Inference」のアルファ版を、一部の法人顧客で試験提供し始めた。保存後のデータを扱うゼロデータ保持（ZDR）と組み合わせる「Private Intelligence」の一部として位置付けている。",
+          "detail": "**背景**\n- 機密データを扱う企業にとって、AI事業者側から推論中のデータが見えるかどうかは導入の大きな障壁になっている。\n- OpenAIは、ZDRなどとあわせて「Private Intelligence」として法人向けのデータ管理機能を打ち出していた。\n\n**何が起きたか**\n- サム・アルトマン氏が11月25日にXで、少数の顧客とPrivate Inferenceのテストを始めたと明らかにした。\n- 製品ページの表記は「Alpha」で、「API Preview」として案内されている。\n- 対象顧客は、指定地域でのデータ保存や、米国・欧州でのリージョン内GPU推論を選べると報じられている。\n- 関心のある組織は登録でき、対象の拡大は確保中のコンフィデンシャル・コンピューティング容量次第とされる。\n\n**未確定の点**\n- 一般提供の時期、料金、対応モデル、性能オーバーヘッド、アテステーション（実行環境の正当性を検証する仕組み）の詳細は公表されていない（**未確認**）。",
+          "why_it_matters": "顧客情報・医療・金融など「社外のAIに出せない」データを、クラウドの最先端モデルで扱える道が開けつつある。規制業種で生成AIの適用範囲を広げたい企業は、ZDRとあわせて評価対象に入れておきたい。",
+          "importance": 2,
+          "published": "2026-11-25",
+          "sources": [
+            {
+              "title": "Unite.AI: OpenAI Begins Limited Customer Trials of Alpha Private Inference",
+              "url": "https://www.unite.ai/openai-begins-limited-customer-trials-of-alpha-private-inference/"
+            },
+            {
+              "title": "Sulat AI & Tech News: OpenAI tests Private Inference, a sealed prompt while the model runs",
+              "url": "https://news.sulat.com/2026/11/26/openai-private-inference/"
+            },
+            {
+              "title": "i10X News: OpenAI Private Inference Alpha: What It Covers and What Not",
+              "url": "https://i10x.ai/news/openai-private-inference-alpha-confidential-computing-what-it-covers"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "GMO、教室運営SaaSをAIから操作できるMCPを提供",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "GMOメディアは11月26日、学習塾・習い事教室向けの業務管理システム「コエテコマネージャー byGMO」で、ClaudeなどのAIから操作できるMCPサーバー（ベータ版）の提供を始めた。管理画面内のAIエージェント（ベータ版）も同時に開始した。",
+          "detail": "**背景**\n- 同社は2026年4月にAI連携用のパブリックAPIを公開しており、今回のMCP対応はその延長にある。\n- MCP（Model Context Protocol）は、AIと外部サービスをつなぐ共通規格。\n\n**何が起きたか**\n- MCPに対応したClaudeなどの外部AIツールから、お知らせや授業記録の下書きを作ったり、過去の授業記録を確認・要約したりできる。\n- 契約者は追加料金なしで使えるが、外部AIツールとの接続設定が必要。\n- AIからの操作にもスタッフ本人のアクセス権限が適用される。APIキーはスタッフごとに発行・停止でき、操作は記録される。\n- 管理画面のチャットでお知らせ文の作成などを頼めるAIエージェントも提供する。スタッフが確認・修正してから下書きとして保存する流れ。\n- 通学型スクール向け業務管理システムとしては「業界初」と主張している（国内36サービスとの比較による自社調べ）。",
+          "why_it_matters": "中小規模の業界特化SaaSでも、「自社でAIを作る」のではなく「MCPで外部AIの手足になる」形で、低コストにAI対応できる好例。権限の引き継ぎ・キーの個別管理・操作ログという設計は、自社サービスをAI対応するときのチェックリストとしてそのまま使える。",
+          "importance": 2,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "GMOインターネットグループ: 業界初、「コエテコマネージャー byGMO」がAIから教室・スクール運営システムを操作できるMCPサーバーの提供を開始",
+              "url": "https://group.gmo/news/article/10276/"
+            },
+            {
+              "title": "PR TIMES: 業界初、「コエテコマネージャー byGMO」がAIから教室・スクール運営システムを操作できるMCPサーバーの提供を開始",
+              "url": "https://prtimes.jp/main/html/rd/p/000005615.000000136.html"
+            },
+            {
+              "title": "ICT教育ニュース: コエテコマネージャー byGMO、AIから教室・スクール運営システムを操作できるMCPサーバー提供開始",
+              "url": "https://ict-enews.net/2026/11/27gmo-5/"
+            }
+          ]
+        },
+        {
+          "id": "ai-5",
+          "title": "ツイキャス、推しの配信者と話せるAIチャット「IF」開始",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "ライブ配信「ツイキャス」を運営するモイは、配信者の個性をもとにしたAIキャラクターと1対1でチャットできる新サービス「ツイキャスIF」を始めた。過去の配信データを使う配信者AIチャットの特許出願も完了したと発表した。",
+          "detail": "**背景**\n- ライブ配信では、配信していない時間にファンとの接点を保つことが収益化の課題になっている。\n- モイは、過去のライブ配信データを活用した「配信者AIチャット」の特許出願を完了したと11月26日に適時開示した。\n\n**何が起きたか**\n- 新サービス「ツイキャスIF」では、参加配信者の個性をもとにした「IFキャラクター」（AIキャラクター）と、リスナーが好きなタイミングで1対1のチャットを楽しめる。\n- 先行参加メンバーのIFキャラクターを公開中で、一部の機能は有料。\n- 公式は、ライブ配信・視聴用サーバーへの負荷は増えず、別途進めている障害の復旧対応にも影響しないと説明している。\n\n**見通し**\n- 参加配信者の拡大や、配信者への収益分配の仕組みなどの詳細は今回の情報からは読み取れない（**未確認**）。",
+          "why_it_matters": "手元にある過去データ（配信アーカイブ）をAIキャラクター化し、新しい有料接点にする事例。動画・講座・接客ログなど、自社に眠る「人の個性が乗ったデータ」を同じように活用できないか検討する価値がある。",
+          "importance": 2,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "ザイ・オンライン（FISCO）: モイ---反落、配信者AIチャットに関する特許出願完了と新サービス「ツイキャスIF」提供開始を発表",
+              "url": "https://diamond.jp/zai/articles/-/1076189"
+            },
+            {
+              "title": "日経会社情報DIGITAL: モイ[5031] 過去のライブ配信データを活用した配信者AIチャットに関する特許出願完了および新サービス「ツイキャスIF」提供開始のお知らせ",
+              "url": "https://www.nikkei.com/nkd/disclosure/tdnr/20261126586634/"
+            },
+            {
+              "title": "ツイキャス公式 (X): ツイキャス内に新サービス『ツイキャスIF』が誕生",
+              "url": "https://x.com/twitcasting_jp/status/2125837656634573165"
+            }
+          ]
+        },
+        {
+          "id": "ai-6",
+          "title": "【続報】GPT-6.2の使用量を過少計上、OpenAIがリセットで対応",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIは、GPT-6.2 AstraとSolの公開当初、課金処理の誤りで多くのユーザーの使用量を少なく計上していたと明らかにした。すでに使った超過分は請求せず、対象の契約者には使用枠を無料でリセットするという。",
+          "detail": "**背景**\n- OpenAIは11月17日にGPT-6.2 AstraとSolを公開し、ChatGPTでの提供を順次広げてきた。\n- 公開後、ユーザーから「使用上限に早く達するようになった」という声が出ていた。\n\n**何が起きたか**\n- OpenAIによると、課金（使用量の計上）の誤りで、Astra・Solのユーザーの多くについて公開当初の使用量を実際より少なく見積もっていた。いわば使用量が「割り引かれていた」状態で、修正後は上限に早く達するように感じられる。\n- 他のモデルには影響しない。\n- すでに使った超過分は請求しない。\n- 対象の契約者には、使用枠を無料でリセットする。\n\n**注意点**\n- リセットの対象範囲や時期の詳細は二次情報のみで、**未確認**の部分がある。",
+          "why_it_matters": "定額プランの「実質的な使用量」は、モデル更新や計上方法の変更で変わりうる。業務でChatGPTやCodexを前提にワークフローを組む企業は、使用上限の変動に備えた代替モデル・APIの併用や、利用量のモニタリングを用意しておくべきだ。",
+          "importance": 1,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "The Neuron: Why GPT-6.2 Usage Limits Are Running Out Faster",
+              "url": "https://www.theneuron.ai/news/gpt-6-2-usage-limits-billing-fix/"
+            },
+            {
+              "title": "Sovereign Magazine: OpenAI GPT-6.2 Astra Sol usage limits",
+              "url": "https://www.sovereignmagazine.com/article/openai-gpt-6-2-astra-sol-usage-limits"
+            }
+          ]
+        },
+        {
+          "id": "ai-7",
+          "title": "Solana、ブラウザ開発環境にAIコーディングエージェント",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Solanaは、ブラウザで使える開発環境「Solana Playground」にAIコーディングエージェントを搭載した。チャット画面でコードの説明や編集を頼めて、デプロイやテストまでブラウザ内で完結するという。",
+          "detail": "**背景**\n- Solana Playgroundは、ローカルにコマンドライン環境を用意しなくても、Rustのコンパイルやデプロイができるブラウザ型の開発環境。\n- Solanaは開発者ポータルにAIコーディングエージェント向けの手順を追加するなど、AI開発者の取り込みを進めている。\n\n**何が起きたか**\n- 11月27日に、Solanaの開発者向けXアカウントの投稿をもとに各メディアが報じた。\n- チャットパネルのAIエージェントが、開発者と並んでコードの説明や編集を行う。\n- フレームワークのAnchorと、ネイティブなSolanaプログラムの両方に対応するとされる。\n- 「新規ツール」と伝える媒体と、既存ツールの更新と伝える媒体があり、位置付けには幅がある。\n\n**補足**\n- Solana財団は、ネットワーク上でAIプロダクトを開発するチームが120以上あるとしている（財団発表の数字）。",
+          "why_it_matters": "開発者向けプラットフォームでは、「AIエージェントが最初の利用体験を支える」ことが標準になりつつある。自社のAPIやSDKを外部の開発者に使ってもらいたい企業は、ドキュメントのAI対応やサンプル環境へのエージェント組み込みが参入障壁を下げる手段になる。",
+          "importance": 1,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "DailyCoin: Solana Playground Adds AI Agent for Smart Contract Developers",
+              "url": "https://dailycoin.com/solana-playground-ai-coding-agent"
+            },
+            {
+              "title": "Daily Star: Solana Launches AI-Enhanced Playground for Blockchain Developers",
+              "url": "https://dailystar.co.za/2026/11/27/solana-launches-ai-enhanced-playground-for-blockchain-developers/"
+            },
+            {
+              "title": "KuCoin News: Solana Launches AI-Powered Playground for In-Browser Development",
+              "url": "https://www.kucoin.com/news/flash/solana-launches-ai-powered-playground-for-in-browser-development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": []
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "【続報】関文科相の問責決議案、4票差で否決",
+          "subcategory": "国内",
+          "summary": "関芳弘文部科学相への問責決議案は27日の参院本会議で賛成120・反対124の4票差で否決された。停滞していた食料品の消費税減税関連法案の参院特別委員会審議は12月2日に再開する方向で与野党が合意した。",
+          "detail": "**背景**\n- 立憲民主党など野党8党派が26日、関芳弘文科相への問責決議案を参院に共同提出。政治資金パーティーに官僚を呼んで政策を説明させた問題が争点で、野党は辞任を求めていた\n- 高市政権で閣僚への問責決議案が出されたのは初めてと報じられている\n- 与党は参院で過半数に届いておらず、日本保守党や無所属議員の投票が鍵とされていた\n\n**何が起きたか**\n- 27日の参院本会議で採決され、賛成120・反対124で否決\n- 自民党内からも「猛省を促す」との苦言が出たと報じられている\n- 高市首相は「政府として国会に提出した法案の成立に向け、引き続き真摯に対応する」と記者団に述べた\n\n**今後の見通し**\n- 自民・立憲の参院国対委員長が、消費税減税関連法案を審議する参院特別委員会を12月2日に再開することで合意\n- 問責は否決されたものの僅差であり、会期末に向けて衆院定数削減法案などの審議日程が窮屈になるリスクも指摘されている",
+          "why_it_matters": "食料品の消費税減税という家計に直結する法案の成否と、少数与党の参院運営の脆さを示す局面であるため。",
+          "importance": 3,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "Yahoo!ニュース（ロイター）: 関文科相の問責決議案を否決、賛成120・反対124＝参院本会議",
+              "url": "https://news.yahoo.co.jp/articles/f96fea30d8f18f93a723c3aed45616edb191bf80"
+            },
+            {
+              "title": "日本経済新聞: 関文科相の問責決議案、4票差で否決 参院は減税法案の審議再開へ",
+              "url": "https://www.nikkei.com/article/DGXZQOUA270RH0X21C26A1000000/"
+            },
+            {
+              "title": "NHK: 参議院 消費税減税法案 来月2日に質疑実施で与野党が合意",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261127de82743"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "11月の東京都区部物価2.9%上昇、補助終了で伸び拡大",
+          "subcategory": "経済・マーケット",
+          "summary": "総務省が27日発表した11月の東京都区部消費者物価指数（生鮮食品除く）は前年同月比2.9%上昇し、10月の2.6%から伸びが拡大した。電気・ガス代の政府補助終了でエネルギーが大きく押し上げた。",
+          "detail": "**何が起きたか**\n- 11月中旬速報値のコアCPI（生鮮食品を除く総合）は前年同月比2.9%上昇、指数は103.9。プラスは63カ月連続\n- 総合は2.8%、生鮮食品・エネルギーを除くコアコアは2.5%（10月2.6%）\n\n**押し上げ要因**\n- 電気・ガス料金の政府補助が終了し、エネルギーは9.5%上昇（前月2.2%）\n- 電気代は1.7%→9.5%、都市ガス代は4.9%→13.7%に上昇率が拡大\n- 一方、米の価格は33.8%下落し、比較可能な1971年1月以降で最大の下落幅\n\n**市場予想との比較**\n- 日経はQUICK予測中央値を3.0%と報じており、やや下振れ。OANDAは予想2.9%としており、予想通りとの見方もある\n\n**今後の見通し**\n- 東京都区部は全国の先行指標とされる。12月18〜19日の日銀金融政策決定会合での利上げ判断材料の一つとなる（市場の利上げ織り込みは報道ベースで約8割、見送り予想もあり）",
+          "why_it_matters": "全国物価の先行指標であり、光熱費負担の増加と日銀の12月利上げ判断に直結するデータであるため。",
+          "importance": 3,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "日本経済新聞: 東京23区の消費者物価、11月2.9%上昇 電気･ガス補助終了で押し上げ",
+              "url": "https://www.nikkei.com/article/DGXZQOUA174MJ0X11C26A1000000/"
+            },
+            {
+              "title": "時事ドットコム: 11月都内物価、2.9%上昇 電気・ガス補助終了、伸び拡大―総務省",
+              "url": "https://www.jiji.com/jc/article?k=2026112700177&g=eco"
+            },
+            {
+              "title": "マネクリ: 【日本】11月の東京コアCPIは前年同月比2.9%上昇",
+              "url": "https://media.monex.co.jp/articles/-/30592"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "クウェートでドローン攻撃、伊人2人死亡 イランは関与否定",
+          "subcategory": "国際",
+          "summary": "クウェートの重要施設を狙ったドローン攻撃で、独防衛大手ラインメタルに勤めるイタリア人2人が死亡した。イタリアはイラン製ドローンだと主張する一方、イランは「偽旗作戦」として関与を否定している。",
+          "detail": "**背景**\n- 米国によるイラン港湾の海上封鎖が続くなか、11月上旬にはイランが米軍のホルムズ海峡・ケシュム島攻撃への報復としてクウェート国内の米軍関連拠点を標的にしたと表明していた\n\n**何が起きたか**\n- 26日、クウェートの「重要施設」が標的となり、迎撃されたドローンの破片などでイタリア人2人が死亡。クウェート国防省は当初、4人負傷と発表していた\n- タヤーニ伊外相は犠牲者が独ラインメタル社員で、ドローンはイラン製だと述べ、イラン大使館に抗議する方針\n- イラン軍報道官は「偽旗作戦」と主張、アラグチ外相はクウェート・イタリアとの共同調査を提案。革命防衛隊系メディアはウクライナの関与を示唆したが根拠は示していない\n- サウジ、バーレーン、カタール、UAEが攻撃を非難。フォンデアライエン欧州委員長はイランへの圧力強化を呼びかけた\n\n**今後の見通し**\n- 実行主体は独立して確認されていない（未確認）。欧州が対イラン圧力を強めれば、湾岸情勢と原油市場の緊張がさらに高まる可能性",
+          "why_it_matters": "欧州市民に死者が出たことで、米・イラン対立に欧州が一段と巻き込まれ、中東情勢と原油価格のリスクが高まるため。",
+          "importance": 3,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "CNN: Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
+              "url": "https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl"
+            },
+            {
+              "title": "Al Jazeera: Two Italians killed by ‘drone strike debris’ in Kuwait",
+              "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait"
+            },
+            {
+              "title": "CBC: Iran denies involvement after 2 Italian technicians killed in attack on Kuwait site",
+              "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "【続報】日経平均1211円高、5万8711円に大幅続伸",
+          "subcategory": "経済・マーケット",
+          "summary": "27日の日経平均株価は前日比1211円95銭高の5万8711円11銭と大幅続伸し、3日ぶりに5万8000円台を回復した。AI・半導体株や金融株に買い戻しが入り、2営業日で約1700円上昇した。",
+          "detail": "**背景**\n- 直近は米国発のAI関連株売りで日経平均が大きく下落する場面があった\n- 26日は487円高の5万7499円と反発していた\n\n**何が起きたか**\n- 27日終値は5万8711円11銭（+2.11%）。始値5万7669円79銭、高値5万8738円02銭、安値5万7447円16銭\n- 売買高は24億189万株\n- AI・半導体関連や金融株に買いが入った。前日の米国市場は感謝祭で休場で、欧州株高や配当再投資への期待が支えとされる\n- 27日の米国市場は午後1時（米東部時間）までの短縮取引。序盤はハイテク株の反発で主要指数が上昇したと報じられているが、終値は未確認\n\n**今後の見通し**\n- 来週は米FOMCを巡る動向が焦点との見方。日本株が「大底」を打ったかどうかが市場の関心となっている",
+          "why_it_matters": "AI関連株の急落後に相場が戻りつつあるかを判断する材料で、資産運用や企業心理に影響するため。",
+          "importance": 2,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "財経新聞: 日経平均大引け：前日比1211.95円高の58711.11円",
+              "url": "https://www.zaikei.co.jp/article/20261127/879481.html"
+            },
+            {
+              "title": "株探: 【↑】日経平均 大引け｜ 大幅続伸、ハイテク株を中心に見直し買い (11月27日)",
+              "url": "https://kabutan.jp/news/marketnews/?b=n202611270951"
+            },
+            {
+              "title": "株探: 来週の株式相場に向けて＝日本株は「大底」を打ったのか、次はＦＯＭＣ巡る動向注視",
+              "url": "https://kabutan.jp/news/marketnews/?b=n202611271070"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "EU首脳会議、次期中期予算で合意できず 12月に持ち越し",
+          "subcategory": "国際",
+          "summary": "ブリュッセルで26〜27日に開かれたEU特別首脳会議は、2028〜2034年の中期予算（MFF）で合意できず、協議を12月に持ち越した。一方でECB役員人事では合意したと報じられている。",
+          "detail": "**背景**\n- EUの中期予算（MFF）は7年ごとに全加盟国の全会一致で決める\n- ドイツなど財政規律派は総額の圧縮を求め、「結束の友」と呼ばれる東・南欧諸国は結束基金の削減に抵抗\n\n**何が起きたか**\n- コスタ欧州理事会議長は「合意に至らなかった」と認めた\n- コスタ氏の案は（2025年価格で）1800億ユーロの削減を含み、外交官からは「削減の論理は限界に達した」との声\n- マクロン仏大統領は、12月31日までに合意できなければ仏選挙日程上その後は判断できないとの立場を示したと報じられた\n- ECB役員として仏ローレンス・ブーン氏、独マルクス・ブルンナーマイヤー氏の指名で合意。次期ECB総裁でも合意と報じられている（候補はスペインのエルナンデスデコス氏との報道があるが、正式決定内容は未確認）\n\n**今後の見通し**\n- コスタ氏が近く修正案を提示し、12月の首脳会議で再交渉へ。難航が予想される",
+          "why_it_matters": "EUの防衛・ウクライナ支援・産業政策の財源を左右し、ECB首脳交代は欧州の金融政策と為替にも影響するため。",
+          "importance": 2,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "EUalive: EU leaders end marathon summit without budget deal, pushing crunch talks to December",
+              "url": "https://eualive.net/eu-leaders-end-marathon-summit-without-budget-deal-pushing-crunch-talks-to-december/"
+            },
+            {
+              "title": "EU Reporter: EU leaders remain far apart on budget but reach agreement on next ECB president",
+              "url": "https://www.eureporter.co/politics/eu-budget/2026/11/27/eu-leaders-remain-far-apart-on-budget-but-reach-agreement-on-next-ecb-president/"
+            },
+            {
+              "title": "Euronews: EU summit: Macron threatens to end budget talks if no deal in December",
+              "url": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "自民、第3子以降の出産に1000万円規模給付を提言へ",
+          "subcategory": "国内",
+          "summary": "自民党の人口戦略本部が、第3子以降の出産に1000万円規模の給付や「人口戦略庁」創設を盛り込んだ提言案をまとめた。来週にも高市首相に申し入れ、政府は年末に「人口総合戦略」を策定する方針。",
+          "detail": "**背景**\n- 出生数の減少が続くなか、政府は年末に「人口総合戦略」を策定する方針で、党側が先行して提言をまとめた\n\n**提言案の主な内容**\n- 子育て世帯への大胆な減税や、第3子以降の出産への1000万円規模の給付を含め「あらゆる選択肢を排除しない」\n- 政府の司令塔として「人口戦略庁」や国会の委員会を設置\n- 3歳未満の保育無償化（幼児教育・保育無償化の低年齢への拡大）、不妊治療の回数制限の緩和\n- 外国人の無制限な受け入れには慎重姿勢を示す一方、在留外国人比率を調整する「量的マネジメント」への言及は見送り\n\n**今後の見通し**\n- 党内手続きを経て来週にも首相に申し入れ予定\n- 報道時点では「提言案」で、内容は変わる可能性がある。財源や給付の具体的設計は未確認\n- SNSでも大きな話題となっており、政府戦略にどこまで反映されるかが焦点",
+          "why_it_matters": "少子化対策の規模感を大きく変える提案で、財源論議や年末の政府戦略・税制改正に波及する可能性があるため。",
+          "importance": 2,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "Yahoo!ニュース（産経新聞）: 第3子以降出産に1000万円給付 自民、人口減対策で提言案 外国人「量的管理」見送り",
+              "url": "https://news.yahoo.co.jp/articles/6cbad635388080f23c715e783051fe02aa467c51"
+            },
+            {
+              "title": "ABEMA TIMES: 「第3子生まれたら1000万円」 自民が政府に提言へ",
+              "url": "https://times.abema.tv/articles/-/10292586"
+            }
+          ]
+        },
+        {
+          "id": "world-7",
+          "title": "スペイン29日総選挙、国民党と極右Voxが過半数うかがう",
+          "subcategory": "国際",
+          "summary": "スペインで29日に総選挙が行われ、最終盤の世論調査では中道右派の国民党（PP）と極右Voxの合計議席が過半数176を上回る見通しが多い。実現すれば極右が政権に関与する可能性がある。",
+          "detail": "**背景**\n- スペイン下院は350議席で過半数は176。現在は社会労働党（PSOE）が政権を担う\n- 2023年の前回選挙でも多くの調査がPP・Vox過半数を示したが、結果は両党で170議席にとどまった\n\n**世論調査の状況**\n- エル・パイス紙の平均ではPP 31.4%、PSOE 29.1%、Vox 17.9%。議席予測はPP・Vox合計190\n- 1社を除くほぼ全調査が両党合計で過半数超えと予測。国営CISのみPSOE 34.4%で首位\n- 選挙戦開始時に約6ポイントあったPPとPSOEの差は2.3ポイントまで縮小\n- 一部調査ではPP・Vox合計173議席と過半数に3議席届かない予測もある\n\n**今後の見通し**\n- 右派政権が誕生すれば、EU内の右派勢力拡大や移民政策への影響が注目される\n- 接戦のため、結果次第では連立交渉が長期化する可能性（未確認）",
+          "why_it_matters": "EU第4の経済大国で極右が政権入りする可能性があり、欧州政治の右傾化の流れを測る試金石となるため。",
+          "importance": 2,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "HuffPost: Spain’s Far Right Could Be On Brink Of Power: Polls",
+              "url": "https://www.huffpost.com/entry/spain-election-nov-29-right-polling_n_6b0578ace4b0da866ee3cfb2"
+            },
+            {
+              "title": "Brussels Signal: Spain’s Right holds its majority in final poll one week before the election",
+              "url": "https://brusselssignal.eu/2026/11/spains-right-holds-its-majority-in-final-poll-one-week-before-the-election/"
+            }
+          ]
+        },
+        {
+          "id": "world-8",
+          "title": "米東部で感謝祭の嵐、最大約100万件停電",
+          "subcategory": "国際",
+          "summary": "感謝祭の26日に米東部・中西部を強い嵐が襲い、ピーク時に100万件近い停電や洪水、航空便の欠航・遅延が発生した。メイシーズの感謝祭パレードは史上初めて延期された。",
+          "detail": "**何が起きたか**\n- 大雨・強風・高潮（キングタイド）が重なり、東部沿岸で浸水被害\n- 停電はピーク時に約94万件（CBS12）、96万件超（CBC）など報道により数字に幅がある\n- 州別ではペンシルベニア20.7万件超、ニュージャージー17.9万件超、メリーランド13.9万件、バージニア10.6万件、ミズーリ10万件など\n- FlightAwareによると26日の米国関連便は欠航454便、遅延2411便\n- メイシーズの感謝祭パレードが初めて延期\n\n**現状**\n- 27日（金）時点でも約60万件が停電。弱まった嵐が東部の一部に湿った雪や着氷性の雨をもたらした\n- 復旧の見通しは未確認\n\n**今後の見通し**\n- 年末商戦の始まりと重なっており、物流・消費への影響に注意",
+          "why_it_matters": "米国の大型連休と年末商戦の初日を直撃し、交通・物流や消費統計にも影響し得るため。",
+          "importance": 1,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "The Washington Post: Power outages, heavy rain continue on East Coast after Thanksgiving Day storm",
+              "url": "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/"
+            },
+            {
+              "title": "CBC: Thanksgiving storm on U.S. East Coast knocks out power, disrupts flights",
+              "url": "https://www.cbc.ca/news/world/u-s-thanksgiving-storm-power-flight-delays-9.7438358"
+            },
+            {
+              "title": "CBS12: Nearly 1 million lose power as Thanksgiving storm batters East Coast",
+              "url": "https://cbs12.com/news/nation-world/nearly-1-million-lose-power-as-thanksgiving-storm-batters-east-coast"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月28日のブリーフィング",
+    "duration_min": 7,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月28日、土曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日はどんな内容ですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、昨日採決された関文部科学大臣の問責決議案の結果、東京の物価、大きく戻した株価、そして感謝祭のネット通販とAIの話題などをお届けします。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずは国会からお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "関文部科学大臣への問責決議案は、27日の参議院本会議で、賛成120、反対124の4票差で否決されました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ぎりぎりでしたね。止まっていた法案はどうなりますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "食料品の消費税を下げる法案の委員会審議が、12月2日に再開する方向で与野党が合意しました。会期末は12月12日なので、成立するかどうかが焦点です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "次は物価ですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "11月の東京都区部の消費者物価は、生鮮食品を除いて前の年より2.9パーセント上がりました。10月の2.6パーセントから伸びが大きくなっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "何が押し上げたんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "電気やガス代への政府の補助が終わって、エネルギーの値段が上がったことが大きいです。全国の物価の先行きを示すデータなので、日銀が12月に利上げするかの判断材料にもなります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "株価はどうでしたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "27日の日経平均は1211円高の5万8711円と大きく続伸しました。AIや半導体の株、銀行などの株が買い戻されて、2日間で約1700円戻しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "今週前半の急落から、だいぶ取り戻しましたね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。ただAI関連は振れ幅が大きいので、まだ安心はできません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "海外はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "中東のクウェートで重要施設を狙ったドローン攻撃があり、イタリア人2人が亡くなりました。イタリアはイラン製のドローンだと主張し、イランは関与を否定しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ヨーロッパの人に犠牲が出たんですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。欧州が中東の対立に巻き込まれる形で、原油価格のリスクも高まります。また、スペインでは29日に総選挙があり、中道右派と極右の政党で過半数をうかがう情勢です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "国内では、自民党の人口戦略本部が、3人目以降の子どもの出産に1000万円規模の給付をする提言案をまとめました。財源などの詳しい設計はまだ分かっていません。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "思い切った額ですね。では、AIの話題です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカの感謝祭当日のネット通販は、アドビの集計で過去最高の71億ドルでした。AIアシスタント経由でお店のサイトに来た人は、前の年より約162パーセント増えたと報じられています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、AIに聞いてから買い物に行く人が増えている、と。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。しかもほかの経路より買う割合が高いそうです。グローリーアカデミーでも、講座の内容や料金を、AIが正しく読み取れる形でサイトに載せておきたいですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "次は、教室運営に近い話です。GMOメディアが、学習塾や習い事教室向けの管理システム「コエテコマネージャー」を、クロードなどのAIから操作できる仕組みを始めました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "AIに話しかけると、生徒の管理をしてくれる感じですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。自社でAIを作らずに、外のAIの手足になる形です。アカデミーで受講生や予約を管理する仕組みを選ぶときも、AIとつながるかどうかが一つの基準になりそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ほかに、配信サービスのツイキャスが、配信者の個性を元にしたAIキャラクターと話せる「ツイキャスIF」を始めました。過去の配信データを活かした新しい有料サービスです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "講師の解説動画を元にした、AI講師なんてのもできそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "面白い発想です。また、アンソロピックは、クロードの中心となるAPIを、クロード自身に多くのコードを書かせてラスト（Rust）という言語に移し替えたと公開しました。オープンエーアイは、処理中のデータも守る「プライベート・インファレンス」の試験提供を始めています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ポーカーの話題はどうですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、新しく取り上げるべき国内のポーカーニュースはありませんでした。神戸の大会の件では、2日以上続けて参加費を取る大会は違法になりうる、という警察の考え方が報じられています。アカデミーのイベントでも、参加費と開催日数の組み合わせは引き続き点検しておきましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、今日のまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。1つ目、関大臣の問責決議案は4票差で否決。食料品の消費税減税法案の審議は12月2日に再開の見込みです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "2つ目、東京の物価は2.9パーセントに伸びが拡大。日銀の12月利上げに注目です。3つ目、AI経由でお店に来る人が急増中。サイトの情報をAIに読みやすく整えておきましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ありがとうございました。良い週末を！"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "以上、デイリーブリーフィングでした。また明日。"
+      }
+    ]
+  }
+}

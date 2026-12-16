@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Briefing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a morning newspaper front page. Masthead with date + headline,
+   topic sections as columns of story cards, a detail reader sheet, and a
+   sticky podcast bar that reads the day's script aloud. */
+:root {
+  --paper: #f6f5f1;
+  --surface: #ffffff;
+  --ink: #1b1f2a;
+  --ink-soft: #5b6170;
+  --rule: #dcdad3;
+  --accent: #b4342b;          /* masthead red, used sparingly */
+  --chip: #eceae4;
+  --shadow: 0 1px 2px rgba(20,22,30,.06), 0 6px 24px rgba(20,22,30,.06);
+  --font-display: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14161c; --surface: #1c1f27; --ink: #ecebe6; --ink-soft: #a3a7b3;
+    --rule: #2e323d; --accent: #ef6b5f; --chip: #272a34;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 24px rgba(0,0,0,.25);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14161c; --surface: #1c1f27; --ink: #ecebe6; --ink-soft: #a3a7b3;
+  --rule: #2e323d; --accent: #ef6b5f; --chip: #272a34;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 24px rgba(0,0,0,.25);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.75;
+  padding-bottom: 120px;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+/* Masthead */
+.mast { border-bottom: 3px double var(--ink); padding: 28px 0 18px; }
+.mast-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  font-size: 13px; color: var(--ink-soft); letter-spacing: .04em; }
+.brand { font-family: var(--font-display); font-weight: 800; color: var(--accent); letter-spacing: .12em; font-size: 14px; }
+.datenav { display: flex; gap: 6px; align-items: center; }
+.datenav button, .datenav select {
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; cursor: pointer;
+  color: var(--ink); font: inherit; font-size: 13px;
+}
+.datenav button:disabled { opacity: .35; cursor: default; }
+.mast h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.25; margin: 14px 0 6px; text-wrap: balance; letter-spacing: .02em; }
+.headline { font-size: 16px; color: var(--ink-soft); max-width: 62em; margin: 0; text-wrap: pretty; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+
+/* Topic filter chips */
+.chip { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--rule); background: var(--surface);
+  border-radius: 999px; padding: 4px 12px; font-size: 13px; cursor: pointer; }
+.chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c, var(--ink)); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.chip .n { font-variant-numeric: tabular-nums; opacity: .7; }
+
+/* Sections */
+.topics { display: grid; gap: 40px; margin-top: 32px; }
+.topic-head { display: flex; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--ink); padding-bottom: 6px; margin-bottom: 16px; }
+.topic-head h2 { font-family: var(--font-display); font-size: 24px; margin: 0; }
+.topic-head .bar { width: 6px; align-self: stretch; border-radius: 2px; background: var(--c); }
+.topic-head .count { color: var(--ink-soft); font-size: 13px; margin-left: auto; font-variant-numeric: tabular-nums; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.card {
+  position: relative; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 16px 16px 14px 20px; display: flex; flex-direction: column; gap: 8px; text-align: left; cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.card::before { content: ""; position: absolute; left: 0; top: 12px; bottom: 12px; width: 4px; border-radius: 0 3px 3px 0; background: var(--c); }
+.card:hover { box-shadow: var(--shadow); transform: translateY(-1px); }
+.card.read { opacity: .55; }
+.card.read::after { content: "既読"; position: absolute; top: 12px; right: 12px; font-size: 11px; color: var(--ink-soft);
+  border: 1px solid var(--rule); border-radius: 4px; padding: 0 6px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--ink-soft); }
+.tag { background: var(--chip); border-radius: 4px; padding: 1px 8px; }
+.imp { display: inline-flex; gap: 2px; }
+.imp i { width: 6px; height: 12px; border-radius: 1px; background: var(--rule); display: inline-block; }
+.imp i.on { background: var(--accent); }
+.card h3 { font-size: 17px; line-height: 1.5; margin: 0; text-wrap: balance; font-weight: 700; }
+.card p { margin: 0; color: var(--ink-soft); font-size: 14px; }
+.card .more { font-size: 13px; color: var(--c); font-weight: 700; margin-top: auto; }
+.empty { color: var(--ink-soft); font-size: 14px; padding: 12px 0; }
+
+/* Detail sheet */
+.scrim { position: fixed; inset: 0; background: rgba(10,12,18,.45); display: none; z-index: 20; }
+.scrim.open { display: block; }
+.sheet {
+  position: fixed; top: 0; right: 0; bottom: 0; width: min(680px, 100%); background: var(--surface);
+  z-index: 21; transform: translateX(100%); transition: transform .22s ease; overflow-y: auto;
+  border-left: 1px solid var(--rule); padding: 22px 24px 140px;
+}
+.sheet.open { transform: none; }
+@media (prefers-reduced-motion: reduce) { .sheet, .card { transition: none; } }
+.sheet-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.iconbtn { white-space: nowrap; background: var(--chip); border: 0; border-radius: 8px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+.sheet h2 { font-family: var(--font-display); font-size: 26px; line-height: 1.45; margin: 14px 0 10px; text-wrap: balance; }
+.why { border-left: 4px solid var(--c); background: var(--chip); border-radius: 0 8px 8px 0; padding: 10px 14px; margin: 14px 0; font-size: 14px; }
+.why b { display: block; font-size: 12px; color: var(--ink-soft); letter-spacing: .06em; }
+.md { max-width: 40em; }
+.md h3, .md h4 { font-size: 16px; margin: 20px 0 6px; }
+.md ul, .md ol { padding-left: 1.3em; }
+.md p { margin: 0 0 12px; }
+.sources { margin-top: 22px; border-top: 1px solid var(--rule); padding-top: 12px; font-size: 13px; }
+.sources ol { padding-left: 1.3em; margin: 6px 0 0; }
+.sources a { word-break: break-all; }
+.sheet-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 24px; }
+
+/* Podcast bar */
+.pod {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--ink); color: var(--paper);
+  border-top: 1px solid var(--rule);
+}
+.pod-row { display: flex; align-items: center; gap: 14px; padding: 10px 20px; max-width: 1180px; margin: 0 auto; }
+.play { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; cursor: pointer;
+  display: grid; place-items: center; flex: none; }
+.play svg { width: 18px; height: 18px; fill: currentColor; }
+.pod-info { flex: 1; min-width: 0; }
+.pod-title { font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pod-line { font-size: 12px; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prog { height: 3px; background: rgba(255,255,255,.18); border-radius: 2px; margin-top: 6px; overflow: hidden; }
+.prog span { display: block; height: 100%; background: var(--accent); width: 0; }
+.pod-ctrl { display: flex; gap: 6px; align-items: center; flex: none; }
+.pod-ctrl button, .pod-ctrl select { background: rgba(255,255,255,.1); border: 0; color: inherit; border-radius: 6px; padding: 6px 10px;
+  cursor: pointer; font-size: 13px; font: inherit; }
+.pod-ctrl option { color: #111; }
+.transcript { max-height: 0; overflow-y: auto; transition: max-height .2s ease; }
+.transcript.open { max-height: 46vh; }
+.transcript ol { list-style: none; margin: 0 auto; padding: 4px 20px 16px; max-width: 1180px; display: grid; gap: 4px; }
+.transcript li { font-size: 14px; padding: 6px 10px; border-radius: 6px; cursor: pointer; opacity: .75; display: grid; grid-template-columns: 4.5em 1fr; gap: 8px; }
+.transcript li b { font-weight: 700; opacity: .8; }
+.transcript li.now { background: rgba(255,255,255,.1); opacity: 1; }
+.pod { padding-bottom: env(safe-area-inset-bottom, 0); }
+/* ---------- Phone layout ---------- */
+@media (max-width: 640px) {
+  body { font-size: 16px; padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
+  .wrap { padding: 0 16px; }
+  .mast { padding: 14px 0 0; border-bottom-width: 3px; }
+  .mast-top { flex-direction: column; align-items: stretch; gap: 8px; }
+  .datenav { display: grid; grid-template-columns: auto 1fr auto; }
+  .datenav button, .datenav select { min-height: 40px; font-size: 14px; }
+  .datenav button { padding: 4px 12px; }
+  .mast h1 { font-size: 28px; margin: 12px 0 4px; }
+  .headline { font-size: 15px; }
+  /* topic chips: sticky, single row, swipe sideways */
+  .stats { position: sticky; top: 0; z-index: 10; background: var(--paper); flex-wrap: nowrap; overflow-x: auto;
+    margin: 12px -16px 0; padding: 10px 16px; scrollbar-width: none; border-top: 1px solid var(--rule); }
+  .stats::-webkit-scrollbar { display: none; }
+  .chip { flex: none; min-height: 38px; padding: 4px 14px; }
+  .topics { gap: 32px; margin-top: 20px; }
+  .topic-head h2 { font-size: 21px; }
+  .cards { grid-template-columns: 1fr; gap: 10px; }
+  .card { padding: 14px 14px 12px 18px; }
+  .card:hover { transform: none; box-shadow: none; }
+  .card h3 { font-size: 16.5px; }
+  /* detail sheet becomes a full-screen reader */
+  .sheet { width: 100%; border-left: 0; padding: 0 18px calc(150px + env(safe-area-inset-bottom, 0px)); }
+  .sheet-top { position: sticky; top: 0; background: var(--surface); padding: 12px 0 10px; border-bottom: 1px solid var(--rule); z-index: 1; }
+  .sheet h2 { font-size: 22px; }
+  .md { font-size: 16px; }
+  .iconbtn { min-height: 40px; padding: 8px 14px; }
+  .sheet-nav { padding-top: 12px; border-top: 1px solid var(--rule); }
+  .sheet-nav .iconbtn { flex: 1; font-size: 13px; padding: 8px 6px; }
+  .pod-row { padding: 10px 16px; gap: 10px; }
+  .hide-sm { display: none; }
+  .pod-ctrl button, .pod-ctrl select { min-height: 38px; }
+  .transcript.open { max-height: 55vh; }
+  .transcript li { grid-template-columns: 1fr; gap: 0; }
+}
+footer { color: var(--ink-soft); font-size: 12px; margin: 48px 0 0; }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-top">
+      <span class="brand">DAILY BRIEFING</span>
+      <div class="datenav">
+        <button id="prevDay" type="button" aria-label="前の日">← 前日</button>
+        <select id="dateSel" aria-label="日付を選ぶ"></select>
+        <button id="nextDay" type="button" aria-label="次の日">翌日 →</button>
+      </div>
+    </div>
+    <h1 id="dateTitle"></h1>
+    <p class="headline" id="headline"></p>
+    <div class="stats" id="filters" role="toolbar" aria-label="トピックで絞り込む"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="topics" id="topics"></div>
+  <footer id="foot"></footer>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" aria-hidden="true" aria-label="記事の詳細">
+  <div class="sheet-top">
+    <div class="meta" id="sMeta"></div>
+    <button class="iconbtn" id="sClose" type="button">閉じる ✕</button>
+  </div>
+  <h2 id="sTitle"></h2>
+  <div class="why" id="sWhy"></div>
+  <div class="md" id="sBody"></div>
+  <div class="sources" id="sSrc"></div>
+  <div class="sheet-nav">
+    <button class="iconbtn" id="sPrev" type="button">← 前の記事</button>
+    <button class="iconbtn" id="sRead" type="button">未読に戻す</button>
+    <button class="iconbtn" id="sNext" type="button">次の記事 →</button>
+  </div>
+</aside>
+
+<section class="pod" aria-label="ポッドキャスト">
+  <div class="transcript" id="transcript"><ol id="tList"></ol></div>
+  <div class="pod-row">
+    <button class="play" id="play" type="button" aria-label="再生">
+      <svg viewBox="0 0 24 24" id="playIcon"><path d="M7 4v16l13-8z"/></svg>
+    </button>
+    <div class="pod-info">
+      <div class="pod-title" id="pTitle"></div>
+      <div class="pod-line" id="pLine">再生ボタンで今日のニュースを読み上げます</div>
+      <div class="prog"><span id="pProg"></span></div>
+    </div>
+    <div class="pod-ctrl">
+      <button id="pBack" type="button" class="hide-sm" aria-label="前のセリフ">⟲</button>
+      <button id="pFwd" type="button" class="hide-sm" aria-label="次のセリフ">⟳</button>
+      <select id="pRate" aria-label="再生速度">
+        <option value="1">1.0x</option><option value="1.2" selected>1.2x</option>
+        <option value="1.4">1.4x</option><option value="1.6">1.6x</option><option value="1.8">1.8x</option>
+      </select>
+      <button id="pScript" type="button" aria-expanded="false">台本</button>
+    </div>
+  </div>
+</section>
+
+<script>
+const BRIEFINGS = [{"date":"2026-11-30","title":"2026年11月のまとめ","period":"11月18日〜30日","generated_at":"2026-12-16T20:17:13+09:00","headline":"Anthropic上場とNVIDIA騒動で株価が乱高下し、AIエージェントは営業や開発の現場に一気に広がった。ポーカーでは全国初の大会主催者逮捕など取り締まりが強まった。","topics":[{"id":"ai","name":"最新のAI活用事例","color":"#6366f1","items":[{"id":"ai-m1","title":"OpenAI、GPT-6.2 Astra/Solを公開","subcategory":"新モデル・新機能の発表","summary":"OpenAIは11月17日、高難度業務向けのGPT-6.2 Astraと日常業務向けのGPT-6.2 SolをChatGPTとAPIで公開した。Astraは前世代比でタスク当たりコストを3分の1未満に抑えたとしている。","detail":"**背景**\nOpenAIはフラッグシップを「Astra（高性能）」と「Sol（高速・低コスト）」の2系統で展開しており、今回はその6.2世代へのアップデート。\n\n**何が起きたか**\n- GPT-6.2 Astra：コーディング、研究、財務モデル作成など高難度の専門業務向け。OpenAIは「GPT-6 Astraの3分の1未満のタスク当たりコストで、専門業務・科学研究の評価で最高値」と説明。スライド、Webサイト、3Dデザインなどの出力で差が出るとしている\n- GPT-6.2 Sol：スピードとコストを重視した日常業務向け\n- 提供範囲：ChatGPT Work と Codex で Plus／Pro／Enterprise／Edu ユーザーに提供。APIでは gpt-6.2-astra / gpt-6.2-sol として利用可能\n- Ultrafast：Pro 500は両モデル、Pro 200にもSolから初めて開放\n- 安全面：サイバー能力が向上（社内ベンチで前世代比+22ポイント）したため、高リスクのサイバーセキュリティ支援には厳しめのセーフガードを適用\n\n**数字の注意点**\nAPI料金は媒体によって記載が異なり（Astraは入力$8/出力$40per100万トークンとの報道あり）、公式料金表での確認は**未確認**。\n\n**今後の見通し**\n承認済みの防御側向けにセーフガードを緩めた提供も検討中としている。\n\n### 続報（11/25号）GPT-6.2 SolがChatGPTの通常チャットに、有料プランで提供\nOpenAIは11月23日、効率重視モデルGPT-6.2 SolのChat向け版をPlus・Pro・Business・Enterpriseで順次提供開始した。Free/Goは対象外で、提供時期は未定。","why_it_matters":"講座資料・スライド・LP制作をAstraに任せ、日常の問い合わせ対応や添削はSolで安く回すといった「モデルの使い分け」でコストを抑えられる。既存のChatGPT有料プランのままで試せるのも手軽。","importance":3,"published":"2026-11-17","sources":[{"title":"TechRadar: OpenAI just launched GPT-6.2, and it's come a long way from writing emails","url":"https://www.techradar.com/tech/openai-just-launched-gpt-6-2-and-its-powerful-enough-to-recreate-the-whole-of-paris-as-a-virtual-world-you-can-explore-in-your-browser"},{"title":"OpenAI Developer Community: GPT-6.2 Astra and Sol are now available","url":"https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531"},{"title":"TestingCatalog: OpenAI launches GPT-6.2 Astra and Sol on ChatGPT and APIs","url":"https://www.testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis/"},{"title":"MacRumors: OpenAI Brings GPT-6.2 Sol to ChatGPT's Chat Tab","url":"https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/"},{"title":"Notebookcheck: GPT-6.2 comes to ChatGPT's Chat tab, but only for paid plans","url":"https://www.notebookcheck.net/GPT-6-2-comes-to-ChatGPT-s-Chat-tab-but-only-for-paid-plans.1458765.0.html"},{"title":"OpenAI Help: GPT-6 and other models in ChatGPT","url":"https://help.openai.com/en/articles/20001354-gpt-56"}],"briefing_date":"11/18"},{"id":"ai-m2","title":"Microsoft Ignite、自社MAIモデル群とCopilotエージェント基盤","subcategory":"新モデル・新機能の発表","summary":"MicrosoftはIgnite 2026で、コーディング向けMAI Code 2など自社開発のMAIモデル群を発表した。Copilotのエージェント実行・管理基盤も一般提供となり、企業のAIエージェント運用を強化する。","detail":"**背景**\nMicrosoftはOpenAI依存を減らし、自社開発（MAI）モデルでAnthropic・OpenAIに価格で対抗する姿勢を強めている。\n\n**何が起きたか**\n- MAI Code 2（高難度のエージェント型コーディング）と MAI Code 2 Flash（大量・日常のコーディング）を発表。GitHub Copilotの有料プランで利用でき、FlashはCopilot Free／Studentにも提供\n- 画像生成・文字起こしモデルなども含め、計7つのMAIモデルを発表したとの報道あり\n- 価格性能について「GPT-6.1 Solの98%の性能を40%の価格で」などの主張が報じられているが、公式ベンチマークの公開状況は媒体で食い違い**未確認**\n- Copilot Managed Runtime の Agents and Workflows が一般提供。Copilot Studio等で作ったエージェントを一元的にホスト・統制\n- Microsoft 365 Copilotのエージェントがプレビューを終了\n- Microsoft DefenderがClaude CodeやGitHub Copilot CLIなどローカルAIツールの悪意ある指示を検査する機能も\n\n**今後の見通し**\n常駐型のプロアクティブエージェント「Autopilot」をFrontier顧客向けに展開予定。","why_it_matters":"モデルの低価格競争が進み、小規模事業でも業務エージェントの運用コストが下がる。Microsoft 365を使っているなら、問い合わせ対応や受講者管理をCopilotエージェントで自動化する選択肢が現実的になる。","importance":3,"published":"2026-11-17","sources":[{"title":"US News (Reuters): Microsoft Unveils AI Models for Coding, Cybersecurity as It Takes on Anthropic, OpenAI","url":"https://www.usnews.com/news/top-news/articles/2026-11-17/microsoft-unveils-ai-models-for-coding-cybersecurity-as-it-takes-on-anthropic-openai"},{"title":"SiliconANGLE: Microsoft rolls out new first-party models and updates to agentic AI continuous improvement","url":"https://siliconangle.com/2026/11/17/microsoft-rolls-out-new-first-party-models-and-updates-to-agentic-ai-continuous-improvement/"},{"title":"TestingCatalog: Microsoft launches seven MAI models at Ignite 2026","url":"https://www.testingcatalog.com/microsoft-launches-seven-mai-models-at-ignite-2026/"},{"title":"Microsoft: Microsoft Ignite 2026 Book of News","url":"https://news.microsoft.com/events/ignite/2026/book-of-news/"}],"briefing_date":"11/18"},{"id":"ai-m3","title":"Google Gemini「Tasks」が日本でも無料に、用事を代行","subcategory":"サービスへのAI組み込み事例","summary":"GoogleはGeminiに用事を代行させる「Tasks」機能を、日本を含む6か国で無料ユーザーにも開放した。メール転送やテキストで依頼でき、60以上のアプリ連携で予約などを実行する。","detail":"**背景**\nTasks（旧称Spark）はこれまでAI Pro加入者に限定されていたエージェント機能。新モデル Gemini 4 Hydrogen（高速・低コストのエージェント向けモデル）で動作する。\n\n**何が起きたか**\n- 米国・日本・韓国・カナダ・オーストラリア・インドの6か国で無料提供を開始\n- メールをGeminiに転送する、テキストメッセージを送るといった方法でタスクを依頼可能\n- 60以上のアプリ連携で、予約や食料品注文の引き渡し（Instacartなど）を実行\n- 米国ではGoogle Payを使い、Geminiが店舗へ電話をかけたり購入を完了したりする機能も登場（一部高度な機能は米国から順次）\n\n**補足**\nGemini 4 Hydrogenの発表日は、Googleブログ（11月16日付とする報道）と11月12日とする記事があり、正確な日付は**未確認**。API料金は入力$1.50／出力$7.50（100万トークン当たり）とする報道が多いが、公式料金表は未確認。\n\n**今後の見通し**\n日本での提供機能の範囲（電話代行の可否など）は限定的とみられ、詳細は**未確認**。","why_it_matters":"消費者が「AIに予約や申込みを任せる」時代になると、AIが読み取りやすい予約導線・料金表・講座情報を整えておくことが集客の前提になる。GLORY ACADEMYの予約・申込みページもAIエージェント経由で扱える形か点検する価値がある。","importance":3,"published":"2026-11-17","sources":[{"title":"9to5Google: You can now assign Gemini 'tasks' for free in six countries","url":"https://9to5google.com/2026/11/17/gemini-tasks-free/"},{"title":"Droid Life: Go Ahead and Text or Email With Gemini to Do Your Tasks","url":"https://droid-life.com/2026/11/17/go-ahead-and-text-or-email-with-gemini-to-do-your-tasks"},{"title":"Google Blog: Introducing Gemini 4 Hydrogen for Agentic Workflows","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"},{"title":"Corriente: Google「Gemini」が電話予約から買い物まで代行。AIが日常の用事をこなす新機能「Tasks」","url":"https://corriente.jp/google-gemini-tasks-free-japan-launch/"}],"briefing_date":"11/18"},{"id":"ai-m4","title":"OpenAI「ChatGPT for Sales」開始、CRM等30超の連携","subcategory":"新モデル・新機能の発表","summary":"OpenAIは11月17日、営業業務向けの「ChatGPT for Sales」を発表した。自社製Salesプラグインと、Salesforce・HubSpotなど30を超えるパートナープラグインで、商談準備から案件レビューまでをChatGPT内で完結させる。","detail":"**背景**\nOpenAIはChatGPTを業務の「入口」にする取り組みを進めており、今回は営業部門に特化したパッケージを打ち出した。\n\n**何が発表されたか**\n- OpenAI製の**Salesプラグイン**と、**30以上**の新規・拡充パートナープラグインを組み合わせた構成（FourWeekMBAはソリューションページ上で33社、うちCRMが7社と集計）\n- 顧客レコード、通話メモ、営業資料をChatGPTに取り込み、アカウント調査・商談準備・フォローアップ・パイプラインレビューに活用\n- 連携先の例：CRMはSalesforce、HubSpot、Close、monday CRM。通話メモはGong、Otter.ai、Granola、ChatGPTのMeetingsプラグイン。見積・契約はDocusign、Ironclad、PandaDoc、ServiceNow CPQなど\n- Business／Enterpriseの管理者がワークスペースのプラグイン管理から有効化・既定インストールを制御可能\n\n**未確定の点**\n- 個別の料金は示されておらず、利用チーム数も非公表\n- どのプラグインが新規でどれが拡充かは媒体により記述が異なる（未確認）\n\n**今後の見通し**\n営業以外の職種別パッケージが続く可能性があり、CRMベンダー側のAI機能との競合・補完関係が注目点となる。","why_it_matters":"既に使っているCRMや通話録音ツールがプラグイン対応していれば、新システムを入れずに「商談前の下調べ」「議事録からのフォロー文面作成」をすぐ試せる。管理者による接続範囲の統制方法を先に決めておくのが導入の鍵。","importance":3,"published":"2026-11-17","sources":[{"title":"Unite.AI: OpenAI Launches ChatGPT for Sales Across the Deal Cycle","url":"https://www.unite.ai/openai-launches-chatgpt-for-sales-across-the-deal-cycle/"},{"title":"MLQ.ai: OpenAI launches ChatGPT for Sales with a sales plugin and more than 30 partner apps including Salesforce and HubSpot","url":"https://mlq.ai/news/openai-launches-chatgpt-for-sales-with-a-sales-plugin-and-more-than-30-partner-apps-including-salesforce-and-hubspot/"},{"title":"FourWeekMBA: ChatGPT for Sales Lists 33 Partner Plugins, Including 7 CRMs","url":"https://fourweekmba.com/ai-chatgpt-for-sales-lists-33-partner-plugins-including-7-crms/"}],"briefing_date":"11/19"},{"id":"ai-m5","title":"ChatGPTの常時稼働エージェント「dots」、Plus一部と法人に拡大","subcategory":"新モデル・新機能の発表","summary":"OpenAIは、常時稼働型エージェント「dots」をChatGPT Plusの一部ユーザーと、法人向け「Business Standard」の全ユーザーに広げた。これまではPro・Business Premiumなど上位プランに限られていた。","detail":"**背景**\n- 「dots」は9月29日のDevDay 2026で発表された。専用のクラウドコンピューター上で動き続け、会話と会話の合間も作業を進めるエージェントで、GPT-6 Astraで動く。\n- 当初の対象は個人向けPro、法人向けBusiness Premium、Enterprise（ベータ）などの上位プランだった。\n\n**今回の変更**\n- ITmediaによると、OpenAIのプロダクト責任者Thibault Sottiaux（Tibo）氏が11月19日にXで提供拡大を発表した。\n- **Plus**：一部の少数ユーザーに向けたテスト段階。この扱いを恒久化するかは明らかにしていない。\n- **Business Standard**：全ユーザーに提供を始める。米国の対象ワークスペースで、メンバー1人につきパーソナルDotが1つ付くとの報道もある（**未確認**）。\n\n**関連する動き**\n- OpenAIは、モバイルアプリでdotに専用タブを設ける新レイアウトも試していると報じられている。ChatGPTを「エージェント中心のアプリ」にする方針の一環とみられる。\n- OpenAIは「dotsは間違えることがある。重要な成果物は必ず確認を」と注意を促している。","why_it_matters":"高額プラン限定だった「24時間動く個人エージェント」が、中位の法人プランで使えるようになりました。定型の調査、資料作成、フォローアップを社員1人ずつに任せる運用を、低いコストで試せます。","importance":3,"published":"2026-11-20","sources":[{"title":"ITmedia AI＋: ChatGPT「Plus」プラン一部ユーザーに「dots」解禁 「Business Standard」全ユーザーにも","url":"https://www.itmedia.co.jp/aiplus/article/2611/20/2000003359/"},{"title":"The Next Web: OpenAI launches dots, always-on AI agents with their own cloud computers","url":"https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday"}],"briefing_date":"11/21"},{"id":"ai-m6","title":"Claude、Team/Enterprise向けにPC操作機能をベータ提供","subcategory":"新モデル・新機能の発表","summary":"Anthropicは11月20日、ClaudeがユーザーのPC画面を見て、許可されたデスクトップアプリを操作する「Computer use」のベータ版をTeam・Enterpriseプラン向けに提供開始した。初期設定はオフで、管理者が有効にしてから組織ごとに順次展開される。","detail":"**背景**\nAnthropicは11月12日に、Google Meetの会議に参加するClaude Meetings（ベータ）を出したばかり。業務用のエージェント機能を相次いで広げている。\n\n**何が起きたか**\n- 11月20日付のリリースノートに「Computer use (beta) for Team and Enterprise plans」が載った\n- 新しいClaude Desktopの画面で動き、Computerアクセスが有効ならWeb版やモバイル版のClaudeからも使える\n- 組織に対しては段階的に展開される\n\n**有効化の手順**\n- OwnerまたはPrimary Ownerが「組織設定 → Capabilities」でChat and Cowork unifiedをオンにし、Claude DesktopのComputer useをオンにする\n- 次に各ユーザーが、使うPCとアカウントごとに「Enable computer use」をオンにする\n- 最新版のClaude Desktopを、Claudeに使わせるPCで開いておく必要がある\n- 操作を許可するアプリは管理者がリストで制御できると報じられている（詳細は未確認）\n\n**今後の見通し**\n同じ時期にGoogleもGeminiのMac版で同様の機能を出しており、「AIがPCを直接操作する」機能の業務向け競争が本格化している。","why_it_matters":"API連携のないツールでも、生徒管理表への転記や決済画面の確認といった手作業の定型業務をAIに任せられる可能性があります。ただ、権限をどこまで渡すかの線引きが先に必要です。","importance":3,"published":"2026-11-20","sources":[{"title":"Claude Help Center: Release notes","url":"https://support.claude.com/en/articles/12138966-release-notes"},{"title":"Claude Help Center: Set up computer use for Team and Enterprise plans","url":"https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans"},{"title":"AI Weekly: Claude Computer Use Beta Lands on Team and Enterprise Plans","url":"https://aiweekly.co/alerts/claude-computer-use-beta-lands-on-team-and-enterprise-plans"}],"briefing_date":"11/23"},{"id":"ai-m7","title":"Anthropic、PRのレビュー・修正・承認を担う「Claude Ship」","subcategory":"新モデル・新機能の発表","summary":"AnthropicがGitHubのプルリクエストを対象に、レビュー・修正・承認判断をエージェントで回す「Claude Ship」を公開しました。チームが決めたポリシーに従って、Claudeがマージの手前までを進めます。","detail":"**背景**\nコーディングエージェントでコードを書く速さは上がりましたが、PRのレビュー待ち、CIの失敗対応、コンフリクト解消が新しいボトルネックになっています。Claude Shipはこの「出荷までの工程」を対象にした製品です。\n\n**何が起きたか**\n- 3つのエージェントで構成されています。\n  - **Code Review**（一般提供）: 変更を調べ、マージ前に問題点を指摘します。\n  - **PR Steward**（パブリックベータ）: 失敗したCI、マージコンフリクト、レビューコメントに対応します。PRの承認やマージはしません。\n  - **Claude Approvals**（パブリックベータ）: チームがリポジトリにファイルとして書いた承認ポリシーに従い、定型的な変更を承認できます。ポリシーファイルがあるリポジトリでのみ動きます。\n- Claude Codeでは `/ship` コマンドから試せます。\n\n**提供条件・料金**\n- 対象はClaude Team / Enterpriseプランで、GitHub上のプロジェクトに限られます。\n- 料金はトークン従量です。管理者はCode ReviewとPR Stewardに利用上限を設定できます。\n- Anthropicは、自動承認をいきなり本番の判断に使わず、まず観察のみのモードで試すよう推奨しています。観察モードでも、Claudeのレビューを使うポリシーはCode Reviewとして課金されます。\n\n**今後の見通し**\n「人が最終承認する」前提がポリシー次第で緩む方向です。PR StewardとApprovalsの一般提供の時期は未確認です。","why_it_matters":"開発チームがあれば、定型PR（依存更新や軽微な修正など）の承認ルールを文書にしておくだけで、レビュー工数を減らす試験導入ができます。まず観察モードで、人の判断とどれだけ一致するかを測るのが現実的です。","importance":3,"published":"2026-11-23","sources":[{"title":"9to5Mac: Anthropic launches new Claude Ship feature for builders","url":"https://9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders/"},{"title":"Claude: Claude Ship（製品ページ）","url":"https://claude.com/product/claude-ship"},{"title":"Claude Code Docs: Claude Ship","url":"https://code.claude.com/docs/en/claude-ship"},{"title":"Investing.com (Reuters): Anthropic launches Claude Ship to help developers ship code faster","url":"https://www.investing.com/news/stock-market-news/anthropic-launches-claude-ship-to-help-developers-ship-code-faster-5046300"}],"briefing_date":"11/24"},{"id":"ai-m8","title":"Anthropicの先回り型エージェント「Claude Duet」が日本でも提供開始","subcategory":"新モデル・新機能の発表","summary":"Anthropicは、自分から動くAIエージェント「Claude Duet」の研究プレビューを米国外に広げ、11月26日（日本時間）から日本でも順次使えるようにした。Pro・Max・Ultraのウェイトリスト登録者に招待が届き始めている。","detail":"**背景**\n- Claude Duetは2026年10月21日（米国時間）に、米国のPro・Max加入者向けのウェイトリスト制研究プレビューとして始まった。指示を待たずに動く「プロアクティブ型」のエージェントで、MetaのMuseやOpenAIのDotsと競合する。\n\n**何が起きたか**\n- 報道によると、研究プレビューの対象がインド、ブラジル、インドネシア、日本に広がった。発表は同社のカラン・アフジャ氏によるXへの投稿。\n- ウェイトリストに登録していたPro・Max・Ultraユーザーに招待が届き始めた。Teamプランも、管理者がDuetを有効にできるよう順次対応するとされる。\n\n**仕組み**\n- 接続したアプリやデータソースを数時間ごとに確認し、対応が必要なものだけを知らせる。メール送信や支払いの前には承認を求める。\n- 米国版の報道では、Claude Opus 5.5をベースに6,000超のコネクタとつながり、専用の仮想マシン上でバックグラウンド作業を進めるとされる。\n- 追加料金はないが、使用量の上限は通常のClaudeと共有する。\n\n**注意点**\n- 11月26日時点で、公式ヘルプセンターの記載は「米国のみ」のままだとする報道がある。日本の全ユーザーが今すぐ使えるかは**未確認**。","why_it_matters":"受講者からの問い合わせ、決済、カレンダーをAIが巡回し、要対応のものだけを知らせる「AI秘書」の形がそのまま参考になる。少人数で回すGLORY ACADEMYの運営でも、まず招待を受けて試す価値がある。","importance":3,"published":"2026-11-26","sources":[{"title":"ITmedia AI＋: 「Claude Duet」日本でも開始　AnthropicのAIエージェント、研究プレビューを米国外に拡大","url":"https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/"},{"title":"corriente.jp: AnthropicのAIエージェント「Claude Duet」、日本でも研究プレビュー開始。Pro／Max／Ultra向けに招待制で提供","url":"https://corriente.jp/anthropic-claude-duet-japan-research-preview/"},{"title":"CNBC: Anthropic announces preview of Claude Duet, a personal AI agent to take on Muse, Dots","url":"https://www.cnbc.com/2026/10/21/anthropic-preview-of-claude-duet-personal-ai-agent-take-on-muse-dots.html"}],"briefing_date":"11/27"},{"id":"ai-m9","title":"米感謝祭のEC、AI経由の流入が前年比162%増","subcategory":"サービスへのAI組み込み事例","summary":"Adobeの集計で、2026年の米感謝祭当日のオンライン支出は過去最高の71億ドル（前年比10.4%増）になった。AIアシスタント経由で小売サイトに来た訪問は約162%増え、ほかの経路より購入率が74%高かったと報じられている。","detail":"**背景**\n- Adobeは、今年のホリデー商戦でAI経由のトラフィックが感謝祭当日に前年比159%、ブラックフライデーに95%、サイバーマンデーに88%伸びると予測していた。\n- 11月22日時点で、シーズン累計のAI経由流入は前年比127%増だった。\n\n**何が起きたか**\n- 感謝祭当日（11月26日）の米国オンライン支出は71億ドル。前年比10.4%増で、Adobe自身の予測69億ドルを上回った。\n- モバイル経由の支出比率は過去最高の63.2%。\n- AI経由の小売サイト流入は約162%増と、予測の159%を上回った。\n- AI経由の訪問者は、他の流入元より購入率が74%高い。訪問あたり売上が92%高いとする報道もあるが、これは二次情報のみで**未確認**。\n\n**見通し**\n- ブラックフライデーからサイバーマンデーまでの実績が続けて公表される見込み。AIで「調べる」役割が定着する一方、決済は人が行う構図だと分析されている。","why_it_matters":"検索エンジンに加えて、生成AIからの送客が「質の高い流入」として数字に表れ始めた。自社ECや店舗サイトでも、AIに正しく参照される商品情報・構造化データの整備（いわゆるAI検索対策）とAI経由流入の計測を、今すぐ検討する価値がある。","importance":3,"published":"2026-11-27","sources":[{"title":"TipRanks (The Fly): Adobe data shows AI traffic soaring as Thanksgiving online sales reach $7.1B","url":"https://www.tipranks.com/news/the-fly/adobe-data-shows-ai-traffic-soaring-as-thanksgiving-online-sales-reach-7-1b-thefly-news"},{"title":"Pomegra: Adobe: Thanksgiving Online Sales Hit Record $7.1B in 2026","url":"https://pomegra.io/news/adobe-thanksgiving-online-sales-hit-record-71b-in-2026"},{"title":"shashi.co: Adobe Thanksgiving Data Shows AI Traffic Up 162% and Converting 74% Better","url":"https://www.shashi.co/2026/11/adobe-thanksgiving-data-shows-ai.html"}],"briefing_date":"11/28"},{"id":"ai-m10","title":"ベルシステム24、中小企業向け「AI秘書」電話応対を月9900円で","subcategory":"サービスへのAI組み込み事例","summary":"伊藤忠系のコールセンター大手ベルシステム24が、生成AIで電話応対を自動化する「AI秘書」を中小企業・個人事業主向けに展開する。料金は月9,900円から（初期費用は別）と共同通信が報じた。","detail":"**背景**\nベルシステム24は、人が電話を代わりに受ける「e秘書」を長く提供してきた。そのノウハウを生成AIに移し、人手の足りない中小企業の電話対応を自動化する。\n\n**何が起きたか**\n- 11月24日、生成AIの電話応対サービス「AI秘書」を中小企業・個人事業主向けに展開する方針が判明（共同通信）。25日から提供予定と報じられた\n- 相手から用件を聞き取って担当者に伝える取り次ぎや、**注文の受け付け**ができる\n- 相手の発言に合わせて自然に音声でやりとりし、**話す速さや口調も設定**できる\n\n**料金・データの扱い**\n- 月額**9,900円から**（初期費用は別）\n- 聞き取った個人情報は**AIの学習に使わない**としている\n- 全国展開を目指す\n\n**注意点**\n- 公式リリースは確認できておらず、報道ベースの情報。細かい機能や対応時間は未確認\n\n**見通し**\n- コールセンター大手が中小企業向けに安い価格を出したことで、音声AIの電話対応が小さな事業者にも広がりそう","why_it_matters":"受講の問い合わせや入会前の質問を、月1万円程度でAIに一次対応させられる時代になりました。GLORY ACADEMYで電話やLINEの問い合わせ窓口を自動化する際の、価格の目安になります。","importance":3,"published":"2026-11-24","sources":[{"title":"東京新聞デジタル（共同通信）: ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対","url":"https://www.tokyo-np.co.jp/article/530455"},{"title":"琉球新報（共同通信）: ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対","url":"https://ryukyushimpo.jp/kyodo/entry-5614183.html"}],"briefing_date":"11/25"}]},{"id":"poker","name":"日本のポーカー業界","color":"#10b981","items":[{"id":"poker-m1","title":"神戸の無許可ポーカー大会で主催者4人逮捕、全国初の風営法違反","subcategory":"法規制・行政","summary":"兵庫県警は、7月に神戸市内で無許可のポーカー大会を開いたとして「兵庫ポーカー連盟」を名乗る男4人を風営法違反（無許可営業）容疑で逮捕しました。ポーカー大会の主催者が逮捕されるのは全国で初めてで、県警は賭博や賞品提供の違反も視野に捜査しています。","detail":"**何が起きたか**\n\n兵庫県警は11月18日、神戸市中央区の会社役員・荒木友樹容疑者（51）ら41〜52歳の男4人を風営法違反（無許可営業）容疑で逮捕したと発表しました。県警によると、ポーカー大会の主催者が逮捕されるのは全国で初めてです。逮捕日は報道により「9日に3人、17日に1人」などの記載があり、細部は未確認です。\n\n**大会の概要（報道ベース）**\n\n- 2026年7月24〜26日、神戸・北野の貸会場でトランプ台14台を置いて開催\n- 延べ541人が参加し、参加費（1人3千〜10万円）などで約1000万円を売り上げ、数百万円の利益とみられる\n- 順位に応じたポイント付与や、優勝者への神戸牛などの賞品提供があった\n\n**警察の判断と主催者の主張**\n\n- 大会9日前に通報があり、県警は「2日以上の開催で継続性がある」「参加費で利益が出る」ことから、ゲームセンター等と同様に公安委員会の許可が必要だと計3回警告。それでも開催され、最終日に強制捜査に入った\n- 4人は開催は認める一方「許可がいるとは思っていなかった」と容疑を一部否認。「ポーカーは遊技ではなく競技、3日間なので継続的ではないと弁護士に言われた」との趣旨の主張も報じられている\n- 県警は賭博や風営法の賞品提供禁止に当たる可能性も捜査中\n\n**今後の見通し**\n\n業界ではJPBA・PPCJが10月末に店舗運用指針を公表し、賞品提供の禁止などを明記したばかりです。今回の立件で、店舗外の単発・短期イベントでも「営利性＋継続性」があれば許可が必要という警察の見解が明確になり、各地の大会主催者が開催形態や許可取得を見直す可能性があります。起訴の有無や賭博罪での立件は未確認です。","why_it_matters":"アカデミーとして大会・交流イベントを開く場合、参加費収入と2日以上の開催は許可要否の判断材料になり、賞品提供は違反リスクがある点を押さえ、イベント設計を風営法・店舗運用指針に照らして再点検すべきです。受講生への法令教育のよい教材にもなります。","importance":3,"published":"2026-11-18","sources":[{"title":"神戸新聞NEXT: 神戸で違法ポーカー大会、3日間で数百万円利益か　順位に応じて賞品付与　逮捕の4人、容疑を一部否認","url":"https://www.kobe-np.co.jp/news/jiken/202611/0021048894.shtml"},{"title":"サンテレビニュース: 神戸で無許可のポーカー大会 主催者の男4人を逮捕 風営法違反の疑いで全国初","url":"https://www.sun-tv.co.jp/suntvnews/news/2026/11/18/97945/"},{"title":"朝日新聞（Yahoo!ニュース）: 「兵庫ポーカー連盟」4人逮捕 大会無許可開催容疑、神戸牛など賞品","url":"https://news.yahoo.co.jp/articles/fcc756cf147bc831bb1ade338c2f5e8fbf27bb25"},{"title":"The Japan Times: Four men arrested over unauthorized poker tournament, a first in Japan","url":"https://www.japantimes.co.jp/news/2026/11/18/japan/crime-legal/unauthorized-poker-tournament/"}],"briefing_date":"11/19"},{"id":"poker-m2","title":"岡山市でポーカー賭博店を摘発、経営者ら10人を現行犯逮捕","subcategory":"法規制・行政","summary":"岡山中央署は11月18日夜、岡山市北区田町のビルの一室にあるポーカー賭博店を家宅捜索しました。経営者とディーラーを賭博開帳図利の疑いで、客8人を賭博の疑いで、計10人を現行犯逮捕しています。","detail":"**何が起きたか**\n- 岡山中央署は内偵捜査を経て、11月18日夜に岡山市北区田町の店舗を家宅捜索し、19日に逮捕を発表しました。\n- 逮捕されたのは次の10人です。\n  - 経営者の男（54）とディーラーの男（41）：賭博開帳図利の疑い\n  - 24〜49歳の男性客8人：賭博の疑い\n- 店は「BAR CHEVROLET（シボレー）」と報じられています。\n\n**容疑の内容（報道ベース）**\n- トランプなどを使い、客に金銭を賭けさせるポーカー賭博をさせていた疑いです。\n- 店は手数料の名目で客から金銭を受け取っていたとされます。\n- 警察は、10人の認否を捜査に支障があるとして明らかにしていません。資金の流れや背後関係を調べています。\n- 客8人は取り調べのあと釈放されたという報道があります（詳細は未確認）。\n\n**背景**\n- 神戸の大会主催者の逮捕（風営法違反）と同じ時期の摘発です。こちらは風営法ではなく、刑法の賭博罪で立件されています。\n- アミューズメントポーカーとして営業する店舗と、金銭を賭けさせる賭博店の違いを、警察は明確に区別して取り締まっています。","why_it_matters":"報道が続くと「ポーカー＝賭博」というイメージが強まりやすくなります。アカデミーの発信では、金銭を賭けない遊技・競技としてのポーカーと賭博との違いを明確に示し、受講者が違法な店に出入りしないよう注意を促すべきです。","importance":2,"published":"2026-11-19","sources":[{"title":"KSB瀬戸内海放送: 岡山市北区田町のポーカー賭博店 経営者とディーラー 客8人を現行犯逮捕","url":"https://news.ksb.co.jp/article/17063009"},{"title":"OHK岡山放送: 岡山市の繁華街でポーカー賭博店を摘発 経営者の54歳男と客ら計10人を賭博の疑いで現行犯逮捕","url":"https://news.yahoo.co.jp/articles/1e51501ee254a0e19f99bcfb2abbdca82bc8cde9"},{"title":"山陽新聞デジタル: ポーカー賭博場開いたか 岡山中央署、容疑で経営者ら2人と客8人逮捕","url":"https://news.yahoo.co.jp/articles/bf37487f943f87415e53b31e9f746d7f3349616b"}],"briefing_date":"11/20"},{"id":"poker-m3","title":"新宿でポーカー賭博店運営か、70歳男逮捕　7カ月で約3億円","subcategory":"法規制・行政","summary":"警視庁は、新宿区の2カ所でポーカー賭博店を運営した疑いで韓国籍の70歳の男を逮捕しました。手数料は1ゲーム1人最大4000円で、店の売り上げは約7カ月で3億円にのぼるとみられています。","detail":"**何が起きたか**\n- 警視庁暴力団対策課は、賭博場開張図利の疑いで韓国籍の男（70）を逮捕した。\n- 逮捕容疑は3〜10月、新宿区大久保のマンションと同区愛住町のビルの一室で客にポーカー賭博をさせ、手数料名目で金銭を受け取った疑い。\n\n**数字と仕組み**\n- 手数料は1ゲームにつき1人最大4000円。\n- 店の売り上げは約7カ月で約3億円、容疑者の取り分は約700万円とみられる。\n- 警視庁によると、容疑者は店の管理、集客、トラブル対応、家賃の支払いなどを担当していた。\n\n**容疑者の主張と関連捜査**\n- 「賭博場を開帳した認識はない。部屋を貸しただけ」と否認している。\n- 愛住町の店については、警視庁が10月にも運営に関わった男女5人を逮捕している。\n- 歌舞伎町近くのタワーマンションの部屋を「二重転貸」した疑いも報じられている。\n- 警視庁は、売り上げが暴力団に流れた可能性や、ほかの違法店への関与も調べている。\n\n**見通し**\n- 今週は神戸の大会主催者の逮捕、岡山での摘発2件も報じられた。報道でポーカーと賭博・反社会的勢力が結びつけて扱われる場面が増えている。","why_it_matters":"マンションの一室で営業する賭博店の報道が続くと、ポーカー全体のイメージが下がりかねません。アカデミーとしては「お金を賭けない学び場」である点と、受講生を違法な場に紹介・誘導しないことを、案内文やSNSではっきり示しておくのが安全です。","importance":3,"published":"2026-11-20","sources":[{"title":"KSB瀬戸内海放送(ANN): 新宿区で違法ポーカー店開帳か 韓国籍の男逮捕 約7か月で700万円受け取る 警視庁","url":"https://news.ksb.co.jp/ann/article/17068737"},{"title":"ABEMA TIMES: 新宿区で違法ポーカー店開帳か 韓国籍の男逮捕","url":"https://times.abema.tv/articles/-/10290938"},{"title":"産経新聞(Yahoo!ニュース): 東京・新宿で複数のポーカー賭博店運営か、韓国籍の男逮捕 7カ月で約3億円売り上げ","url":"https://news.yahoo.co.jp/articles/08f97b6d3a9ba56ac2c740125974e353fd9e6320"}],"briefing_date":"11/22"},{"id":"poker-m4","title":"JOPT 2027 Tokyo #01、全156トーナメントのガイド公開","subcategory":"大会・イベント","summary":"JOPTは、12月24日から2027年1月3日までベルサール高田馬場で開く「JOPT 2027 Tokyo #01」のPlayers Guideを公開しました。全156トーナメントで、全国の提携店舗ではサテライトが始まっています。","detail":"**概要**\n- 日程は2026年12月24日〜2027年1月3日の11日間、会場は東京・ベルサール高田馬場。\n- JOPT公式Xは11月16日にPlayers Guideの公開を告知し、トーナメント数を「全156」とした。NLHのほか、ミックスゲームやクリスマス限定の種目もある。\n\n**参加ルート**\n- 公式サテライトは全国の提携ポーカールームで開かれている（11月20〜21日も都内などで実施）。日程・参加費・獲得チケットは店舗ごとに異なる。\n- 第三者サイトによると、会場のメインDay1はJOPTチケット3枚と8,000円。オンラインDay1にはサテライトで得たチケットを使う。公式ガイドとの照合は未確認。\n- JOPT公式アプリ「JOPT Games」でも、国内外の大会へのオンライン予選・サテライトが続いている。\n\n**注意点**\n- プライズ総額を「1億円」とする記事もあるが、別の記事は「未公表」としており、未確認。\n- 個別のバイインや時間割は公式Players Guideで確認する必要がある。","why_it_matters":"年末年始の最大イベントで、受講生がライブトーナメントに初めて出る目標にしやすい大会です。アカデミーでは、サテライトとチケット制の仕組み、多日程トーナメントの戦い方などを12月前半までに講座やコンテンツにしておくと集客につながります。","importance":2,"published":"2026-11-16","sources":[{"title":"Japan Open Poker Tour: Players Guide 2027 Tokyo #01","url":"https://events.japanopenpoker.com/jopt-2027-tokyo-01"},{"title":"JOPT / Japan Open Poker Tour 公式X","url":"https://x.com/japanopenpoker?lang=ja"},{"title":"ライトスリー: 【総額1億円】JOPT 2027 Tokyo #01が2026年12月24日から年明けまで開催！","url":"https://light-three.com/jopt/"}],"briefing_date":"11/22"},{"id":"poker-m5","title":"APT Championship台北開幕、日本の阿部祐介がPLO制覇","subcategory":"プレイヤー・コミュニティ","summary":"台北で11月13日に開幕したAPT Championship 2026で、日本の阿部祐介選手がEvent #2のPLOを制しました。National Cupはエントリー2,459の記録となり、日本の中島幸之介選手がFlight Aのチップリーダーでした。","detail":"**大会の概要**\n- アジアンポーカーツアー（APT）の年間チャンピオンシップで、台北のRed Spaceで11月13日に開幕した。会期は11月29日まで（11月27日までとする資料もある）。\n- メインイベントは11月23〜27日で、保証額は500万ドル。\n\n**日本勢の結果**\n- 阿部祐介（Yusuke Abe）選手が初日にEvent #2「TWD 16,000 Pot-Limit Omaha High」で優勝した。\n- National Cup（バイインTWD 16,000、保証TWD 2,000万）では、中島幸之介（Konosuke Nakajima）選手がFlight Aのチップリーダーになった。\n\n**National Cupの結果**\n- エントリーは2,459で、大会の記録となった。\n- 優勝は豪州のTroy McLean選手。3人でのICMディール後、TWD 3,256,000（約9万9,880ドル）とメインイベントのシート（TWD 330,000相当）を得た。\n\n**今後**\n- 日本勢が多く出場するメインイベントの結果は11月27日ごろに判明する見込み。\n\n### 続報（11/29号）APT台北メイン、小西明宏4位・安孫子大輔6位\n台北で開かれたAPT Championship 2026のメインイベントで、日本の小西明宏選手が4位、安孫子大輔選手が6位に入りました。優勝はオランダのJoris Ruijs選手で、賞金はTWD 35,118,600でした。","why_it_matters":"アジアの大会では日本人の入賞やタイトルが当たり前になりつつあり、受講生が「海外遠征」を現実的な目標として考えやすくなっています。アカデミーでは、PLOなどNLH以外の種目や海外大会の基本（ディール、ICM）を教える講座の需要を見ておく価値があります。","importance":2,"published":"2026-11-15","sources":[{"title":"SoMuchPoker: APT Championship 2026 Opens With 820 National Cup Entries","url":"https://somuchpoker.com/news/apt-championship-2026-national-cup-820-entries-opening-day"},{"title":"SoMuchPoker: Troy McLean Wins Record 2,459-Entry National Cup Championship After Three-Way Deal at APT Championship 2026","url":"https://somuchpoker.com/news/troy-mclean-wins-apt-championship-2026-national-cup"},{"title":"PokerNews: Troy Mclean Wins APT Championship National Cup","url":"https://www.pokernews.com/news/2026/11/troy-mclean-national-cup-championship-aptc-taipei-52820.htm"},{"title":"PokerNews: Joris Ruijs Wins 2026 APT Championship Main Event for $1.1M","url":"https://www.pokernews.com/news/2026/11/joris-ruijs-wins-apt-championship-main-event-52910.htm"},{"title":"Asian Poker Tour: APT Championship 2026 Main Event Player Profiles","url":"https://www.theasianpokertour.com/news/apt-championship-2026-main-event-player-profiles"},{"title":"SomuchPoker: Joris Ruijs Wins APT Championship Main Event 2026","url":"https://somuchpoker.com/news/joris-ruijs-wins-apt-championship-main-event-2026"}],"briefing_date":"11/22"},{"id":"poker-m6","title":"鹿児島市長がNIPPON SERIES来場、次回開催にも言及","subcategory":"大会・イベント","summary":"11月12〜15日に鹿児島市で開かれた「GO by NIPPON SERIES 鹿児島」に下鶴隆央市長が来場し、主催のArena gamesと次回の鹿児島開催について懇談した。次は12月11〜13日に香川・高松で開催予定。","detail":"**何が起きたか**\n株式会社Arena gamesが運営する「GO by NIPPON SERIES 鹿児島」が11月12日〜15日、鹿児島市のライカ南国ホールで開催された。下鶴隆央・鹿児島市長が会場を訪れ、同社代表取締役の矢倉賢一氏と懇談。市長の来場は3月の初回鹿児島大会に続き2回目で、次回の鹿児島開催についても話が及んだとされる（具体的な発言内容は未確認）。\n\n**大会シリーズの狙い**\n- 地元自治体・事業者・観光協会と連携し、交流人口の増加や地域活性化を掲げる\n- 2026年3月26〜29日に初の鹿児島大会を開催、その前に市長を表敬訪問\n\n**今後の予定**\n- GO by NIPPON SERIES 香川：12月11〜13日、あなぶきアリーナ香川（高松市）\n- その後、東京大会と韓国・仁川大会も予定\n\n**ポイント**\n神戸での主催者逮捕やWPT TOKYO見送りなど規制面の逆風がある一方、自治体首長が公の場で関与する地方大会も続いており、「地域振興」の文脈での大会運営が一つのモデルになりつつある。","why_it_matters":"自治体と連携した地方大会は、地方在住の受講生にとって実戦機会であり、提携・出張講座の接点にもなる。行政が関与する健全な大会の事例を押さえ、アカデミーの立ち位置を説明できるようにしておきたい。","importance":2,"published":"2026-11-14","sources":[{"title":"ベストカレンダー: 鹿児島市長がポーカー大会に来場、NIPPON SERIES次回開催にも言及","url":"https://bestcalendar.jp/press/166289"},{"title":"アニメ！アニメ！（PR TIMES）: GO by NIPPON SERIES 鹿児島 関連リリース","url":"https://animeanime.jp/release/prtimes/20261114/326997.html"}],"briefing_date":"11/21"}]},{"id":"world","name":"国内外の大型ニュース","color":"#f59e0b","items":[{"id":"world-m1","title":"アンソロピックがナスダック上場、史上最大IPO　NYダウは一時1100ドル安","subcategory":"経済・マーケット","summary":"米AI開発アンソロピックが19日ナスダックに上場し、初値は公開価格83ドルを34%上回る111.50ドルとなった。一方でAIの収益性への警戒からNYダウは一時1100ドル超下落し、約5カ月ぶりに5万ドルを割り込んだ。","detail":"**何が起きたか**\n- 対話AI「Claude」を開発するアンソロピックがティッカー「ANT」でナスダックに上場。公開価格83ドルに対し初値は111.50ドル（34%高）。\n- 調達額は約813億ドルとの報道（Yahoo Finance）と、約793億7700万ドルとする共同通信の報道（円換算は見出しで12.6兆円）があり、いずれもSpaceXを上回る過去最大のIPOとされる。\n- 時価総額は日経によると初値ベースで約1.4兆ドル（約224兆円）、完全希薄化後ベースで約2兆ドル。\n- 株価はその後売りに押され、一時90ドル台前半まで下落。初日の終値は未確認。\n\n**市場全体**\n- ダウ平均は朝方200ドル高で始まったが、午後に下げ幅を拡大し一時1100ドル超安、節目の5万ドルを割った。ナスダック総合指数も大幅反落。\n- AI企業が巨額投資に見合う利益を上げられるかへの不安と、エヌビディアの経営の不透明感が重荷になったと報じられている。ダウ・ナスダックの19日終値は未確認。\n\n**今後**\n- 東京市場（20日）でもAI・半導体関連株への波及が焦点になる。","why_it_matters":"AIブームを象徴する巨大IPOと同時にAI株の急落が起き、AI投資の持続性が市場の最大の論点になっている。日本株や年金・投信の運用成績にも直結する。","importance":3,"published":"2026-11-19","sources":[{"title":"日本経済新聞: アンソロピック上場、初値111.5ドル 公開価格3割高で時価総額220兆円","url":"https://www.nikkei.com/article/DGXZQOGN19CLX0Z11C26A1000000/"},{"title":"日本経済新聞: NYダウ一時1000ドル超急落、5カ月ぶり5万ドル割れ テック売り連鎖","url":"https://www.nikkei.com/article/DGXZQOFL19CNV0Z11C26A1000000/"},{"title":"共同通信（Yahoo!ニュース）: 米AI開発アンソロピック上場 12.6兆円調達、過去最大","url":"https://news.yahoo.co.jp/articles/3b25748fd58e725a37419b136dc3a840e790a727"},{"title":"NPR: Investors scramble for a piece of AI giant Anthropic in blockbuster IPO","url":"https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion"},{"title":"共同通信（Yahoo!ニュース）: NY株一時1100ドル超安 AI懸念で節目5万ドル割れ","url":"https://news.yahoo.co.jp/articles/481cff9ea4e92171aa6742b0b9ca8dcd46cae6ff"}],"briefing_date":"11/20"},{"id":"world-m2","title":"日経平均3007円安、下げ幅歴代5位　AI・半導体株に売り","subcategory":"経済・マーケット","summary":"20日の東京株式市場で日経平均株価は3007円56銭安の5万6436円65銭と急落し、下げ幅は歴代5番目となった。米国でのAI・半導体株売りが波及し、7カ月ぶりに5万7000円を割り込んだ。","detail":"**何が起きたか**\n- 11月20日の日経平均終値は**5万6436円65銭（前日比3007円56銭安、5.06%安）**。3日ぶりの反落で、5万7000円割れは4月13日以来約7カ月ぶり。下げ幅は1日として歴代5位、この日の安値で取引を終えた。\n- TOPIXは148.25ポイント安の3674.22。\n\n**背景**\n- 19日の米国市場はナスダック2.25%安、S&P500 2.02%安、ダウ2.19%安と大幅下落。過去最大規模のアンソロピック上場もAI熱を支えきれなかった。\n- エヌビディアは好決算を発表したものの、CEO交代後の経営への不安やバリュエーション懸念で株価は下落。\n- FRBが公表した10月FOMC議事要旨では、ほぼ全員が追加利上げを適切と判断し、2人が12月の0.25%超の大幅利上げにも言及。金利上昇懸念が成長株売りを加速させた。\n\n**為替**\n- 株安によるリスク回避の円買いで、ドル円は東京市場で159円台前半へ。ロンドン市場では158円70〜80銭まで円高が進んだ。\n\n**今後**\n- 20日の米市場でもナスダックが取引時間中に3%前後下落と報じられ（終値は未確認）、週明けの東京市場も波乱含み。12月8〜9日のFOMCに向けた米指標が焦点。\n\n### 続報（11/25号）日経平均2207円高と急反発 エヌビディア効果\n3連休明けの24日、日経平均は前週末比2207円98銭高の5万8644円63銭と急反発した。エヌビディアのフアン氏CEO復帰を受け、AI・半導体株に買い戻しが広がった。\n\n### 続報（11/27号）日経平均487円高と反発、米市場はAI株売りで乱高下\n25日の米市場は、物価指標の上振れと新関税案を受けてAI株が売られ、ナスダックは日中に約4％下げた後、下げ幅を縮めて取引を終えた。日経平均は25日に1633円安と急落し、26日は487円高の5万7499円と反発した。","why_it_matters":"新NISAなどで株式・投資信託を持つ人の資産評価に直接響き、AIブームの調整局面入りかどうかが今後の景気・賃金の見通しにも影響します。","importance":3,"published":"2026-11-20","sources":[{"title":"日本経済新聞: 日経平均終値3007円安、AI・半導体に売り アンソロピックに祝杯ならず","url":"https://www.nikkei.com/article/DGXZQOFL200MHTQ6A121C2000000/"},{"title":"日本経済新聞: 東証大引け 日経平均は反落 7カ月ぶり5万7000円割れ、下げ幅歴代5位","url":"https://www.nikkei.com/article/DGXZQOFL205H00Q6A121C2000000/"},{"title":"Yahoo Finance: Stock market today: Nasdaq plunges, Dow and S&P 500 sink as Anthropic IPO fails to ease AI worries","url":"https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html"},{"title":"財経新聞: FOMC議事要旨、12月の大幅利上げを2人が提起―AI投資がインフレリスクに","url":"https://www.zaikei.co.jp/article/20261119/878343.html"},{"title":"日本経済新聞: 外為14時 円相場、堅調 159円台前半 株一段安で","url":"https://nikkei.com/article/DGXZQOFL204H90Q6A121C2000000"},{"title":"日本経済新聞: 東証大引け 日経平均は反発 AI半導体関連に買い 米エヌビディア急伸で","url":"https://www.nikkei.com/article/DGXZQOFL244L90U6A121C2000000/"},{"title":"株探: 日経平均 大引け｜急反発、エヌビディア効果でAI関連に買い戻し (11月24日)","url":"https://kabutan.jp/news/marketnews/?b=n202611241187"},{"title":"財経新聞: 日経平均寄与度ランキング（大引け）","url":"https://www.zaikei.co.jp/article/20261124/878949.html"},{"title":"OANDA: NYダウ見通し｜フアン氏CEO復帰で1448ドル高","url":"https://www.oanda.jp/lab-education/market_news/report_us30_20261124/"},{"title":"Yahoo Finance: Stock market today: Dow erases losses to end positive, S&P 500 and Nasdaq recover ground amid AI sell-off","url":"https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"},{"title":"CNBC: Dow closes higher Wednesday, wiping out 1,100-point loss in stunning rebound","url":"https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html"},{"title":"TradingKey: S&P 500, Nasdaq Fall for Second Day, Nvidia Drops Nearly 4% More; US Core PCE Rises to 3.3%","url":"https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey"},{"title":"日本経済新聞: 日経平均株価、終値1633円安 フジクラ売り誘ったAI懸念","url":"https://www.nikkei.com/article/DGXZQOFL250PVTV21C26A1000000/"},{"title":"日本経済新聞: 日経平均株価が反発 終値は487円高の5万7499円","url":"https://www.nikkei.com/article/DGXZQOFL260M60W6A121C2000000/"},{"title":"マイナビニュース: 1ドル160円目前、日米が12月に「同時利上げ」なら円安は止まる？","url":"https://news.mynavi.jp/premium/article/20261126-5406167/"}],"briefing_date":"11/21"},{"id":"world-m3","title":"米が半導体輸出規制強化、日経平均801円安","subcategory":"経済・マーケット","summary":"米商務省は16日、マレーシアやシンガポールなど5カ国への先端AI半導体輸出に許可制を導入した。米半導体株が急落し、17日の日経平均は801円安の5万8860円と続落、5万9000円を割り込んだ。","detail":"**何が起きたか**\n- 米商務省産業安全保障局（BIS）が16日、エヌビディアなど米企業の先端チップを**マレーシア、タイ、インドネシア、シンガポール、ブラジル**の5カ国へ輸出する際に許可を義務付ける規則を発表。即日発効で、60日間の意見募集期間を設ける。\n- 狙いは、中国企業が海外データセンター経由で先端チップにリモートアクセスする「抜け穴」を塞ぐこと。\n\n**市場の反応**\n- 16日の米市場でナスダックは約2%安、フィラデルフィア半導体株指数は5%超下落。\n- 17日の東京市場で日経平均は**801円59銭（1.34%）安の5万8860円43銭**と続落。5万9000円割れは9日以来で、値がさの半導体関連株が売られた。\n- アジアではサムスン電子、TSMCが5%近く下落、東南アジアのデータセンター関連株も急落。\n- 円相場は1ドル=159円台前半で推移（一時159円61銭）。\n\n**今後の見通し**\n- 米企業が例外措置を受けられる可能性も報じられており、運用の詳細が焦点。エヌビディアを巡る騒動と重なり、半導体株の不安定な値動きが続く可能性がある。","why_it_matters":"AI半導体をめぐる米中対立が東南アジアにも拡大し、日本株の牽引役である半導体関連銘柄と投資マネーの流れに直結する。","importance":3,"published":"2026-11-17","sources":[{"title":"日本経済新聞: 日経平均大引け 続落 801円安の5万8860円","url":"https://nikkei.com/article/DGXZQOFL1753O0X11C26A1000000"},{"title":"日本経済新聞: 日経平均、終値801円安 NVIDIA騒動に米半導体規制の二重苦","url":"https://www.nikkei.com/article/DGXZQOUB170JMTX11C26A1000000/"},{"title":"investingLive: WSJ: US imposes chip export licenses on 5 countries to close China's data center loophole","url":"https://investinglive.com/news/wsj-us-imposes-chip-export-licenses-on-5-countries-to-close-china-s-data-center-loophole/"},{"title":"株探: 東京為替：ドル・円は反落、午後は下落基調","url":"https://kabutan.jp/news/marketnews/?b=n202611171236"}],"briefing_date":"11/18"},{"id":"world-m4","title":"【続報】エヌビディア、フアン氏がCEOに復帰","subcategory":"経済・マーケット","summary":"米エヌビディアは11月23日、辞任していたジェンスン・フアン氏を即日付でCEOと取締役に戻すと発表した。株価は一時30%超上がり、NYダウも一時1300ドル超値上がりした。","detail":"**背景**\n- フアン氏は11月12日に社長兼CEOと取締役を辞任した（報道によっては「11日付」）。複数の婚外関係をめぐる報道や、中国のスパイとされる人物との関係が問題になっていた。\n- その後はコレット・クレスCFOが暫定CEOを兼ねていた。取締役会は当初、フアン氏を復帰させる考えはないとしていた。\n\n**何が起きたか**\n- 取締役会は全会一致で、フアン氏を社長兼CEOと取締役に即日付で戻すと決めた（SECへの8-K提出で確認）。\n- 会社は「米政府高官の意見」を聞いたうえで、国家安全保障上のリスクはないと判断したと説明している。トランプ大統領は、自分が取締役会を「説得した」と述べた。\n- 独立取締役でつくる委員会の調査はこの先も続ける。クレス氏はCFOに戻る。\n\n**市場の反応**\n- エヌビディア株は一時33〜37%上がった（報道によって数字が違う）。\n- NYダウは寄り付きから一時1300ドル超、ナスダック総合指数は一時1600ポイント超上がった。インテルも一時16%高。終値は**未確認**。\n\n**今後の見通し**\n- 民主党のシューマー、ウォーレン両上院議員は調査に乗り出す考えを示しており、政治問題になる可能性がある。","why_it_matters":"AI相場が大きく崩れる中で中心銘柄のトップが戻り、24日の東京市場では半導体株の反発材料になる見込みです。政権が民間企業の経営判断に関わったことにも注意が必要です。","importance":3,"published":"2026-11-23","sources":[{"title":"時事ドットコム: フアン氏、ＣＥＯに復帰 安保リスクなしと判断―米エヌビディア","url":"https://www.jiji.com/jc/article?k=2026112300537&g=int&m=rss"},{"title":"CBS News: Nvidia reinstates Jensen Huang as CEO","url":"https://www.cbsnews.com/news/nvidia-reinstates-jensen-huang-ceo/"},{"title":"NVIDIA CORP - Form 8-K (SEC)","url":"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"},{"title":"時事ドットコム: ＮＹ株、一時１３００ドル超高 ハイテク買い戻し、エヌビディア急騰","url":"https://www.jiji.com/jc/article?k=2026112300565&g=int&m=rss"},{"title":"日本経済新聞: NYダウ一時1300ドル高 テック関連が大幅高、インテル2割上昇","url":"https://www.nikkei.com/article/DGXZQOFL232S30T21C26A1000000/"}],"briefing_date":"11/24"},{"id":"world-m5","title":"米、日本など14カ国・地域に新関税案　日本は最大15%","subcategory":"経済・マーケット","summary":"米通商代表部（USTR）は過剰生産を理由に、日本・中国・EUなど14カ国・地域へ通商法301条に基づく新関税を課す案を示した。日本は既存税率込みで最大15%とし、昨年の日米合意水準は超えないとしている。","detail":"**何が起きたか**\n- USTRが通商法301条に基づき、「過剰生産」を理由に14カ国・地域への新たな関税案を公表\n- 日本からの輸入品は現行12.5%から、既存税率を含め**最大15%**に。昨年の日米関税合意の水準は超えないと説明\n- ただし合意の履行が不十分と判断すれば**最大20%**へ引き上げる案も併記\n- 中国は日本より高い税率が想定されると報じられている\n\n**仕組み・対象**\n- グリア代表は、新関税は既存税率に単純加算するものではないと説明\n- 自動車、鉄鋼・アルミニウムは対象外\n\n**今後の日程**\n- 来年1月5日までパブリックコメントを募集し、1月の公聴会を経て最終決定、数カ月後の発動を目指す\n- 日本政府の対応や、合意履行（対米投資など）をめぐる米側の評価が焦点\n- 強制労働を理由とする別の追加関税案も報じられているが詳細は**未確認**","why_it_matters":"日米合意で一段落したはずの関税問題が再燃し、日本企業の対米輸出や株式市場の重しになり得る。","importance":3,"published":"2026-11-26","sources":[{"title":"NHK: 米 過剰生産で日本などに追加関税 既存税率含め日本最大15%に","url":"https://news.web.nhk/newsweb/na/nd-20261126de81560"},{"title":"朝日新聞（Yahoo!ニュース）: 米政権、日中やEUなど14カ国・地域に新関税案 日本は最大15%","url":"https://news.yahoo.co.jp/articles/6223ab259ddb1fb1c0512716e210eb2f4f55ca46"},{"title":"沖縄タイムス: 日本など14カ国・地域に新関税　米検討、合意の15%は超えず","url":"https://www.okinawatimes.co.jp/articles/-/1974468"}],"briefing_date":"11/26"},{"id":"world-m6","title":"【続報】ホルムズ海峡でタンカー触雷、イランは封鎖強化","subcategory":"国際","summary":"イラン革命防衛隊は25日、ホルムズ海峡でタンカー2隻が機雷に触れ爆発・炎上したと発表した。イラン軍は海峡封鎖を「日ごとに強化」するよう命じており、カタールが仲介する米イラン協議の行方が焦点だ。","detail":"**何が起きたか**\n- イラン革命防衛隊（IRGC）海軍は11月25日、ホルムズ海峡で石油タンカー2隻が機雷に触れ、爆発・炎上したと国営メディアを通じて発表（ロイター）\n- 23〜24日にもタンカー4隻が機雷に接触したと報じられ、英海事当局UKMTOは最初の3隻は自力航行を続けたとしている\n- イラン側は「事前調整なしに通過する船ほど危険」と警告。被害の詳細は独立した検証ができておらず**未確認**\n\n**背景**\n- イラン陸軍トップは23日、米国が条件をのむまで海峡を「日ごとにさらに」閉鎖するよう命令\n- カタール首相らが23日にバンス米副大統領と会談し、協議再開を模索。イランは条件が満たされれば48時間以内に再開する案を示したとされるが、議会議長は交渉を否定しており情勢は流動的\n- イエメンのフーシ派もサウジのラスタヌラ製油所攻撃を主張\n\n**市場・日本への影響**\n- 原油先物は攻撃再発で反発したが、需給緩和観測で上昇幅は限定的との報道\n- 日本は原油輸入の大半を中東に依存しており、海上輸送の安全や保険料、12月以降のガソリン価格への波及に注意\n\n### 続報（11/25号）イラン、ホルムズ海峡封鎖を強化 カタールは協議再開へ仲介\nイラン軍司令官は、米国が条件をのむまでホルムズ海峡を「日ごとにさらに」閉ざすよう海軍に命じた。カタール首相はバンス米副大統領、ルビオ国務長官と会談し、米イラン協議の再開を働きかけている。\n\n### 続報（11/29号）米軍がイラン封鎖突破図った船を無力化、湾岸緊張続く\n米中央軍は26日、イランの港の封鎖を突破しようとしたパラオ船籍の貨物船を、オマーン湾で航行不能にしたと発表した。4月に封鎖が始まってから、米軍が公表した無力化は少なくとも15隻目とされる。","why_it_matters":"世界の原油輸送の要衝であり、中東依存度の高い日本のエネルギー価格と安全保障に直結する。","importance":3,"published":"2026-11-25","sources":[{"title":"ロイター（dメニューニュース）: タンカー2隻が機雷接触　ホルムズ","url":"https://topics.smt.docomo.ne.jp/topnews/world/1000/e4dee64ad3ea330d7d9a3a04017b405b"},{"title":"Business Recorder: Iran says ships hit mines in Hormuz, warns vessels to coordinate passage","url":"https://brecorder.com/news/40450695/iran-says-ships-hit-mines-in-hormuz-warns-vessels-to-coordinate-passage"},{"title":"inkl: Iran orders Hormuz closed 'further day by day' as Qatar seeks to revive peace talks","url":"https://www.inkl.com/news/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"},{"title":"Euronews: Iran orders Hormuz closed 'further day by day' as Qatar seeks to revive peace talks","url":"https://www.euronews.com/2026/11/24/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"},{"title":"The New Arab: Vance and Rubio meet with Qatar PM as uncertainty mounts on Iran","url":"https://www.newarab.com/news/vance-and-rubio-meet-qatar-pm-uncertainty-mounts-iran"},{"title":"中日新聞（共同通信）: イラン、商船への攻撃強化か ホルムズ海峡、米政権揺さぶり","url":"https://www.chunichi.co.jp/article/1343626"},{"title":"Al Jazeera: US military says it disabled merchant ship trying to breach Iran blockade","url":"https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"},{"title":"Scripps News: US military disables merchant ship trying to run blockade of Iranian ports","url":"https://www.scrippsnews.com/us-news/iran-war/us-military-disables-merchant-ship-trying-to-run-blockade-of-iranian-ports"},{"title":"CBS News: Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran","url":"https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"},{"title":"The New Arab: Kuwait summons Iran ambassador; Saudi Arabia strikes Sanaa","url":"https://www.newarab.com/news/kuwait-summons-iran-ambassador-saudi-arabia-strikes-sanaa"}],"briefing_date":"11/26"},{"id":"world-m7","title":"米中ロ初の3首脳会談、核リスク対話など4項目の「平和宣言」","subcategory":"国際","summary":"トランプ米大統領、習近平国家主席、プーチン大統領が中国・深圳で史上初の3者首脳会談を開き、4項目の「平和宣言」を発表した。核リスク低減の対話開始では一致したが、核弾頭削減の数値目標や交渉日程は示されなかった。","detail":"**背景**\n- 深圳で開かれたAPEC首脳会議に合わせ、米中ロ3カ国の首脳会談が初めて開催された。\n- 米ロ間の直近の核軍備管理合意は今年2月に失効しており、核軍拡への懸念が高まっていた。\n\n**宣言の主な内容（4項目）**\n- 「核戦争に勝者はなく、決して戦ってはならない」と再確認し、核リスク低減と核不拡散に関する「対話」に入る\n- 石油製品の世界的な生産・供給を増やす\n- 国連改革を推進する\n- 国際刑事裁判所（ICC）や類似機関は「管轄権を濫用してはならない」と牽制\n\n**残された課題**\n- ホワイトハウスによると、交渉開始時期や拘束力のある上限設定の有無は明示されていない。報道では3カ国の核弾頭計1万1082発の削減は合意に至らなかったとされる。\n- トランプ氏は議題に挙げていたとされるが、宣言はウクライナ戦争に触れていない。\n- 3カ国が単一文書を出したのか、中ロが別々に発表したのかは報道間で表現が分かれている（未確認）。\n\n**日本の反応**\n- 高市首相は同日夜のトランプ氏との電話会談後、日本はICCを支持してきた立場を伝えたと説明した。","why_it_matters":"米中ロが核問題で初めて3者の枠組みを持った一方、ICC牽制など日本の立場と相いれない内容も含まれ、日米関係や国際秩序の議論に直結する。","importance":3,"published":"2026-11-19","sources":[{"title":"The Hill: Donald Trump, Xi Jinping, Vladimir Putin reach peace declaration during rare summit in China","url":"https://thehill.com/policy/international/6229659-trump-xi-putin-peace-declaration-china-summit/"},{"title":"Kyiv Post: Putin, Trump and Xi Call for UN Reform, Nuclear Dialogue in 'Declaration on Peace'","url":"https://www.kyivpost.com/post/90605"},{"title":"産経新聞（Yahoo!ニュース）: 米中露が初の首脳会談で共同宣言 核リスク低減で一致、ICCへの牽制も","url":"https://news.yahoo.co.jp/articles/2188adaf894ae044538daeb0851b4bc5d64c589f"},{"title":"財経新聞: 米中ロ首脳が初の3者会談、核弾頭1万1082発の削減は合意に至らず","url":"https://www.zaikei.co.jp/article/20261119/878455.html"}],"briefing_date":"11/20"},{"id":"world-m8","title":"高市首相がプーチン氏と対話　ウクライナ侵略後初の日ロ首脳対面","subcategory":"国際","summary":"高市首相は11月18日、APEC首脳会議が開かれている中国・深圳でロシアのプーチン大統領と対話した。拘束された北海道新聞記者の即時解放などを求めた。","detail":"**何が起きたか**\n\n- APEC首脳会議の夕食会の後、高市首相とプーチン大統領が対話しました。日経新聞によると約30分間で、毎日新聞は「短時間懇談」と報じています。\n- 日本政府は正式な首脳会談ではなく、立ち話や懇談といった柔軟な形式でロシア側と調整してきました。\n- 日ロ首脳の対面は2019年9月以来約7年ぶりです。2022年のウクライナ侵略以降では初めてです。\n\n**日本側の主な要求**\n\n- ロシア当局に拘束された北海道新聞記者の即時解放\n- 日本たばこ産業（JT）の現地法人がロシア企業の一時管理下に置かれた問題への対応\n- プーチン氏が8月に択捉島を初めて訪問したことへの抗議も行う見通しだと報じられていました（実際に抗議したかは未確認）。\n\n**今後**\n\n対ロ制裁でG7と足並みをそろえながら、日本固有の懸案をどう解決するかが課題です。ロシア側の発表内容や、記者解放に向けた具体的な動きがあるかが焦点です。","why_it_matters":"ウクライナ侵略後に途絶えていた日ロ首脳の直接対話が再開した。邦人保護や北方領土を巡る今後の外交の起点になりうる。","importance":3,"published":"2026-11-18","sources":[{"title":"日本経済新聞: 日ロ首脳が対話、ウクライナ侵略以降初 首相は邦人記者解放など要求","url":"https://www.nikkei.com/article/DGXZQOUA10AXR0Q6A111C2000000/"},{"title":"産経新聞（Yahoo!ニュース）: 高市早苗首相、ロシアのプーチン大統領と対話 中国・深圳で、道新記者の即時解放求める","url":"https://news.yahoo.co.jp/articles/5912fc68f043bf8d14296a3856cd23d410725e07"},{"title":"毎日新聞（Yahoo!ニュース）: 高市首相、夕食会でプーチン氏と接触へ 北方領土訪問に抗議か","url":"https://news.yahoo.co.jp/articles/c8e2028a7942e8950b8811cec90eb3d6116325c9"}],"briefing_date":"11/19"},{"id":"world-m9","title":"ゼレンスキー氏「現在の前線で停戦の用意」 大きな妥協と表明","subcategory":"国際","summary":"ウクライナのゼレンスキー大統領は29日、現在の前線に沿った停戦を受け入れ、外交交渉に移る用意があると表明しました。一方でロシアによる併合の承認は拒否し、プーチン氏は撤退を望んでいないと指摘しました。","detail":"**何が起きたか**\n- ゼレンスキー大統領は中東メディアのアルジャジーラのインタビューで、現在の接触線での停戦を「非常に大きな妥協」と位置づけたうえで「用意はある」と語りました。\n- 同時に、ウクライナだけがロシアの戦争の代償を払うような米国仲介の合意は受け入れないと強調し、ロシアによる領土併合を正式に認めることも否定しました。\n\n**背景**\n- アブダビでの米・ロ・ウクライナの3者協議が不調に終わった後の発言です。\n- 前線での停戦案は2025年9月ごろから繰り返し示してきた立場の再確認でもあります。\n- ロシア側はウシャコフ大統領補佐官が11月にも前線での凍結を拒否しており、ゼレンスキー氏も「プーチン氏は領土から撤退したくない」と述べています。\n\n**今後の見通し**\n- ロシアが大規模攻撃を準備しているとの情報機関の警告も報じられており、停戦交渉が動き出すかは不透明です。\n- 米国の仲介姿勢と、ロシアが前線凍結に応じるかが焦点です。","why_it_matters":"開戦以来の最大の焦点である領土問題で、ウクライナが前線凍結を明確に受け入れる姿勢を示し、和平交渉の行方を左右します。","importance":3,"published":"2026-11-29","sources":[{"title":"Yahoo News: Zelenskyy: Ceasefire along front line is a major compromise, but we are ready","url":"https://www.yahoo.com/news/world/articles/zelenskyy-ceasefire-along-front-line-074300996.html"},{"title":"Saudi Gazette: Zelenskyy says Ukraine ready for ceasefire along current front line in 'very big compromise'","url":"https://saudigazette.com.sa/article/666604/world/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line-in-very-big-compromise"}],"briefing_date":"11/30"},{"id":"world-m10","title":"ロシアのミサイルがポーランドに落下、NATO「重大な違反」","subcategory":"国際","summary":"ロシアのミサイル2発と無人機とみられる物体がNATO加盟国ポーランドの領内に落下しました。NATOのルッテ事務総長は「重大な領空侵犯」と非難し、北大西洋条約第4条に基づく協議要請の可能性も取り沙汰されています。","detail":"**何が起きたか**\n- 11月20〜21日にかけて、ロシアのミサイル2発と、無人機とみられる物体1機がポーランド領内に落下したと報じられました。\n- 1発は欧州各国が実施していた軍事演習の場所から約35kmの地点に落ちたとみられます。けが人や大きな被害は報告されていません。\n- ポーランド首相は、演習の時期に合わせた「挑発」の可能性が高いとの見方を示しました。\n\n**NATOの反応**\n- ルッテ事務総長は「重大な領空侵犯」と表現し、週末にポーランドを訪れる見通しです。\n- ポーランドは条約第4条（加盟国間の緊急協議）を求める可能性があります。集団防衛を定めた第5条は自動的には発動されません。\n- 同じ時期にデンマークがロシアの国防武官を追放したとも報じられています（詳細は未確認）。\n\n**背景と今後**\n- 2022年11月にはポーランドの村で2人が死亡する爆発がありましたが、のちにウクライナの迎撃ミサイルの可能性が高いとされました。2025年9月にはロシアの無人機の侵入を受けて、ポーランドが第4条協議を要請しています。\n- 報道時点でロシア側はコメントしていません。今回の事態が意図的なものと認定されれば、NATOとロシアの緊張がさらに高まるおそれがあります。","why_it_matters":"ウクライナ戦争がNATO加盟国に波及しかねない事態で、欧州の安全保障や市場心理に直結します。今後NATOがどう対応するかが焦点です。","importance":3,"published":"2026-11-21","sources":[{"title":"PBS NewsHour: NATO calls Russian missiles landing in Poland a 'grave violation' of airspace","url":"https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"},{"title":"Al Jazeera: Russian missiles hit Poland: What happened, and could NATO respond?","url":"https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"}],"briefing_date":"11/22"},{"id":"world-m11","title":"【続報】消費減税法案、公明が修正要求　応じなければ反対","subcategory":"国内","summary":"参院で審議中の食料品消費税減税法案をめぐり、公明党の西田幹事長は20日、政府に修正を求め、応じなければ反対すると表明した。与党が参院で過半数に届かない中、成立の行方が焦点になっている。","detail":"**背景**\n- 法案は2027年4月から2年間、飲食料品の消費税率を8%から1%に引き下げる内容。6日に衆院を通過し、11日に参院で審議入りした。\n- 与党は参院で過半数に届かず、国民民主党や公明党などの賛同が必要。政府・与党は会期末の12月12日までの成立を目指している。\n\n**公明党の要求（20日）**\n- 西田実仁幹事長が記者会見で修正案を提示。東京新聞によると法案修正や予算措置など6項目。\n- 時事通信によると柱は、①減税効果を検証し、不十分なら追加の物価高対策を講じる、②2029年度に本格実施する「就業者負担軽減支援金」の対象者や支給額を法律に明記する、など。\n- 産経新聞によると、来年4月の先行実施の見送りや財源を使った一律給付など、政府が受け入れにくい内容も含む。\n- 政府が具体的かつ十分に応じなければ「従来通り反対」と強調。\n\n**今後**\n- 政府・与党がどこまで修正に応じるか、国民民主党の対応と合わせて参院での採決の行方が焦点。修正となれば衆院での再議決などの手続きも必要になる可能性がある（未確認）。\n\n### 続報（11/28号）関文科相の問責決議案、4票差で否決\n関芳弘文部科学相への問責決議案は27日の参院本会議で賛成120・反対124の4票差で否決された。停滞していた食料品の消費税減税関連法案の参院特別委員会審議は12月2日に再開する方向で与野党が合意した。","why_it_matters":"食料品の税率が1%になるかどうかは家計の負担に直結し、実施時期や給付の仕組みにも影響する重要な局面です。","importance":3,"published":"2026-11-20","sources":[{"title":"Yahoo!ニュース（時事通信）: 公明、消費減税で修正案 政府拒否なら「反対」 西田幹事長","url":"https://news.yahoo.co.jp/articles/ea2f5586ec3490455b7b10462c396c65c6cc88e2"},{"title":"東京新聞: 消費税減税法案で公明「大胆な修正」を要求 政府・与党はどこまで応じる？","url":"https://www.tokyo-np.co.jp/article/529677"},{"title":"Yahoo!ニュース（産経新聞）: 消費減税法案で公明が政府に「大胆な修正」要求 受け入れられなければ「従来通り反対」","url":"https://news.yahoo.co.jp/articles/cad855e292676bd8ba4329869e903bec86f8886e"},{"title":"時事ドットコム: 消費減税法案が衆院通過 高市首相、給付対象「３割以上」","url":"https://www.jiji.com/jc/article?k=2026110600630&g=pol"},{"title":"Yahoo!ニュース（ロイター）: 関文科相の問責決議案を否決、賛成120・反対124＝参院本会議","url":"https://news.yahoo.co.jp/articles/f96fea30d8f18f93a723c3aed45616edb191bf80"},{"title":"日本経済新聞: 関文科相の問責決議案、4票差で否決 参院は減税法案の審議再開へ","url":"https://www.nikkei.com/article/DGXZQOUA270RH0X21C26A1000000/"},{"title":"NHK: 参議院 消費税減税法案 来月2日に質疑実施で与野党が合意","url":"https://news.web.nhk/newsweb/na/nd-20261127de82743"}],"briefing_date":"11/21"},{"id":"world-m12","title":"防衛費5年総額「60兆円弱」で調整、米側は難色","subcategory":"国内","summary":"政府は安保3文書改定で示す2027年度からの5年間の防衛費総額を60兆円弱とする方向で調整に入った。与党・維新に加え米側も不十分との認識を示しており、12月の再調整が焦点となる。","detail":"**何が起きたか**\n- 共同通信によると、政府は年内に改定する安保3文書で示す**2027年度から5年間の防衛費総額を60兆円弱**とする方向で調整に入った。\n- 高市首相が最終判断し、**12月初旬にも防衛・財務両省に財源確保を指示**する方向とされる。\n\n**背景と各方面の反応**\n- 官邸は11月上旬、防衛省側に総額**56兆円程度**の案を内々に伝えたと報じられている。防衛省の試算は**70兆〜80兆円**とされ、大きく下回る。\n- 自民党や日本維新の会から批判が噴出し、下旬に再調整して一定額を上積みする方向に。維新は**70兆円超**を求める方針。\n- 関係者によると、米側も60兆円に満たない規模では防衛力強化に不十分との認識を防衛省側に伝えたという。\n\n**今後の見通し**\n- ヘグセス米国防長官が**12月8日に来日**し、9日にも小泉防衛相と会談する見通しで、防衛費や在日米軍駐留経費が議題になるとみられる。\n- 金額はあくまで調整段階で、最終決定ではない（確定額は未確認）。\n- 既報の原潜導入検討（3文書への明記）と合わせ、年末の3文書閣議決定に向けた最大の論点になる。","why_it_matters":"防衛費の規模は財源（増税・国債）や予算全体、日米関係に直結する。12月の日米国防相会談と3文書の決定に向け、今後数週間の政治の中心テーマになる。","importance":3,"published":"2026-11-28","sources":[{"title":"東京新聞: 防衛費５年「６０兆円弱」で調整 安保３文書、米側は難色","url":"https://www.tokyo-np.co.jp/article/531366"},{"title":"琉球新報（共同通信）: 防衛費５年「６０兆円弱」で調整 安保３文書、米側は難色","url":"https://ryukyushimpo.jp/kyodo/entry-5619266.html"},{"title":"時事ドットコム: 原潜導入「検討し結論」 ３文書明記で政府調整","url":"https://www.jiji.com/jc/article?k=2026112800078&g=pol&m=rss"}],"briefing_date":"11/29"}]}],"podcast":{"title":"11月のまとめ","duration_min":7,"script":[{"speaker":"アオイ","text":"こんにちは。デイリーブリーフィング、11月のまとめ版です。進行のアオイです。"},{"speaker":"ケン","text":"聞き手のケンです。今回はどの期間ですか？"},{"speaker":"アオイ","text":"11月18日から30日までの毎日のブリーフィングから、特に重要なニュースだけを選び直しました。見逃した日があっても、これを聞けば大事なところは押さえられます。"},{"speaker":"ケン","text":"では、AIからお願いします。"},{"speaker":"アオイ","text":"一番大きかったのは、オープンAIの『GPT 6.2』です。難しい業務向けの『アストラ』と、日常業務向けの『ソル』の2本立てで、アストラはタスク当たりのコストを前の世代の3分の1未満に抑えたとしています。"},{"speaker":"アオイ","text":"23日からは、ソルがチャットGPTの通常のチャットでも、有料プランで使えるようになりました。"},{"speaker":"ケン","text":"仕事向けのAIも次々出ていましたよね。"},{"speaker":"アオイ","text":"はい。営業向けの『チャットGPT フォー セールス』は、セールスフォースやハブスポットなど30以上のツールと連携して、商談の準備から案件の見直しまでをチャットGPTの中で完結させます。常に動き続けるエージェント『ドッツ』も、法人プランの全員に広がりました。"},{"speaker":"アオイ","text":"マイクロソフトは自社開発のAIモデル群と、企業がAIエージェントを動かして管理する基盤を出しました。グーグルは、用事を代行する『タスクス』を、日本でも無料で使えるようにしています。"},{"speaker":"ケン","text":"アンソロピックも多かった印象です。"},{"speaker":"アオイ","text":"多かったです。クロードがパソコンの画面を見てアプリを操作する機能をチーム向けに出し、プルリクエストのレビューから修正まで回す『クロード シップ』、自分から先回りして動く『クロード デュエット』は日本でも使えるようになりました。"},{"speaker":"ケン","text":"実際の商売への効果が見えるニュースはありましたか？"},{"speaker":"アオイ","text":"アメリカの感謝祭のネット通販で、AIアシスタント経由の訪問が前年より約162%増え、ほかの経路より購入率が74%高かったと報じられています。国内では、ベルシステム24が中小企業向けのAI電話応対を月9900円からで始めます。"},{"speaker":"ケン","text":"AIから来るお客さんへの備えと、小さな会社の電話対応の自動化、どちらも身近ですね。"},{"speaker":"ケン","text":"次はポーカーです。"},{"speaker":"アオイ","text":"11月は、法律と取り締まりの話が続いたのが一番のポイントです。神戸で無許可のポーカー大会を開いた主催者4人が、風営法違反の疑いで逮捕されました。大会の主催者が逮捕されるのは全国で初めてです。"},{"speaker":"アオイ","text":"さらに岡山ではポーカー賭博店が摘発されて10人が現行犯逮捕、新宿では7カ月で約3億円を売り上げたとみられる賭博店の運営者が逮捕されました。"},{"speaker":"ケン","text":"アカデミーとしても気になる流れです。"},{"speaker":"アオイ","text":"そうですね。グローリーアカデミーとしては、大会や練習会の許可、賞品の出し方、お金のやり取りがないことを、改めて点検して受講生にも説明できるようにしておくと安心です。"},{"speaker":"アオイ","text":"明るい話題もあります。台北のAPTで、阿部祐介さんがPLOのイベントで優勝し、メインイベントでも小西明宏さんが4位、安孫子大輔さんが6位に入りました。"},{"speaker":"アオイ","text":"国内では、12月24日から始まるJOPT東京の全156トーナメントの案内が公開され、全国の提携店舗で予選が始まっています。鹿児島のニッポンシリーズには市長が来場し、次回の開催にも触れました。"},{"speaker":"ケン","text":"最後に、国内外の大きなニュースです。"},{"speaker":"アオイ","text":"11月はマーケットが大きく揺れました。19日にアンソロピックがナスダックに上場して史上最大のIPOになった一方、AIの収益性への警戒が広がりました。"},{"speaker":"アオイ","text":"20日には日経平均が3007円安と、歴代5番目の下げ幅を記録しました。その後、エヌビディアがフアン氏のCEO復帰を発表すると、24日に2207円高と急反発しています。"},{"speaker":"ケン","text":"上下にかなり振れましたね。ほかにお金に関わる話は？"},{"speaker":"アオイ","text":"アメリカが半導体の輸出規制を強め、日本を含む14の国と地域に新しい関税案を示しました。日本は最大15%です。中東では、イランがホルムズ海峡の封鎖を強め、タンカーが機雷に触れる事態も起きました。原油や物価への影響に注意が必要です。"},{"speaker":"ケン","text":"外交や安全保障ではどうでしたか？"},{"speaker":"アオイ","text":"アメリカ、中国、ロシアの首脳が史上初めて3者で会談し、核のリスクを話し合う対話を始めることで一致しました。高市首相も、ウクライナ侵略後で初めてプーチン大統領と対面で話しています。"},{"speaker":"アオイ","text":"ウクライナのゼレンスキー大統領は、今の前線に沿った停戦を受け入れる用意があると表明しました。一方で、ロシアのミサイルがポーランドに落ちて、NATOが重大な違反だと非難しています。"},{"speaker":"アオイ","text":"国内では、食料品の消費税減税法案が、公明党の修正要求や問責決議案で止まりながら、12月の審議再開へ進みました。防衛費は、5年間で60兆円弱とする方向で調整が始まっています。"},{"speaker":"ケン","text":"では、11月これだけ覚えておけばOK、をお願いします。"},{"speaker":"アオイ","text":"1つ目。AIは、営業や開発など仕事の現場に入るエージェントが一気に増えました。AI経由で来るお客さんも急増しています。"},{"speaker":"アオイ","text":"2つ目。ポーカーは、全国初の大会主催者の逮捕など、取り締まりが強まっています。運営のルールを点検しておきましょう。"},{"speaker":"アオイ","text":"3つ目。株価は、アンソロピックの上場とエヌビディアの騒動で大きく上下しました。関税、中東、消費税減税と、家計に直結する動きも続いています。"},{"speaker":"ケン","text":"ありがとうございました。詳しくは各カードからどうぞ。"},{"speaker":"アオイ","text":"それでは、12月もいい一か月を。"}]}}];
+</script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  };
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // Tiny markdown: headings, lists, bold, italics, links, paragraphs.
+  function inline(s) {
+    return esc(s)
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[^*])\*(?!\s)(.+?)\*/g, "$1<em>$2</em>")
+      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  }
+  function md(src) {
+    const out = []; let list = null; let para = [];
+    const flushP = () => { if (para.length) { out.push("<p>" + inline(para.join(" ")) + "</p>"); para = []; } };
+    const flushL = () => { if (list) { out.push(`<${list.t}>` + list.items.map((i) => "<li>" + inline(i) + "</li>").join("") + `</${list.t}>`); list = null; } };
+    for (const raw of String(src || "").split(/\r?\n/)) {
+      const line = raw.trim();
+      let m;
+      if (!line) { flushP(); flushL(); continue; }
+      if ((m = line.match(/^#{1,6}\s+(.*)$/))) { flushP(); flushL(); out.push("<h3>" + inline(m[1]) + "</h3>"); continue; }
+      if ((m = line.match(/^[-*・]\s+(.*)$/))) { flushP(); if (!list || list.t !== "ul") { flushL(); list = { t: "ul", items: [] }; } list.items.push(m[1]); continue; }
+      if ((m = line.match(/^\d+[.)]\s+(.*)$/))) { flushP(); if (!list || list.t !== "ol") { flushL(); list = { t: "ol", items: [] }; } list.items.push(m[1]); continue; }
+      flushL(); para.push(line);
+    }
+    flushP(); flushL();
+    return out.join("");
+  }
+
+  const days = [...BRIEFINGS].sort((a, b) => b.date.localeCompare(a.date));
+  let dayIdx = 0;
+  let filter = store.get("db.filter", "all");
+  let readSet = new Set(store.get("db.read", []));
+  let flat = [];          // ordered list of items currently shown
+  let openIdx = -1;
+
+  const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
+  function fmtDate(iso) {
+    const [y, m, d] = iso.split("-").map(Number);
+    const wd = WEEK[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+    return `${y}年${m}月${d}日（${wd}）`;
+  }
+  const keyOf = (day, item) => `${day.date}:${item.id}`;
+  const impBar = (n) => `<span class="imp" title="重要度 ${n}/3">${[1, 2, 3].map((i) => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`;
+
+  function renderDateNav() {
+    $("dateSel").innerHTML = days.map((d, i) => `<option value="${i}">${esc(d.title || fmtDate(d.date))}</option>`).join("");
+    $("dateSel").value = String(dayIdx);
+    $("prevDay").disabled = dayIdx >= days.length - 1;
+    $("nextDay").disabled = dayIdx <= 0;
+  }
+
+  function render() {
+    const day = days[dayIdx];
+    renderDateNav();
+    if (!day) { $("dateTitle").textContent = "まだブリーフィングがありません"; return; }
+    $("dateTitle").textContent = day.title || fmtDate(day.date);
+    $("headline").textContent = (day.period ? `対象期間: ${day.period}。` : "") + (day.headline || "");
+
+    const topics = day.topics || [];
+    if (filter !== "all" && !topics.some((t) => t.id === filter)) filter = "all";
+    const total = topics.reduce((n, t) => n + (t.items || []).length, 0);
+    $("filters").innerHTML =
+      `<button class="chip" type="button" data-f="all" aria-pressed="${filter === "all"}">すべて <span class="n">${total}</span></button>` +
+      topics.map((t) => `<button class="chip" type="button" data-f="${esc(t.id)}" style="--c:${esc(t.color)}" aria-pressed="${filter === t.id}"><span class="dot"></span>${esc(t.name)} <span class="n">${(t.items || []).length}</span></button>`).join("");
+
+    flat = [];
+    $("topics").innerHTML = topics.filter((t) => filter === "all" || t.id === filter).map((t) => {
+      const items = [...(t.items || [])].sort((a, b) => (b.importance || 0) - (a.importance || 0));
+      const unread = items.filter((it) => !readSet.has(keyOf(day, it))).length;
+      const cards = items.map((it) => {
+        const idx = flat.push({ topic: t, item: it }) - 1;
+        const read = readSet.has(keyOf(day, it));
+        return `<button class="card${read ? " read" : ""}" type="button" data-i="${idx}" style="--c:${esc(t.color)}">
+          <div class="meta">${impBar(it.importance || 1)}${it.subcategory ? `<span class="tag">${esc(it.subcategory)}</span>` : ""}${it.published ? `<span>${esc(it.published)}</span>` : ""}${it.briefing_date ? `<span>${esc(it.briefing_date)}号</span>` : ""}</div>
+          <h3>${esc(it.title)}</h3>
+          <p>${esc(it.summary)}</p>
+          <span class="more">詳細を読む →</span>
+        </button>`;
+      }).join("");
+      return `<section style="--c:${esc(t.color)}" aria-labelledby="h-${esc(t.id)}">
+        <div class="topic-head"><span class="bar"></span><h2 id="h-${esc(t.id)}">${esc(t.name)}</h2><span class="count">未読 ${unread} / ${items.length}件</span></div>
+        ${items.length ? `<div class="cards">${cards}</div>` : `<div class="empty">今日は特筆すべきニュースはありませんでした。</div>`}
+      </section>`;
+    }).join("");
+
+    const gen = day.generated_at ? new Date(day.generated_at) : null;
+    $("foot").textContent = `生成: ${gen && !isNaN(gen) ? gen.toLocaleString("ja-JP") : day.date} ／ アーカイブ ${days.length}日分 ／ 情報は各出典をご確認ください`;
+    loadPodcast(day);
+  }
+
+  // ---------- Detail sheet ----------
+  function openItem(i) {
+    if (i < 0 || i >= flat.length) return;
+    openIdx = i;
+    const { topic, item } = flat[i];
+    const day = days[dayIdx];
+    $("sheet").style.setProperty("--c", topic.color);
+    $("sMeta").innerHTML = `<span class="tag" style="background:${esc(topic.color)};color:#fff">${esc(topic.name)}</span>${item.subcategory ? `<span class="tag">${esc(item.subcategory)}</span>` : ""}${impBar(item.importance || 1)}${item.published ? `<span>${esc(item.published)}</span>` : ""}${item.briefing_date ? `<span>${esc(item.briefing_date)}号</span>` : ""}`;
+    $("sTitle").textContent = item.title;
+    $("sWhy").innerHTML = item.why_it_matters ? `<b>なぜ重要か</b>${esc(item.why_it_matters)}` : "";
+    $("sWhy").style.display = item.why_it_matters ? "" : "none";
+    $("sBody").innerHTML = md(item.detail || item.summary);
+    const src = item.sources || [];
+    $("sSrc").innerHTML = src.length ? `<b>出典</b><ol>${src.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a></li>`).join("")}</ol>` : "";
+    $("sPrev").disabled = i === 0; $("sNext").disabled = i === flat.length - 1;
+    readSet.add(keyOf(day, item)); store.set("db.read", [...readSet].slice(-2000));
+    $("sRead").textContent = "未読に戻す";
+    $("sheet").classList.add("open"); $("scrim").classList.add("open");
+    $("sheet").setAttribute("aria-hidden", "false"); $("sheet").scrollTop = 0;
+    $("sClose").focus({ preventScroll: true });
+  }
+  function closeSheet() {
+    $("sheet").classList.remove("open"); $("scrim").classList.remove("open");
+    $("sheet").setAttribute("aria-hidden", "true");
+    const keep = openIdx; openIdx = -1; render();
+    const card = document.querySelector(`.card[data-i="${keep}"]`); if (card) card.focus({ preventScroll: true });
+  }
+
+  // ---------- Podcast (Web Speech API) ----------
+  const synth = window.speechSynthesis;
+  let script = [], line = 0, playing = false, voices = [];
+  function pickVoices() {
+    if (!synth) return;
+    const ja = synth.getVoices().filter((v) => /^ja/i.test(v.lang));
+    const pref = (re) => ja.find((v) => re.test(v.name));
+    const a = pref(/Kyoko|Nanami|Female|女性|Haruka|Ayumi/i) || ja[0];
+    const b = pref(/Otoya|Keita|Ichiro|Male|男性|Hattori/i) || ja.find((v) => v !== a) || a;
+    voices = [a, b];
+  }
+  if (synth) { pickVoices(); synth.onvoiceschanged = pickVoices; }
+
+  function loadPodcast(day) {
+    stop();
+    const p = day.podcast || {};
+    script = Array.isArray(p.script) ? p.script : [];
+    line = 0;
+    $("pTitle").textContent = p.title || `${day.title || fmtDate(day.date)}のブリーフィング`;
+    $("tList").innerHTML = script.map((s, i) => `<li data-l="${i}"><b>${esc(s.speaker || "")}</b><span>${esc(s.text)}</span></li>`).join("");
+    $("pLine").textContent = !synth ? "このブラウザは読み上げに対応していません（台本は読めます）"
+      : script.length ? `約${p.duration_min || Math.max(1, Math.round(script.reduce((n, s) => n + s.text.length, 0) / 330))}分・${script.length}セリフ` : "今日のポッドキャスト台本はありません";
+    updateProg();
+  }
+  function updateProg() {
+    $("pProg").style.width = script.length ? `${(line / script.length) * 100}%` : "0";
+    document.querySelectorAll("#tList li").forEach((li) => li.classList.toggle("now", Number(li.dataset.l) === line && (playing || line > 0)));
+    const now = document.querySelector("#tList li.now");
+    if (now && $("transcript").classList.contains("open")) now.scrollIntoView({ block: "nearest" });
+    $("playIcon").innerHTML = playing ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4v16l13-8z"/>';
+    $("play").setAttribute("aria-label", playing ? "一時停止" : "再生");
+  }
+  function speak() {
+    if (!synth || line >= script.length) { playing = false; if (line >= script.length) { line = 0; $("pLine").textContent = "再生が終わりました"; } updateProg(); return; }
+    const s = script[line];
+    const speakers = [...new Set(script.map((x) => x.speaker))];
+    const u = new SpeechSynthesisUtterance(s.text);
+    u.lang = "ja-JP";
+    const who = Math.max(0, speakers.indexOf(s.speaker)) % 2;
+    if (voices[who]) u.voice = voices[who];
+    u.pitch = voices[0] === voices[1] && who === 1 ? 0.8 : 1;
+    u.rate = Number($("pRate").value);
+    const my = line;
+    u.onend = () => { if (playing && line === my) { line++; speak(); } };
+    u.onerror = (e) => { if (e.error !== "interrupted" && e.error !== "canceled") { playing = false; $("pLine").textContent = "読み上げを開始できませんでした。もう一度押してください"; updateProg(); } };
+    $("pLine").textContent = `${s.speaker || ""}：${s.text}`;
+    updateProg();
+    synth.speak(u);
+  }
+  function stop() { playing = false; if (synth) synth.cancel(); }
+  function jump(to) { const was = playing; stop(); line = Math.min(Math.max(0, to), Math.max(0, script.length - 1)); if (was) { playing = true; speak(); } else updateProg(); }
+
+  // ---------- Events ----------
+  $("filters").addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (!b) return; filter = b.dataset.f; store.set("db.filter", filter); render(); });
+  $("topics").addEventListener("click", (e) => { const c = e.target.closest(".card"); if (c) openItem(Number(c.dataset.i)); });
+  $("sClose").onclick = closeSheet; $("scrim").onclick = closeSheet;
+  $("sPrev").onclick = () => openItem(openIdx - 1);
+  $("sNext").onclick = () => openItem(openIdx + 1);
+  $("sRead").onclick = () => {
+    const day = days[dayIdx]; const k = keyOf(day, flat[openIdx].item);
+    if (readSet.has(k)) { readSet.delete(k); $("sRead").textContent = "既読にする"; } else { readSet.add(k); $("sRead").textContent = "未読に戻す"; }
+    store.set("db.read", [...readSet]);
+  };
+  document.addEventListener("keydown", (e) => {
+    if (!$("sheet").classList.contains("open")) return;
+    if (e.key === "Escape") closeSheet();
+    if (e.key === "ArrowRight") openItem(openIdx + 1);
+    if (e.key === "ArrowLeft") openItem(openIdx - 1);
+  });
+  $("dateSel").onchange = (e) => { dayIdx = Number(e.target.value); render(); window.scrollTo(0, 0); };
+  $("prevDay").onclick = () => { dayIdx = Math.min(days.length - 1, dayIdx + 1); render(); };
+  $("nextDay").onclick = () => { dayIdx = Math.max(0, dayIdx - 1); render(); };
+  $("play").onclick = () => {
+    if (!synth || !script.length) return;
+    if (playing) { stop(); updateProg(); return; }
+    pickVoices(); playing = true; speak();
+  };
+  $("pBack").onclick = () => jump(line - 1);
+  $("pFwd").onclick = () => jump(line + 1);
+  $("pRate").onchange = () => { if (playing) jump(line); store.set("db.rate", $("pRate").value); };
+  $("pRate").value = store.get("db.rate", "1.2");
+  $("pScript").onclick = () => { const open = $("transcript").classList.toggle("open"); $("pScript").setAttribute("aria-expanded", String(open)); updateProg(); };
+  $("tList").addEventListener("click", (e) => { const li = e.target.closest("li"); if (!li) return; stop(); line = Number(li.dataset.l); playing = true; speak(); });
+
+  render();
+})();
+</script>
+</body>
+</html>

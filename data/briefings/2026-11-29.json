@@ -1,0 +1,406 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T05:52:36+09:00",
+  "headline": "政府は防衛費の5年総額を60兆円弱で調整しているが、米側や与党は不足だと難色を示している。米株はAI株の反発でS&P500が19カ月ぶりの週間上昇となり、きょうはOPEC+の会合とスペイン総選挙がある。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "【続報】米ブラックフライデーEC131億ドル、AI代行はまだ一部",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "Forbesによると、ブラックフライデー当日の米オンライン支出は131億ドル（前年比11.1%増）だった。AIが比べて薦める流れは定着した一方、AIエージェントが購入まで済ませた注文はまだごく一部とする分析がある。",
+          "detail": "**背景**\n2026年の年末商戦は、AIアシスタントやショッピングエージェントが本格的に使われる初めての商戦として注目されていた。\n\n**何が起きたか（Adobe Analytics）**\n- 感謝祭当日（11/26）の米オンライン売上は**71億ドル**（前年比+10.4%）で過去最高。予測の69億ドルを上回った\n- モバイル比率は過去最高の**63.2%**\n- ChatGPT・Gemini・Claude などAI経由の訪問は**前年比162%増**で、非AI経由よりコンバージョンが**74%高い**\n- Forbesによると、ブラックフライデー当日のオンライン支出は**131億ドル**（前年比+11.1%）\n\n**温度差のある見方**\n- Shopify社長は「エージェントが実際に役割を果たす初めてのブラックフライデー」と発言したと報じられている\n- 一方、Bainの分析を伝えるThe Next Webは、AIショッピングエージェントが処理した注文は世界EC購入の**0.4%**にとどまると報じた。消費者の不信感や、小売側がエージェントのアクセスを制限していることが理由とされる\n- 「AI経由」の定義が調査ごとに違うため、数字はそのまま比較できない点に注意（Bainの0.4%は一次資料を未確認）\n\n**今後の見通し**\nAIが「推薦・比較」の入口になる流れは定着しつつある。ただし「決済まで任せる」段階はまだ初期で、信頼と小売側のアクセス方針がカギになる。",
+          "why_it_matters": "AI経由の訪問者は購買意欲が高いため、GLORY ACADEMYも講座ページの情報（料金・カリキュラム・実績）をAIが読み取りやすい構造で整えておくと、ChatGPTなどからの送客を取り込みやすくなる。",
+          "importance": 2,
+          "published": "2026-11-28",
+          "sources": [
+            {
+              "title": "Digital Commerce 360: Thanksgiving Day ecommerce sales set record in 2026 with help from AI",
+              "url": "https://www.digitalcommerce360.com/article/thanksgiving-ecommerce-sales/"
+            },
+            {
+              "title": "TipRanks (The Fly): Adobe data shows AI traffic soaring as Thanksgiving online sales reach $7.1B",
+              "url": "https://www.tipranks.com/news/the-fly/adobe-data-shows-ai-traffic-soaring-as-thanksgiving-online-sales-reach-7-1b-thefly-news"
+            },
+            {
+              "title": "Forbes: Black Friday Isn't Dead, But Definitely Different As AI, And Online Grow",
+              "url": "https://www.forbes.com/sites/joanverdon/2026/11/28/black-friday-isnt-dead-but-definitely-different-as-ai-and-online-grow/"
+            },
+            {
+              "title": "The Next Web: AI shopping agents handle just 0.4% of online orders, Bain finds",
+              "url": "https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "スタディポケット、教職員向け「AI議事録」を拡充",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "教育特化の生成AI「スタディポケット」が、学校の会議や研修を文字起こし・要約する教職員向け機能「AI議事録」を発表した。文科省ガイドラインに基づく重要性分類の候補表示や、要配慮個人情報の警告機能を加えた。",
+          "detail": "**背景**\nスタディポケットは、教職員向けの生成AIサービス「スタディポケット for TEACHER」を提供している。学校で生成AIを使うには、個人情報の扱いへの配慮が欠かせない。\n\n**何が起きたか**\n- 11月26日、学校の会議や研修などを文字起こし・要約する**「スタディポケット AI議事録」**の提供を発表\n- 対象は for TEACHER を使う学校・組織の**教職員**（児童生徒向けではない）\n- 機能自体は2026年10月から順に提供されてきた。11月25日から次の2つが加わった\n  - 文部科学省ガイドラインに基づく**重要性分類の候補表示**\n  - **要配慮個人情報**に関する警告\n\n**今後の見通し**\n- 同社は**12月1日**に、2027年度向けの教育特化AI新製品の発表会をオンラインで開く予定。5つ以上の新サービスや新技術を発表するとしている\n- 料金や提供範囲の詳細は未確認",
+          "why_it_matters": "受講生とのコーチング面談やセッションの記録をAIで要約し、機微な情報には警告を出す仕組みは、オンラインスクールの指導記録の管理にも応用できる。",
+          "importance": 1,
+          "published": "2026-11-26",
+          "sources": [
+            {
+              "title": "こどもとIT: スタディポケットがAI議事録を提供、重要性分類の候補を教員に提示",
+              "url": "https://edu.watch.impress.co.jp/docs/news/2159785.html"
+            },
+            {
+              "title": "マイナビニュース TECH+: スタディポケットが「AI議事録」、文科省ガイドライン基に重要性分類を提示",
+              "url": "https://news.mynavi.jp/techplus/article/20261126-5414468/"
+            },
+            {
+              "title": "教育家庭新聞: スタディポケット、2027年度向け教育特化AI新製品発表会を12/1にオンラインで開催",
+              "url": "https://www.kknews.co.jp/news/20261119o01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": [
+        {
+          "id": "poker-1",
+          "title": "APT台北メイン、小西明宏4位・安孫子大輔6位",
+          "subcategory": "プレイヤー・コミュニティ",
+          "summary": "台北で開かれたAPT Championship 2026のメインイベントで、日本の小西明宏選手が4位、安孫子大輔選手が6位に入りました。優勝はオランダのJoris Ruijs選手で、賞金はTWD 35,118,600でした。",
+          "detail": "**大会結果（11月27日決着）**\n- 優勝: Joris Ruijs（オランダ）がTWD 35,118,600（約110万ドル前後。ドル換算額は媒体で差があります）を獲得しました。ヘッズアップでベトナムのQuang Trinh Doを破りました。\n- ヘッズアップは121ハンドに及び、APT史上最長の決勝卓になったと報じられています。\n\n**日本勢の成績**\n- **小西明宏（Akihiro Konishi）: 4位、TWD 12,103,600**\n  - シンガポールを拠点にするプレイヤーで、ライブ通算獲得賞金は約200万ドル。2026年はWSOP Europeメインイベントで準優勝しています。\n  - 決勝卓には日本勢で最も多い3,225,000点（40BB）で臨みました。最後はJJでRuijsのオールインにコールし、Q9に逆転されて敗退しました。\n- **安孫子大輔（Daisuke Abiko）: 6位、TWD 7,463,900（約228,955ドル）**\n  - APT Jeju 2026のMystery Bounty Hunter優勝者です。決勝卓には1,365,000点（17BB）のショートスタックで入り、6位まで順位を上げました。\n\n**ポイント**\n- サイドイベントにも多くの日本人が出場していました。アジアのツアーで日本勢が上位に入るのは、もう珍しくありません。",
+          "why_it_matters": "アジアのツアーで日本人が上位に入る流れは、受講生が「次は海外の大会へ」と考えるきっかけになります。決勝卓のショートスタック戦略やICMの判断を教材に取り上げると、上級者向けコンテンツとして活かせます。",
+          "importance": 2,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "PokerNews: Joris Ruijs Wins 2026 APT Championship Main Event for $1.1M",
+              "url": "https://www.pokernews.com/news/2026/11/joris-ruijs-wins-apt-championship-main-event-52910.htm"
+            },
+            {
+              "title": "Asian Poker Tour: APT Championship 2026 Main Event Player Profiles",
+              "url": "https://www.theasianpokertour.com/news/apt-championship-2026-main-event-player-profiles"
+            },
+            {
+              "title": "SomuchPoker: Joris Ruijs Wins APT Championship Main Event 2026",
+              "url": "https://somuchpoker.com/news/joris-ruijs-wins-apt-championship-main-event-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "防衛費5年総額「60兆円弱」で調整、米側は難色",
+          "subcategory": "国内",
+          "summary": "政府は安保3文書改定で示す2027年度からの5年間の防衛費総額を60兆円弱とする方向で調整に入った。与党・維新に加え米側も不十分との認識を示しており、12月の再調整が焦点となる。",
+          "detail": "**何が起きたか**\n- 共同通信によると、政府は年内に改定する安保3文書で示す**2027年度から5年間の防衛費総額を60兆円弱**とする方向で調整に入った。\n- 高市首相が最終判断し、**12月初旬にも防衛・財務両省に財源確保を指示**する方向とされる。\n\n**背景と各方面の反応**\n- 官邸は11月上旬、防衛省側に総額**56兆円程度**の案を内々に伝えたと報じられている。防衛省の試算は**70兆〜80兆円**とされ、大きく下回る。\n- 自民党や日本維新の会から批判が噴出し、下旬に再調整して一定額を上積みする方向に。維新は**70兆円超**を求める方針。\n- 関係者によると、米側も60兆円に満たない規模では防衛力強化に不十分との認識を防衛省側に伝えたという。\n\n**今後の見通し**\n- ヘグセス米国防長官が**12月8日に来日**し、9日にも小泉防衛相と会談する見通しで、防衛費や在日米軍駐留経費が議題になるとみられる。\n- 金額はあくまで調整段階で、最終決定ではない（確定額は未確認）。\n- 既報の原潜導入検討（3文書への明記）と合わせ、年末の3文書閣議決定に向けた最大の論点になる。",
+          "why_it_matters": "防衛費の規模は財源（増税・国債）や予算全体、日米関係に直結する。12月の日米国防相会談と3文書の決定に向け、今後数週間の政治の中心テーマになる。",
+          "importance": 3,
+          "published": "2026-11-28",
+          "sources": [
+            {
+              "title": "東京新聞: 防衛費５年「６０兆円弱」で調整 安保３文書、米側は難色",
+              "url": "https://www.tokyo-np.co.jp/article/531366"
+            },
+            {
+              "title": "琉球新報（共同通信）: 防衛費５年「６０兆円弱」で調整 安保３文書、米側は難色",
+              "url": "https://ryukyushimpo.jp/kyodo/entry-5619266.html"
+            },
+            {
+              "title": "時事ドットコム: 原潜導入「検討し結論」 ３文書明記で政府調整",
+              "url": "https://www.jiji.com/jc/article?k=2026112800078&g=pol&m=rss"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "米株急反発、S&P500は19カ月ぶり大幅週間高",
+          "subcategory": "経済・マーケット",
+          "summary": "感謝祭翌日の短縮取引となった27日の米国市場で主要3指数がそろって上昇し、S&P500は週間5.6%高と2025年4月以来の大きな伸びとなった。東京市場も日経平均が週間2274円高と反発した。",
+          "detail": "**米国市場（11月27日・短縮取引）**\n- 取引は東部時間午後1時までの短縮取引。\n- **S&P500**: 7,297.49（+1.6%）。週間では**+5.6%**と2025年4月以来の大きな上昇。\n- **ダウ平均**: 50,774.94ドル（+591.99ドル、+1.18%）。週間上昇幅は2022年10月以来の大きさ。\n- **ナスダック総合**: 24,129.50（+2.31%）。\n- 売り込まれていた**AI・半導体株**が反発を主導し、メモリー・ストレージ・光通信関連が大きく上昇。S&P500の11セクターすべてが上昇した。\n\n**東京市場**\n- 27日の日経平均は**1,211円高の58,711円**と大幅続伸。米国休場の中、欧州株高を受けてAI・半導体関連に買いが入った。\n- 週間では**前週末比2,274円高**と2週ぶりに大きく反発したが、前週の下げ幅の半分程度にとどまる。\n- 円相場は28日朝時点で1ドル=159円台半ばと、円安水準が続く。\n\n**今後の見通し**\n- 急反発が調整局面の終わりを意味するとは限らないとの見方もある。週明けは米国の月初指標や12月の利上げ観測、OPEC+の決定などが材料になる。",
+          "why_it_matters": "AI関連株の調整が一服するかどうかは日米の株価全体を左右する。週明けの東京市場の地合いや資産運用の話題に直結する。",
+          "importance": 3,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "The Motley Fool: Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+            },
+            {
+              "title": "StockTitan: Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+            },
+            {
+              "title": "新潟日報: 東証終値、１２１１円高",
+              "url": "https://www.niigata-nippo.co.jp/articles/-/950873"
+            },
+            {
+              "title": "株探: ＜週末コメント＞ ─ 来週の相場展望 ─ 2026年11月27日",
+              "url": "https://s.kabutan.jp/news/n202611271012/"
+            },
+            {
+              "title": "中日新聞: ＮＹ円、１５９円台後半",
+              "url": "https://www.chunichi.co.jp/article/1345831"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "米軍がイラン封鎖突破図った船を無力化、湾岸緊張続く",
+          "subcategory": "国際",
+          "summary": "米中央軍は26日、イランの港の封鎖を突破しようとしたパラオ船籍の貨物船を、オマーン湾で航行不能にしたと発表した。4月に封鎖が始まってから、米軍が公表した無力化は少なくとも15隻目とされる。",
+          "detail": "**何が起きたか**\n- 米中央軍（CENTCOM）によると、26日（感謝祭当日）、イランのバンダルアッバス港を出たパラオ船籍のばら積み船**「パシフィック・アーチャー」**が再三の警告を無視して封鎖突破を図ったため、米軍機が精密誘導弾で船尾を攻撃し推進力を奪った。乗組員にけがはないとされる。\n- 4月の封鎖開始以来、米軍が公表した無力化は**少なくとも15隻目**（7月の封鎖再開後では6隻目）と報じられている。\n\n**クウェートでの攻撃**\n- クウェートで無人機攻撃があり、CBSなどによると独防衛大手ラインメタルで働くイタリア人技術者2人が破片で死亡したとされる。クウェート当局はイランの攻撃と断定し、27日にイラン大使を呼び出して抗議した。\n- イラン軍報道官は地域での軍事作戦を否定している。死者の詳細は報道により差があり一部未確認。\n\n**今後の見通し**\n- イランは封鎖を破るとの姿勢を示し、トランプ大統領は攻撃を軽視する発言をしている。湾岸の海上輸送リスクは原油価格の変動要因として続く。",
+          "why_it_matters": "ホルムズ海峡周辺の緊張は原油・ガソリン価格や日本のエネルギー調達に直結する。既報のイラン核問題と並び、中東情勢は引き続き世界経済の最大リスクの一つ。",
+          "importance": 3,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "Al Jazeera: US military says it disabled merchant ship trying to breach Iran blockade",
+              "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+            },
+            {
+              "title": "Scripps News: US military disables merchant ship trying to run blockade of Iranian ports",
+              "url": "https://www.scrippsnews.com/us-news/iran-war/us-military-disables-merchant-ship-trying-to-run-blockade-of-iranian-ports"
+            },
+            {
+              "title": "CBS News: Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran",
+              "url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
+            },
+            {
+              "title": "The New Arab: Kuwait summons Iran ambassador; Saudi Arabia strikes Sanaa",
+              "url": "https://www.newarab.com/news/kuwait-summons-iran-ambassador-saudi-arabia-strikes-sanaa"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "AI法改正案、安全対策不備なら立ち入り検査・罰則",
+          "subcategory": "国内",
+          "summary": "政府はAI推進法の改正案をとりまとめ、高性能AIの開発企業に安全確保措置と重大事故の報告を義務付け、不備があれば立ち入り検査や罰金刑を科す方針を示した。海外企業も対象となる見通し。",
+          "detail": "**何が起きたか**\n- 政府は27日、AI推進法改正のとりまとめ案を示した。日本経済新聞などによると、**高性能AIを開発する企業**に安全確保措置を義務付け、**重大な事故が起きた場合は国への報告**を求める。\n- 安全対策に不備があれば関係府省庁が**立ち入り検査**を行い、必要に応じ行政処分も行う。\n- 罰則として**最大1億円の罰金刑**が報じられているが、金額は調整中とされる（確定額は未確認）。\n\n**仕組みのポイント**\n- 国内企業だけでなく**海外のAI開発企業も対象**となる見通し。\n- 現行のAI推進法は振興中心で罰則がなく、今回は規制色を強める方向への転換となる。\n\n**今後の見通し**\n- パブリックコメント（意見公募）を経て、**2027年の通常国会への改正案提出**を目指す。条文はまだ公表されていない。\n- 政府は経済安保分野で「米中に次ぐAI国家」を目指す方針も打ち出しており、振興と安全規制の両立が課題になる。",
+          "why_it_matters": "生成AIを使う・開発する企業の義務が大きく変わる可能性がある。EUのAI法などと並び、日本のAI規制の方向性を示す制度変更。",
+          "importance": 2,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "日本経済新聞: AI開発、安全対策不備なら立ち入り検査 海外勢も対象の法改正案",
+              "url": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/"
+            },
+            {
+              "title": "Yahoo!ニュース: AI法改正案の概要判明 罰則新設",
+              "url": "https://news.yahoo.co.jp/pickup/6603997"
+            },
+            {
+              "title": "ギズモード・ジャパン: 爆弾の作り方には答えるな。日本でもAIを取り締まる法案を検討中",
+              "url": "https://www.gizmodo.jp/article/2611-japan-ai-regulation-penalties/"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "OPEC+がきょう閣僚会合、2027年の生産枠焦点",
+          "subcategory": "経済・マーケット",
+          "summary": "OPECプラスは29日に全加盟国による閣僚会合を開き、2027年の生産方針を決める見通し。27日の北海ブレント原油は1バレル95ドル台で引けたが、週間では4週ぶりに上昇した。",
+          "detail": "**原油相場（11月27日）**\n- 北海ブレント先物は**1.13ドル安の1バレル95.44ドル**で清算。ただし週間では**2.87ドル（3.10%）高**と、3週続落から反転した。\n- WTIは83.08ドルで、ブレントとの価格差は12.36ドルに拡大（いずれもEnergyNow報道、WSJ引用）。\n\n**OPEC+会合の焦点**\n- 21カ国の全加盟国が**29日**に会合を開き、**2027年の生産枠**を決めるとみられる。\n- 各国の最大生産能力を評価する新たな仕組みが2027年からの基準となるが、イラン戦争の影響で評価作業が遅れていた。\n- 主要7カ国は11月1日の会合で12月の生産目標を据え置いた。生産は戦争前の水準を大きく下回る国もある。\n- IEAなどは、湾岸の供給が正常化すれば**2027年に供給過剰**になると警告している。\n\n**今後の見通し**\n- 増産の配分や据え置きの判断次第で、週明けの原油価格が動く可能性がある（会合結果は未確定）。",
+          "why_it_matters": "原油価格はガソリン代や電気・ガス料金、物価全体に波及する。中東の封鎖情勢と合わせ、日本のインフレ見通しに関わる。",
+          "importance": 1,
+          "published": "2026-11-27",
+          "sources": [
+            {
+              "title": "EnergyNow: Oil Prices Fall Friday as Markets Await OPEC+ Decision - Brent Posts First Weekly Gain in November, WTI Extends Losing Streak",
+              "url": "https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/"
+            },
+            {
+              "title": "Engineering News: OPEC+ keeps December oil output targets steady ahead of tougher call for 2027",
+              "url": "https://engineeringnews.co.za/article/opec-keeps-december-oil-output-targets-steady-ahead-of-tougher-call-for-2027-2026-11-02"
+            },
+            {
+              "title": "Invezz: Brent crude price analysis: is November's oil sell-off nearing an end?",
+              "url": "https://invezz.com/news/2026/11/27/brent-crude-oil-price-forecast-100-opec-meeting/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月29日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月29日、日曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。週末ですが、今日はどんな話題がありますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日は、防衛費の大きな数字、大きく戻したアメリカの株価、中東の封鎖の続き、それから日本のAI規制の動きです。ポーカーでは、アジアの大きな大会で日本人選手が活躍しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "まずは国内からお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "政府は、2027年度から5年間の防衛費の総額を、60兆円弱にする方向で調整に入りました。年内に改定する安全保障の3つの文書に書き込む数字です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "60兆円ですか。それでも足りないという声があるんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。防衛省は70兆から80兆円が必要と試算していて、日本維新の会も70兆円超を求めています。アメリカ側も、60兆円に届かない規模では不十分だと伝えたそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、まだ数字が動く可能性があるということですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "その通りです。12月8日にアメリカのヘグセス国防長官が来日する予定で、そこが山場になりそうです。財源をどうするか、増税や国債の議論にも直結します。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "もう一つ国内です。政府は、AI推進法を改正する案をまとめました。高性能なAIを開発する会社に、安全対策と、重大な事故が起きたときの国への報告を義務づけます。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "今の法律には罰則がないんですよね？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうなんです。改正案では、対策に不備があれば立ち入り検査ができ、罰金も科せる方向です。海外のAI企業も対象になる見通しで、2027年の通常国会への提出を目指しています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、マーケットはどうでしたか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "感謝祭明けの27日、アメリカ市場は短い取引時間でしたが、主要な株価指数がそろって上がりました。S&P500は1週間で5.6パーセント上がり、去年4月以来の大きな伸びです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "先週はAI関連株が売られていましたよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。その売られていたAIや半導体の株が、今度は反発を引っ張りました。日経平均も、この1週間で2274円上がっています。ただ、前の週に下がった分の半分ほどしか戻っていません。円は1ドル159円台半ばで、円安が続いています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "中東はどうなっていますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカ軍がイランの港を封鎖していますが、26日にその封鎖を突破しようとした貨物船を、オマーン湾で動けなくしました。4月に封鎖が始まってから、少なくとも15隻目とされています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "原油の値段にも響きそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まさにそこです。きょう29日には、産油国でつくるOPECプラスが会合を開き、2027年の産油量を決める見通しです。北海ブレント原油は1バレル95ドル台で、1週間では値上がりしました。会合の結果は、ガソリン代や電気代にもつながります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "それから、きのうお伝えしたスペインの総選挙も、きょう投票日です。右派の連合で政権交代になるか、あすの結果に注目です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、AIの話題をお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "アメリカのブラックフライデーの続報です。フォーブスによると、当日のネット通販は131億ドルで、前の年より11パーセント増えました。AIに比べてもらい、おすすめを聞いてから買う人が増えています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "AIが買い物を全部やってくれる時代になったんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そこはまだ途中のようです。AIのエージェントが購入まで済ませた注文は、まだごく一部だという分析もあります。ただし、この分析の元の資料は確認できていません。今のところは「調べて比べるのがAI、決めるのは人」という形ですね。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "グローリーアカデミーに当てはめると？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "受講を考えている人が、まずAIに「どのポーカースクールがいい？」と聞く場面が増えます。料金やカリキュラムを、AIが正しく読める形で載せておくことが大切です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "もう一つ、教育向けの生成AI「スタディポケット」が、学校の会議や研修を文字にして要約する「AI議事録」を拡充しました。気をつかうべき個人情報が含まれていると、警告を出す機能も加わっています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "面談の記録にも使えそうですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。受講生とのコーチング面談の記録を要約して、個人的な情報には注意を出す。スクールの指導記録づくりにも応用できる考え方です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "最後はポーカーです。台北で開かれたアジアのツアー、APTチャンピオンシップのメインイベントが27日に決着しました。日本の小西明宏選手が4位、安孫子大輔選手が6位に入りました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "賞金はどれくらいですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "小西選手は1210万台湾ドル余りを手にしました。安孫子選手は、決勝卓に17ビッグブラインドの少ないチップで入りながら、6位まで順位を上げています。優勝はオランダの選手で、決勝の一騎打ちはAPTで最も長かったと報じられています。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "少ないチップから勝ち上がるのは、教材にぴったりですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうなんです。決勝卓でのショートスタックの戦い方は、上級者向けの講座で取り上げる価値があります。海外の大会を目指す受講生にも、いい刺激になりそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では最後に、今日これだけ覚えておけばOK、をお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "一つ目。防衛費の5年間の総額は60兆円弱で調整中。ただ、アメリカも与党側も不足だとしていて、12月の日米会談まで数字は動きそうです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "二つ目。アメリカの株価は1週間で大きく反発しましたが、前の週の下げをすべて戻したわけではありません。きょうのOPECプラスの会合で、原油価格も動く可能性があります。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "三つ目。お客さんは、まずAIに聞いてから選ぶようになっています。アカデミーの講座の情報を、AIにも伝わる形に整えておきましょう。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "APTでの日本人選手の活躍もうれしいニュースでした。アオイさん、ありがとうございました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "ありがとうございました。それでは、よい日曜日をお過ごしください。"
+      }
+    ]
+  }
+}

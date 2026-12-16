@@ -1,0 +1,478 @@
+{
+  "date": "2026-11-21",
+  "generated_at": "2026-11-21T05:48:48+09:00",
+  "headline": "AI・半導体株安で日経平均が3007円急落し、下げ幅は歴代5位。消費減税法案は公明党が修正を求め、応じなければ反対と表明して成立が見通しにくくなった。",
+  "topics": [
+    {
+      "id": "ai",
+      "name": "最新のAI活用事例",
+      "color": "#6366f1",
+      "items": [
+        {
+          "id": "ai-1",
+          "title": "Gemini Mac版に「computer use」、アプリ操作を代行",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "GoogleはMac版Geminiアプリに、デスクトップアプリやWebサイトをAIが代わりに操作する「computer use」を追加した。独立したバックグラウンドウィンドウで動き、ユーザーは作業を続けられる。",
+          "detail": "**何が起きたか**\n- Googleは11月19日、Mac版Geminiアプリで「computer use」の提供を始めた。クリック、入力、メニュー操作、フォーム入力を、ローカルファイル、デスクトップアプリ、Webサイトをまたいで実行する。\n- 処理は分離されたバックグラウンドウィンドウで進み、チャット内にライブプレビューが表示される。その間もメイン画面とカーソルはユーザーが使える。\n\n**使い方と提供条件**\n- 機能を有効にしてから、プロンプトに「@Computer use」と入力して呼び出す。\n- 対象はmacOS Sequoia 15.0以降のApple Silicon搭載Mac。米国英語環境のGoogle AI Plus／Pro／Ultra加入者から順次提供される。\n- 日本での提供時期は**未確認**。WindowsとChromebook向けの提供は発表されていない（一部報道ではWindowsでも使えるとしているが、Google側の情報はMac限定）。\n\n**安全策と課題**\n- Geminiに触らせるアプリはユーザーが選び、ワンクリックで止められる。ログインと支払いの場面では一時停止し、重要な操作は確認を求める。\n- Decryptによると、Googleの公式ドキュメントもプロンプトインジェクションの危険を警告している。「常に許可」にしたアプリは、次回から確認なしで操作される点にも注意が必要。\n\n**今後**\nOpenAIのdotsなどと同じく、主要ラボのエージェントは「チャットで答える」段階から「PCを直接操作する」段階に移りつつある。",
+          "why_it_matters": "APIがない社内ツールや古い業務アプリへの定型入力も、RPAを作り込まずに任せられる可能性が出てきました。ただし、操作を許すアプリの範囲と、確認を挟む手順は先に決めておくべきです。",
+          "importance": 3,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "9to5Google: Gemini app for Mac adds computer use to control desktop apps",
+              "url": "https://9to5google.com/2026/11/19/gemini-mac-computer-use/"
+            },
+            {
+              "title": "Google Blog: Automate Mac tasks with Gemini computer use",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+            },
+            {
+              "title": "Decrypt: Google Gives Gemini Control of Mac Apps, But Its New AI Agent Comes With Risks",
+              "url": "https://decrypt.co/383733/google-gives-gemini-control-mac-apps-ai-agent"
+            }
+          ]
+        },
+        {
+          "id": "ai-2",
+          "title": "ChatGPTの常時稼働エージェント「dots」、Plus一部と法人に拡大",
+          "subcategory": "新モデル・新機能の発表",
+          "summary": "OpenAIは、常時稼働型エージェント「dots」をChatGPT Plusの一部ユーザーと、法人向け「Business Standard」の全ユーザーに広げた。これまではPro・Business Premiumなど上位プランに限られていた。",
+          "detail": "**背景**\n- 「dots」は9月29日のDevDay 2026で発表された。専用のクラウドコンピューター上で動き続け、会話と会話の合間も作業を進めるエージェントで、GPT-6 Astraで動く。\n- 当初の対象は個人向けPro、法人向けBusiness Premium、Enterprise（ベータ）などの上位プランだった。\n\n**今回の変更**\n- ITmediaによると、OpenAIのプロダクト責任者Thibault Sottiaux（Tibo）氏が11月19日にXで提供拡大を発表した。\n- **Plus**：一部の少数ユーザーに向けたテスト段階。この扱いを恒久化するかは明らかにしていない。\n- **Business Standard**：全ユーザーに提供を始める。米国の対象ワークスペースで、メンバー1人につきパーソナルDotが1つ付くとの報道もある（**未確認**）。\n\n**関連する動き**\n- OpenAIは、モバイルアプリでdotに専用タブを設ける新レイアウトも試していると報じられている。ChatGPTを「エージェント中心のアプリ」にする方針の一環とみられる。\n- OpenAIは「dotsは間違えることがある。重要な成果物は必ず確認を」と注意を促している。",
+          "why_it_matters": "高額プラン限定だった「24時間動く個人エージェント」が、中位の法人プランで使えるようになりました。定型の調査、資料作成、フォローアップを社員1人ずつに任せる運用を、低いコストで試せます。",
+          "importance": 3,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "ITmedia AI＋: ChatGPT「Plus」プラン一部ユーザーに「dots」解禁 「Business Standard」全ユーザーにも",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2611/20/2000003359/"
+            },
+            {
+              "title": "The Next Web: OpenAI launches dots, always-on AI agents with their own cloud computers",
+              "url": "https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday"
+            }
+          ]
+        },
+        {
+          "id": "ai-3",
+          "title": "MS、AIエージェントでサイバー防御「Perception」一般提供",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "MicrosoftはIgnite 2026で、AIエージェントのチームがサイバー攻撃の検知から修復までを分担するセキュリティサービス「Microsoft Perception」の一般提供（GA）を発表した。ただしGAは一部の機能にとどまる。",
+          "detail": "**背景**\n- 7月に「Project Perception」として発表された。AIを使う攻撃にAIで対抗するエージェント型セキュリティ基盤。\n- 役割の異なる3種類のエージェントで構成される。赤チームは攻撃経路を探り、青チームは調査とリスクの判断、緑チームは修復と防御の強化を担う。手順書（プレイブック）に沿って自律的に動き、重要な判断では人間に確認する。\n\n**今回GAになった範囲**\n- SecurityWeekによると、青チームの4エージェント（アラートのトリアージ、攻撃の調査、検知ルールの作成、脅威インテリジェンス）とRecon AgentがGAになった。\n- SIEM／SOARとの連携、脆弱性シールド、Web App Pen Test Agentなどはまだプレビュー。\n- Triage Agentは、一般的なDefenderのアラートキューの約80%を処理するとの報道がある（**未確認**）。\n\n**注意点**\n- 自律型AIにセキュリティ業務を任せることには、専門家の間で慎重な意見もある。\n- GAでも全顧客がすぐ使えるとは限らない、という指摘もある。",
+          "why_it_matters": "人手が足りないSOCで、アラートの一次対応をAIエージェントに任せる流れが製品として形になりました。自社のアラート件数と対応工数を測っておけば、導入効果を見積もりやすくなります。",
+          "importance": 2,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "ITmedia NEWS: Microsoft、AIによるサイバー攻撃にAIエージェントで対抗する新サービス「Microsoft Perception」提供開始",
+              "url": "https://itmedia.co.jp/news/article/2611/20/2000003368"
+            },
+            {
+              "title": "SecurityWeek: Microsoft takes Perception agentic security platform out of preview",
+              "url": "https://securityweek.com/microsoft-takes-perception-agentic-security-platform-out-of-preview"
+            },
+            {
+              "title": "Microsoft Tech Community: What's new with Microsoft Perception at Ignite 2026",
+              "url": "https://techcommunity.microsoft.com/blog/perception-blog/whats-new-with-microsoft-perception-at-ignite-2026/4571834"
+            }
+          ]
+        },
+        {
+          "id": "ai-4",
+          "title": "国内の生成AI活用406事例を分析、フィジカルAIが実機検証へ",
+          "subcategory": "サービスへのAI組み込み事例",
+          "summary": "生成AI活用普及協会（GUGA）は、2026年4〜9月に国内で公表された生成AI活用事例406件の分析レポートを出した。物理空間での実機検証、AIリスクへの備え、現場主導の内製化が目立ったという。",
+          "detail": "**何が起きたか**\n- GUGAは11月19日、国内の生成AI活用事例データベースを2026年9月時点まで更新し、4〜9月の事例406件を分析したレポートを公開した。\n\n**主な傾向（レポートの見出しより）**\n- **フィジカルAI**：ロボットなど物理空間で使うAIが、構想段階から実機での検証に進んでいる。\n- **AIリスクへの備え**：ガバナンスやリスク対策の取り組みが増えている。\n- **現場主導の内製化**：IT部門任せでなく、業務の現場が自分たちでAI活用を進める例が出てきている。\n\n**関連する動き**\n- 同じ時期に電通は、イグニション・ポイントと組んで「AIガバナンス構築支援サービス」を始めた。グループの相談窓口には10月末までに累計1,979件の相談が寄せられたという。\n\n個別事例の業種別内訳などは**未確認**のため、原文で確認してほしい。\n\n**今後**\n実証から本番運用へ進む事例がどれだけ増えるか、次回の更新で確かめたい。",
+          "why_it_matters": "国内の同業他社がどこまでAIを使っているかを比べる材料になります。内製化とガバナンスを同時に進めることが、次の段階の論点になっています。",
+          "importance": 1,
+          "published": "2026-11-19",
+          "sources": [
+            {
+              "title": "生成AI活用普及協会(GUGA): 【生成AI活用事例分析レポート 2026年4月〜2026年9月】フィジカルAIは実機検証へ。AIリスクへの備え、現場主導の内製化にも動き",
+              "url": "https://guga.or.jp/2026-11-19-1100"
+            },
+            {
+              "title": "マイナビニュース: 電通、生成AIの社外公開リスクに備えるガバナンス構築支援を開始",
+              "url": "https://news.mynavi.jp/techplus/article/20261120-5361174"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poker",
+      "name": "日本のポーカー業界",
+      "color": "#10b981",
+      "items": [
+        {
+          "id": "poker-1",
+          "title": "鹿児島市長がNIPPON SERIES来場、次回開催にも言及",
+          "subcategory": "大会・イベント",
+          "summary": "11月12〜15日に鹿児島市で開かれた「GO by NIPPON SERIES 鹿児島」に下鶴隆央市長が来場し、主催のArena gamesと次回の鹿児島開催について懇談した。次は12月11〜13日に香川・高松で開催予定。",
+          "detail": "**何が起きたか**\n株式会社Arena gamesが運営する「GO by NIPPON SERIES 鹿児島」が11月12日〜15日、鹿児島市のライカ南国ホールで開催された。下鶴隆央・鹿児島市長が会場を訪れ、同社代表取締役の矢倉賢一氏と懇談。市長の来場は3月の初回鹿児島大会に続き2回目で、次回の鹿児島開催についても話が及んだとされる（具体的な発言内容は未確認）。\n\n**大会シリーズの狙い**\n- 地元自治体・事業者・観光協会と連携し、交流人口の増加や地域活性化を掲げる\n- 2026年3月26〜29日に初の鹿児島大会を開催、その前に市長を表敬訪問\n\n**今後の予定**\n- GO by NIPPON SERIES 香川：12月11〜13日、あなぶきアリーナ香川（高松市）\n- その後、東京大会と韓国・仁川大会も予定\n\n**ポイント**\n神戸での主催者逮捕やWPT TOKYO見送りなど規制面の逆風がある一方、自治体首長が公の場で関与する地方大会も続いており、「地域振興」の文脈での大会運営が一つのモデルになりつつある。",
+          "why_it_matters": "自治体と連携した地方大会は、地方在住の受講生にとって実戦機会であり、提携・出張講座の接点にもなる。行政が関与する健全な大会の事例を押さえ、アカデミーの立ち位置を説明できるようにしておきたい。",
+          "importance": 2,
+          "published": "2026-11-14",
+          "sources": [
+            {
+              "title": "ベストカレンダー: 鹿児島市長がポーカー大会に来場、NIPPON SERIES次回開催にも言及",
+              "url": "https://bestcalendar.jp/press/166289"
+            },
+            {
+              "title": "アニメ！アニメ！（PR TIMES）: GO by NIPPON SERIES 鹿児島 関連リリース",
+              "url": "https://animeanime.jp/release/prtimes/20261114/326997.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "国内外の大型ニュース",
+      "color": "#f59e0b",
+      "items": [
+        {
+          "id": "world-1",
+          "title": "日経平均3007円安、下げ幅歴代5位　AI・半導体株に売り",
+          "subcategory": "経済・マーケット",
+          "summary": "20日の東京株式市場で日経平均株価は3007円56銭安の5万6436円65銭と急落し、下げ幅は歴代5番目となった。米国でのAI・半導体株売りが波及し、7カ月ぶりに5万7000円を割り込んだ。",
+          "detail": "**何が起きたか**\n- 11月20日の日経平均終値は**5万6436円65銭（前日比3007円56銭安、5.06%安）**。3日ぶりの反落で、5万7000円割れは4月13日以来約7カ月ぶり。下げ幅は1日として歴代5位、この日の安値で取引を終えた。\n- TOPIXは148.25ポイント安の3674.22。\n\n**背景**\n- 19日の米国市場はナスダック2.25%安、S&P500 2.02%安、ダウ2.19%安と大幅下落。過去最大規模のアンソロピック上場もAI熱を支えきれなかった。\n- エヌビディアは好決算を発表したものの、CEO交代後の経営への不安やバリュエーション懸念で株価は下落。\n- FRBが公表した10月FOMC議事要旨では、ほぼ全員が追加利上げを適切と判断し、2人が12月の0.25%超の大幅利上げにも言及。金利上昇懸念が成長株売りを加速させた。\n\n**為替**\n- 株安によるリスク回避の円買いで、ドル円は東京市場で159円台前半へ。ロンドン市場では158円70〜80銭まで円高が進んだ。\n\n**今後**\n- 20日の米市場でもナスダックが取引時間中に3%前後下落と報じられ（終値は未確認）、週明けの東京市場も波乱含み。12月8〜9日のFOMCに向けた米指標が焦点。",
+          "why_it_matters": "新NISAなどで株式・投資信託を持つ人の資産評価に直接響き、AIブームの調整局面入りかどうかが今後の景気・賃金の見通しにも影響します。",
+          "importance": 3,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "日本経済新聞: 日経平均終値3007円安、AI・半導体に売り アンソロピックに祝杯ならず",
+              "url": "https://www.nikkei.com/article/DGXZQOFL200MHTQ6A121C2000000/"
+            },
+            {
+              "title": "日本経済新聞: 東証大引け 日経平均は反落 7カ月ぶり5万7000円割れ、下げ幅歴代5位",
+              "url": "https://www.nikkei.com/article/DGXZQOFL205H00Q6A121C2000000/"
+            },
+            {
+              "title": "Yahoo Finance: Stock market today: Nasdaq plunges, Dow and S&P 500 sink as Anthropic IPO fails to ease AI worries",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html"
+            },
+            {
+              "title": "財経新聞: FOMC議事要旨、12月の大幅利上げを2人が提起―AI投資がインフレリスクに",
+              "url": "https://www.zaikei.co.jp/article/20261119/878343.html"
+            },
+            {
+              "title": "日本経済新聞: 外為14時 円相場、堅調 159円台前半 株一段安で",
+              "url": "https://nikkei.com/article/DGXZQOFL204H90Q6A121C2000000"
+            }
+          ]
+        },
+        {
+          "id": "world-2",
+          "title": "【続報】消費減税法案、公明が修正要求　応じなければ反対",
+          "subcategory": "国内",
+          "summary": "参院で審議中の食料品消費税減税法案をめぐり、公明党の西田幹事長は20日、政府に修正を求め、応じなければ反対すると表明した。与党が参院で過半数に届かない中、成立の行方が焦点になっている。",
+          "detail": "**背景**\n- 法案は2027年4月から2年間、飲食料品の消費税率を8%から1%に引き下げる内容。6日に衆院を通過し、11日に参院で審議入りした。\n- 与党は参院で過半数に届かず、国民民主党や公明党などの賛同が必要。政府・与党は会期末の12月12日までの成立を目指している。\n\n**公明党の要求（20日）**\n- 西田実仁幹事長が記者会見で修正案を提示。東京新聞によると法案修正や予算措置など6項目。\n- 時事通信によると柱は、①減税効果を検証し、不十分なら追加の物価高対策を講じる、②2029年度に本格実施する「就業者負担軽減支援金」の対象者や支給額を法律に明記する、など。\n- 産経新聞によると、来年4月の先行実施の見送りや財源を使った一律給付など、政府が受け入れにくい内容も含む。\n- 政府が具体的かつ十分に応じなければ「従来通り反対」と強調。\n\n**今後**\n- 政府・与党がどこまで修正に応じるか、国民民主党の対応と合わせて参院での採決の行方が焦点。修正となれば衆院での再議決などの手続きも必要になる可能性がある（未確認）。",
+          "why_it_matters": "食料品の税率が1%になるかどうかは家計の負担に直結し、実施時期や給付の仕組みにも影響する重要な局面です。",
+          "importance": 3,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "Yahoo!ニュース（時事通信）: 公明、消費減税で修正案 政府拒否なら「反対」 西田幹事長",
+              "url": "https://news.yahoo.co.jp/articles/ea2f5586ec3490455b7b10462c396c65c6cc88e2"
+            },
+            {
+              "title": "東京新聞: 消費税減税法案で公明「大胆な修正」を要求 政府・与党はどこまで応じる？",
+              "url": "https://www.tokyo-np.co.jp/article/529677"
+            },
+            {
+              "title": "Yahoo!ニュース（産経新聞）: 消費減税法案で公明が政府に「大胆な修正」要求 受け入れられなければ「従来通り反対」",
+              "url": "https://news.yahoo.co.jp/articles/cad855e292676bd8ba4329869e903bec86f8886e"
+            },
+            {
+              "title": "時事ドットコム: 消費減税法案が衆院通過 高市首相、給付対象「３割以上」",
+              "url": "https://www.jiji.com/jc/article?k=2026110600630&g=pol"
+            }
+          ]
+        },
+        {
+          "id": "world-3",
+          "title": "トランプ氏、海外にデータセンター建設の米企業に罰則表明",
+          "subcategory": "国際",
+          "summary": "トランプ米大統領は20日、海外でAIデータセンターを建設する米企業に「途方もない罰則」を科す考えを示した。詳細は明らかにされず、世界的なAIインフラ整備への影響が懸念される。",
+          "detail": "**何が起きたか**\n- アジア歴訪から帰国したトランプ大統領は11月20日、海外でデータセンターを建設する米国企業に罰則を科す方針を表明。「中国にデータセンターを全部取らせはしない」と述べたと報じられた。\n- ロイターによると「途方もない税」を課す計画とし、ブルームバーグは国内での建設を求める狙いと伝えた。\n\n**不透明な点**\n- 具体的な制度設計や対象、税率などは示されていない。トランプ氏は政権の担当者にもまだ伝えていなかったと述べ、スタッフも発表と同時に知ったとされる。\n\n**背景**\n- 米商務省は11月16日、中国企業が海外のデータセンター経由で米国製先端AI半導体を利用することを制限する新規則を発表したと報じられている。\n- 米テック大手は各国でAIデータセンター投資を進めており、日本国内の計画も含め影響が出る可能性がある（未確認）。\n\n**今後**\n- 実際に制度化されるか、議会や企業の反応が焦点。",
+          "why_it_matters": "米テック企業の海外投資は日本のデータセンター誘致や電力・半導体関連産業にも関わるため、方針が具体化すれば日本経済にも影響し得ます。",
+          "importance": 2,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "The Washington Post: Trump threatens penalties on U.S. companies building data centers abroad",
+              "url": "https://www.washingtonpost.com/politics/2026/11/20/trump-threatens-penalties-us-companies-building-data-centers-abroad/"
+            },
+            {
+              "title": "U.S. News (Reuters): Trump Says US to Penalize Firms Building Data Centers Abroad",
+              "url": "https://www.usnews.com/news/top-news/articles/2026-11-20/trump-says-us-to-penalize-firms-building-data-centers-abroad"
+            },
+            {
+              "title": "Bloomberg: Trump Threatens Tax on US Firms Building Data Centers Overseas",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-20/trump-threatens-to-tax-companies-building-data-centers-abroad"
+            },
+            {
+              "title": "NBC News: Trump threatens 'tremendous penalties' on companies that build AI data centers overseas",
+              "url": "https://www.nbcnews.com/business/corporations/trump-data-centers-overseas-penalties-rcna610445"
+            }
+          ]
+        },
+        {
+          "id": "world-4",
+          "title": "ロシアがキーウの橋3本をミサイル攻撃、死者多数",
+          "subcategory": "国際",
+          "summary": "ロシア軍は20日、ウクライナの首都キーウのドニプロ川に架かる3つの橋を弾道ミサイルで攻撃し、停電も発生した。ウクライナによるクリミア橋攻撃への報復とみられる。",
+          "detail": "**何が起きたか**\n- 11月20日未明、ロシアがウクライナ各地にミサイルと無人機による攻撃を実施。キーウ市長によると、ポジリスコ・ヴォスクレセンスキー橋、ダルニツキー橋、南橋の3本が損傷し、閉鎖や通行制限となった。\n- 市内の複数地区で火災や停電も発生。\n\n**被害**\n- 死者数は報道で差がある。キーウ市長の初期発表は3人、ユーロマイダン・プレスはキーウで6人（うち3人は水道事業の作業員とされる）、アルジャジーラはウクライナ全土で8人死亡と報じた。\n\n**背景**\n- ロシア国防省は、前線への武器輸送に使われる道路・鉄道橋を標的にしたと主張。プーチン大統領はウクライナによるクリミア橋（ケルチ橋）攻撃に「はるかに痛みを伴う」報復を予告していた。\n- 17日にもキーウの橋が攻撃を受けていた。\n- 前日の19日には米露首脳会談でウクライナ情勢が協議されたばかりで、11月12日に伝えられた捕虜交換合意とは裏腹に攻撃が激化している。\n\n**今後**\n- インフラ攻撃の拡大は冬季の電力・物流に打撃を与え、停戦交渉の行方にも影響する。",
+          "why_it_matters": "米中露首脳会談の直後でも戦闘は激化しており、停戦の見通しやエネルギー・穀物市場への影響を見るうえで押さえておきたい動きです。",
+          "importance": 2,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "Al Jazeera: Russia unleashes retaliatory barrage on Kyiv bridges",
+              "url": "https://www.aljazeera.com/news/2026/11/20/russia-unleashes-retaliatory-barrage-on-kyiv-bridges"
+            },
+            {
+              "title": "RTÉ: Russian missiles strikes target key bridges in Kyiv",
+              "url": "https://www.rte.ie/news/ukraine/2026/1120/1599948-ukraine-russia/"
+            },
+            {
+              "title": "Euromaidan Press: Russian attack kills six in Kyiv, three reportedly water utility workers, as ballistic strikes hit three Dnipro bridges",
+              "url": "https://euromaidanpress.com/2026/11/20/russian-attack-kills-six-in-kyiv-three-reportedly-water-utility-workers-as-ballistic-strikes-hit-three-dnipro-bridges/"
+            },
+            {
+              "title": "ABC News: Russian attacks on Kyiv kill 3, cripple bridges and cut power",
+              "url": "https://abcnews.com/International/wireStory/russian-attacks-kyiv-kill-3-cripple-bridges-cut-138313948"
+            }
+          ]
+        },
+        {
+          "id": "world-5",
+          "title": "【続報】安保3文書改定で維新が防衛費「5年70兆円以上」要求",
+          "subcategory": "国内",
+          "summary": "日本維新の会の前原誠司安全保障調査会長は20日、年内の安保3文書改定に向け、2027年度から5年間の防衛費を70兆円以上とするよう求めた。政府が軸とする60兆円規模では不十分との認識を示した。",
+          "detail": "**背景**\n- 政府は年内に国家安全保障戦略など安保3文書を改定する方針。焦点の一つが2027年度から5年間の防衛費総額。\n\n**維新の主張（20日）**\n- 前原誠司・安全保障調査会長が党の会合で「70兆円以上がベース」と発言。政府案の50兆〜60兆円台をけん制した。\n- 根拠は6月の党提言で、防衛費を2026年度のGDP比2%以上とする内容。26年度のGDPを700兆円超と仮定すると、初年度で14兆円以上、5年間で70兆円以上が必要になると説明。\n- 会合では「防衛費を増やすことはあっても横ばいや減らすことはあってはならない」との意見も出た。\n\n**参考**\n- 防衛省は当初、27年度から5年間で必要な防衛費を70兆〜80兆円と見込んでいたと報じられている。\n- 共同通信は、維新が中国による情報戦にも言及したと報じた。\n\n**今後**\n- 与党との協議で総額がどこまで積み上がるかが焦点。財源（増税など）の議論にも波及する見通し。",
+          "why_it_matters": "防衛費の規模は財源確保のための増税や他予算の配分に直結し、国民負担の議論につながります。",
+          "importance": 2,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "日本経済新聞: 維新・前原安保調査会長、防衛費の上積み要求「5年で70兆円」",
+              "url": "https://www.nikkei.com/article/DGXZQOUA207WY0Q6A121C2000000/"
+            },
+            {
+              "title": "時事ドットコム: 維新、防衛費７０兆円要求 安保３文書改定巡り",
+              "url": "https://www.jiji.com/jc/article?k=2026112001121&g=pol"
+            },
+            {
+              "title": "Yahoo!ニュース（共同通信）: 維新、5年70兆円以上要求 防衛費「中国が情報戦」",
+              "url": "https://news.yahoo.co.jp/articles/e72d7dee5f8ff1eb284ef6212e7cf87df3a64685"
+            }
+          ]
+        },
+        {
+          "id": "world-6",
+          "title": "COP31が会期延長、化石燃料めぐり合意できず",
+          "subcategory": "国際",
+          "summary": "トルコ・アンタルヤで開かれている国連気候変動会議COP31は、予定の20日に合意できず延長に入った。草案から「化石燃料」の文言が消え、パナマが合意阻止も辞さない構えを見せている。",
+          "detail": "**何が起きたか**\n- 約200カ国が参加するCOP31は、11月20日の閉幕予定日を過ぎても最終合意文書（「アンタルヤ合意」案）をまとめられず延長戦に突入。\n\n**主な対立点**\n- 最終日を迎えた草案から「化石燃料」の文言が削除され、アフリカの気候活動家は「最悪のCOP」になりかねないと警告。\n- 草案からは1200億ドルの適応資金目標への言及も消えたと報じられた。\n- パナマの環境相は、世界の石油生産の上限設定など8項目の要求が満たされなければ合意を阻止すると表明。\n- 20日午後の時点で議長国は新たな草案を公表していなかった。\n\n**背景**\n- 11月中旬の草案には、化石燃料からの移行を加速する文言や先進国の2030年ネットゼロ要請が含まれていたが、産油国などとの調整で後退した形。\n\n**今後**\n- 延長交渉で化石燃料の扱いがどうなるかが焦点。合意内容は各国の排出削減目標やエネルギー政策の方向性に影響する。",
+          "why_it_matters": "化石燃料からの脱却をめぐる国際合意の行方は、日本のエネルギー政策や企業の脱炭素投資の前提に関わります。",
+          "importance": 1,
+          "published": "2026-11-20",
+          "sources": [
+            {
+              "title": "UN News: COP31: Countries demand stronger climate deal as talks in Antalya reach final day",
+              "url": "https://news.un.org/en/story/2026/11/1168845"
+            },
+            {
+              "title": "edie: COP31: Antalya talks overrun as countries remain divided on final deal",
+              "url": "https://www.edie.net/cop31-antalya-talks-overrun-as-countries-remain-divided-on-final-deal/"
+            },
+            {
+              "title": "Al Jazeera: Tensions rise over draft climate deal at COP31",
+              "url": "https://www.aljazeera.com/news/2026/11/17/tensions-rise-over-draft-climate-deal-at-cop31"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "11月21日のブリーフィング",
+    "duration_min": 8,
+    "script": [
+      {
+        "speaker": "アオイ",
+        "text": "おはようございます。11月21日、土曜日のデイリーブリーフィングです。進行のアオイです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "聞き手のケンです。今日はどんなラインナップですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日の中心は、日経平均の3000円を超える急落です。そのほか、AIがパソコン操作を代行する新機能、鹿児島のポーカー大会と行政の関わり、消費税減税法案の行方などをお伝えします。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では、いきなりですが株の話から聞かせてください。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。20日の日経平均は3007円安の5万6436円で取引を終えました。下げ幅は歴代5番目、5万7000円を割るのは約7カ月ぶりです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "3000円って、すごい下げですね。何があったんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "前の日のアメリカで、AIや半導体の株が大きく売られた流れです。アメリカの追加利上げへの警戒も重なりました。円は少し買われて、1ドル159円前後です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、AIブームに一度ブレーキがかかった、ということですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そう見る人が増えています。調整が一時的か、長引くかが今後の焦点です。投資信託や新NISAで株を持っている人は、慌てず値動きを見ておきたいところです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "関連して、トランプ大統領が、海外にAIのデータセンターを建てるアメリカ企業に、途方もない罰則を科す考えを示しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "罰則、ですか。中身は決まっているんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まだ何も示されていません。ただ、具体化すれば日本でのデータセンター誘致にも影響しかねないので、注意しておきたいニュースです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "次はAIの話題です。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。グーグルが、マック版のジェミニアプリに、AIがパソコンを代わりに操作する機能、コンピューターユースを追加しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "代わりに操作って、マウスやキーボードをAIが動かすってことですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうです。クリックや入力、フォームの記入などを、別のウィンドウで裏で進めてくれます。その間、自分は普段どおり作業を続けられます。今はアメリカの有料会員から順に提供していて、日本での時期は未確認です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "つまり、古い業務ツールへの入力作業もAIに任せられるかもしれない、と。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まさにそこです。ただ、どのアプリを触らせるか、どこで人が確認するかは先に決めておきたいですね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "二つ目はオープンエーアイです。チャットGPTで、会話の合間も動き続けるエージェント、ドッツが、法人向けの中位プランの全員と、プラスプランの一部に広がりました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "これまでは高いプラン限定だったんですよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい。24時間動く個人エージェントを、社員一人ひとりに持たせる運用が、より安く試せるようになりました。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "三つ目はマイクロソフト。サイバー攻撃の検知から調査までを、役割の違うAIエージェントが分担するサービス、パーセプションの一部を一般提供しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "セキュリティの現場は人手不足と聞きますもんね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "そうなんです。国内では、生成AIの活用事例406件を分析したレポートも出ていて、現場が自分たちでAIを使いこなす内製化が進んでいるそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "では次、ポーカーです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "11月12日から15日に鹿児島市で開かれた、ニッポンシリーズの大会に、鹿児島市長が会場を訪れました。主催会社と、次回の鹿児島での開催についても話したそうです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "市長が来るのは珍しいですよね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "3月の初回大会に続いて2回目です。次は12月11日から香川の高松で開催予定です。地域の自治体や観光協会と組む形が、一つのモデルになりつつあります。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "グローリーアカデミーとしては、どう生かせますか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "地方の大会は、地方に住む受講生の実戦の場になり、出張講座や提携のきっかけにもなります。最近は神戸での摘発もありましたので、行政と組んだ健全な大会の例を押さえて、アカデミーの立ち位置を説明できるようにしておきたいですね。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "最後に、国内外のニュースです。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "まず国内。食料品の消費税を下げる法案について、公明党が政府に修正を求め、応じなければ反対すると表明しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "公明党の賛成がないと通らないんですか？"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "与党は参議院で過半数に届いていないので、公明党や国民民主党の対応が鍵です。政府は12月12日の会期末までの成立を目指しています。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "安全保障では、日本維新の会が、2027年度から5年間の防衛費を70兆円以上にするよう求めました。政府が軸にする60兆円規模では足りない、という主張です。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "金額が大きいと、財源の話にもつながりますね。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "はい、増税を含めた議論に波及しそうです。海外では、ロシアがウクライナの首都キーウの橋3本をミサイルで攻撃し、死者も出ています。トルコで開かれている気候変動会議COP31は、化石燃料の扱いで合意できず、会期を延長しました。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "盛りだくさんでした。最後にまとめをお願いします。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "今日これだけ覚えておけばOK、の3点です。一つ目、日経平均が3007円安と急落し、AI株の調整が続くかが焦点になっていること。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "二つ目、AIがパソコン操作や作業の代行まで担う段階に入り、仕事の任せ方を見直す時期に来ていること。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "三つ目、消費税減税法案は公明党の修正要求で、成立の行方が見えにくくなっていることです。"
+      },
+      {
+        "speaker": "ケン",
+        "text": "ありがとうございました。よい週末を。"
+      },
+      {
+        "speaker": "アオイ",
+        "text": "また明日お会いしましょう。"
+      }
+    ]
+  }
+}
